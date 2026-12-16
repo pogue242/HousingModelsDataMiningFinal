@@ -1,0 +1,35 @@
+# Full datasets: too large for git. Only samples and small lookup tables are tracked.
+datasets/**/*.csv
+!datasets/**/*_sample.csv
+!datasets/deeds/codes_*.csv
+*.parquet
+*.feather
+*.zip
+*.gz
+*.tar
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model training output
+catboost_info/
+*.log
+
+# Secrets
+.env
+.env.*
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Zone.Identifier
+*:Zone.Identifier
