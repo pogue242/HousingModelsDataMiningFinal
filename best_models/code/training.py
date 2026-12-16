@@ -57,8 +57,9 @@ def record(run_dir, row, preds=None):
     """Append one result row to <run_dir>/results.csv and models/results.csv."""
     run_dir = Path(run_dir)
     run_dir.mkdir(parents=True, exist_ok=True)
-    row = {"run": str(run_dir.relative_to(MODELS)), "when": time.strftime("%Y-%m-%d %H:%M"), **row}
-    for f in [run_dir / "results.csv", MODELS / "results.csv"]:  # rewrite whole file so differing columns stay aligned
+    inside = run_dir.resolve().is_relative_to(MODELS)  # runs outside best_models/ (testing_models/) skip the shared file
+    row = {"run": str(run_dir.resolve().relative_to(MODELS)) if inside else run_dir.name, "when": time.strftime("%Y-%m-%d %H:%M"), **row}
+    for f in [run_dir / "results.csv"] + ([MODELS / "results.csv"] if inside else []):  # rewrite whole file so differing columns stay aligned
         old = pd.read_csv(f) if f.exists() else None
         pd.concat([old, pd.DataFrame([row])], ignore_index=True).to_csv(f, index=False)
     print({k: (f"{v:.4f}" if isinstance(v, float) else v) for k, v in row.items() if k not in ("run", "when")}, flush=True)

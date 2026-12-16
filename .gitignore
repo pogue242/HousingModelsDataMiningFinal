@@ -40,3 +40,7 @@ best_models/**/lgb_s*.txt
 best_models/**/xgb_s*.json
 best_models/data/
 best_models/**/train_status.log
+
+# Experiment output: regenerated when the testing_models scripts run
+testing_models/**/output/
+testing_models/**/*.csv
