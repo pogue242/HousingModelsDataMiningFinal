@@ -1,0 +1,10 @@
+{
+ "start": 2003,
+ "bias": 0.5,
+ "members": [
+  {"model": "lgb", "w": 1, "params": {"feature_fraction": 0.5, "learning_rate": 0.03}, "rounds": 2500},
+  {"model": "cb", "w": 1, "params": {"iterations": 1500, "learning_rate": 0.1, "depth": 8}},
+  {"model": "xgb", "w": 1, "rounds": 1500}
+ ],
+ "why": "04_boosting: equal LightGBM + CatBoost + XGBoost blend best (10.99% on 2024); LightGBM at lr 0.03 x 2500 was the best setting (11.09% vs 11.18%); start 2003 beats 2010 and 2015; 07: half bias shift, neutral for co-ops"
+}

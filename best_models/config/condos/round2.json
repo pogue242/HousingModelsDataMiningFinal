@@ -1,0 +1,6 @@
+{
+ "train_drop": null,
+ "shift": "mean3",
+ "seeds": 3,
+ "why": "condos/12: full 3-year shift 8.41% vs 8.73% raw (mean 2021-24); the hold-out half shift cost 0.11 pt"
+}

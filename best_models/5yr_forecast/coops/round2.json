@@ -1,0 +1,6 @@
+{
+ "train_drop": null,
+ "shift": "none",
+ "seeds": 3,
+ "why": "coops/12: no shift is best (11.44% vs 11.46% with the 3-year shift); the hold-out half shift cost 0.07 pt"
+}
