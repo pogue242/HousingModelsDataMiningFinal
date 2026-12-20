@@ -889,10 +889,11 @@ async function drawDetail(){
   const box = document.getElementById("detail");
   if (!S.sel) { box.innerHTML = `<div class="eyebrow">Area detail</div><h2>Click an area</h2><p class="note">Click a dot or county on the map, a dot in the scatter, a row in the lists, or search by name. You will see its home-value history, every forecast the model made for it and how the latest forecast was built.</p>`; return; }
   if (isData()) return drawDetailData();
-  const {lv, i} = S.sel, R = D.regions[lv], L = D.meta.levels[lv];
+  const {lv, i} = S.sel, R = D.regions[lv], L = D.meta.levels[lv], tok = (S.detTok = (S.detTok || 0) + 1);
+  const stale = () => tok !== S.detTok || !S.sel || S.sel.i!==i || S.sel.lv!==lv;
   box.innerHTML = `<div class="note">Loading ${esc(R.label[i])}…</div>`;
   const det = await ensureDetail(lv, i);
-  if (!S.sel || S.sel.i!==i || S.sel.lv!==lv) return;
+  if (stale()) return;
   const M = det.M, PM = det.PM, j = i - det.start;
   const val = m => { const v = det.v[j*M + m]; return v===NA16 ? null : v/2000; };
   const pr = (k, pi) => { const v = det.p[(k*PM + pi)*det.n + j]; return v===NA16 ? null : v/10000; };
@@ -945,7 +946,7 @@ async function drawDetail(){
   const dz = D.meta.designs && D.meta.designs[lv];
   if (dz && dz.extra.length) {
     let dp = null; try { dp = await ensureDPred(lv, i); } catch(e) {}
-    if (!S.sel || S.sel.i!==i || S.sel.lv!==lv) return;
+    if (stale()) return;
     if (dp) {
       const jj = i - dp.start, fcm = new Map(fc.map(d=>[d.m,d]));
       const dv = (k, t) => { const v = dp.p[(k*dp.DM + t)*dp.n + jj]; return v===NA16 ? null : v/10000; };
@@ -961,8 +962,8 @@ async function drawDetail(){
       if (tds.length > 1) { box.appendChild(el("h3",{}, "Forecasts for this area: all homes vs single-family vs condos vs rent")); const ct = el("div",{class:"chart"}); box.appendChild(ct); drawTargetChart(ct, rows, tds, m0); }
     }
   }
-  await drawAreaScores(box, lv, i);
-  if (!S.sel || S.sel.i!==i || S.sel.lv!==lv) return;
+  if (ED.id !== "public") await drawAreaScores(box, lv, i);
+  if (stale()) return;
   const useLive = isLive() && live;
   box.appendChild(el("h3",{}, useLive ? `Live forecast, ${liveSpan(lv)}: national and local parts` : `Forecast made ${mlabel(m0)}: national and local parts`));
   const c3 = el("div",{class:"chart"}); box.appendChild(c3);
