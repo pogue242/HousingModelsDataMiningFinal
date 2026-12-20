@@ -147,6 +147,41 @@ async function drawResults(){
     <span class="abar-v mono">${T[t].within10}% / ${T[t].within20}%</span></div>`).join("") + `<p class="note">Share of homes valued within 10% (dark) and 20% (light) of the sale price.</p>`;
 }
 
+const TCOL = {houses: "--s1", condos: "--s2", coops: "--s3"}, TKEYS = ["houses", "condos", "coops"];
+function svgBox(id, h){ const el = $(id), w = Math.max(280, el.clientWidth || 420); el.innerHTML = ""; return [d3.select(el).append("svg").attr("width", w).attr("height", h).attr("viewBox", `0 0 ${w} ${h}`), w]; }
+function salesRows(){
+  if (A.rows) return A.rows;
+  const C = A.sales.cols, ix = Object.fromEntries(C.map((c, i) => [c, i])), out = [];
+  Object.entries(A.sales.lots).forEach(([bbl, L]) => L.s.forEach(r => out.push({t: r[ix.type], m: String(r[ix.sale_date]).slice(0, 7), p: r[ix.actual_price], y: r[ix.year_built], b: +bbl[0] - 1})));
+  return (A.rows = out.filter(r => TKEYS.includes(r.t)));
+}
+function drawSalesCharts(){
+  const R = salesRows(), col = t => cssv(TCOL[t]);
+  $("daLegend").innerHTML = TKEYS.map(t => `<span><span class="sw" style="background:${col(t)}"></span> ${TNAME[t]}s</span>`).join("");
+  { const [svg, w] = svgBox("daPrice", 150), x = d3.scaleLog().domain([1e5, 1e7]).range([80, w - 16]);
+    svg.append("g").attr("transform", "translate(0,128)").call(d3.axisBottom(x).tickValues([1e5, 3e5, 1e6, 3e6, 1e7]).tickFormat(v => money(v))).call(g => g.select(".domain").remove());
+    TKEYS.forEach((t, i) => { const v = R.filter(r => r.t === t && r.p > 0).map(r => r.p).sort(d3.ascending), q = k => d3.quantileSorted(v, k), y = 14 + i * 38;
+      svg.append("text").attr("x", 0).attr("y", y + 14).attr("fill", cssv("--ink2")).attr("font-size", 13).text(TNAME[t] + "s");
+      svg.append("rect").attr("x", x(q(.1))).attr("y", y + 3).attr("width", x(q(.9)) - x(q(.1))).attr("height", 16).attr("rx", 3).attr("fill", col(t)).attr("opacity", .3);
+      svg.append("rect").attr("x", x(q(.25))).attr("y", y + 3).attr("width", x(q(.75)) - x(q(.25))).attr("height", 16).attr("rx", 3).attr("fill", col(t)).attr("opacity", .8);
+      svg.append("line").attr("x1", x(q(.5))).attr("x2", x(q(.5))).attr("y1", y).attr("y2", y + 22).attr("stroke", cssv("--ink")).attr("stroke-width", 2);
+      svg.append("text").attr("x", x(q(.5)) + 4).attr("y", y - 1).attr("font-size", 11).attr("fill", cssv("--ink")).text(money(q(.5))); }); }
+  { const months = [...new Set(R.map(r => r.m))].sort(), cnt = d3.rollup(R, v => v.length, r => r.m, r => r.t);
+    const st = d3.stack().keys(TKEYS).value((m, k) => (cnt.get(m) || new Map()).get(k) || 0)(months);
+    const [svg, w] = svgBox("daMonth", 170), x = d3.scaleBand().domain(months).range([40, w - 6]).padding(.15), y = d3.scaleLinear().domain([0, d3.max(st[2], d => d[1])]).nice().range([145, 8]);
+    svg.append("g").attr("transform", "translate(40,0)").call(d3.axisLeft(y).ticks(4).tickFormat(d3.format("~s"))).call(g => g.select(".domain").remove());
+    svg.append("g").attr("transform", "translate(0,145)").call(d3.axisBottom(x).tickValues(months.filter(m => /-(01|07)$/.test(m))).tickFormat(m => m.replace("-01", " Jan").replace("-07", " Jul").slice(2)));
+    st.forEach(s => svg.append("g").attr("fill", col(s.key)).selectAll("rect").data(s).join("rect").attr("x", (d, i) => x(months[i])).attr("width", x.bandwidth()).attr("y", d => y(d[1])).attr("height", d => y(d[0]) - y(d[1]))); }
+  { const cnt = d3.rollup(R, v => v.length, r => r.b, r => r.t), tot = BORO.map((b, i) => d3.sum(TKEYS, t => (cnt.get(i) || new Map()).get(t) || 0)), mx = d3.max(tot);
+    $("daBoro").innerHTML = BORO.map((b, i) => `<div class="abar"><span class="abar-l">${b}</span><span class="abar-t">${TKEYS.map(t => `<span style="width:${((cnt.get(i) || new Map()).get(t) || 0) / mx * 100}%;background:${col(t)}"></span>`).join("")}</span><span class="abar-v mono">${tot[i].toLocaleString()}</span></div>`).join(""); }
+  { const R2 = R.filter(r => r.y >= 1800 && r.y <= 2026), dec = d3.range(1880, 2030, 10), cnt = d3.rollup(R2, v => v.length, r => Math.max(1880, Math.floor(r.y / 10) * 10), r => r.t);
+    const st = d3.stack().keys(TKEYS).value((d, k) => (cnt.get(d) || new Map()).get(k) || 0)(dec);
+    const [svg, w] = svgBox("daYear", 170), x = d3.scaleBand().domain(dec).range([40, w - 6]).padding(.15), y = d3.scaleLinear().domain([0, d3.max(st[2], d => d[1])]).nice().range([145, 8]);
+    svg.append("g").attr("transform", "translate(40,0)").call(d3.axisLeft(y).ticks(4).tickFormat(d3.format("~s"))).call(g => g.select(".domain").remove());
+    svg.append("g").attr("transform", "translate(0,145)").call(d3.axisBottom(x).tickValues(dec.filter(d => d % 40 === 0)).tickFormat(d => d === 1880 ? "≤1880" : d + "s"));
+    st.forEach(s => svg.append("g").attr("fill", col(s.key)).selectAll("rect").data(s).join("rect").attr("x", (d, i) => x(dec[i])).attr("width", x.bandwidth()).attr("y", d => y(d[1])).attr("height", d => y(d[0]) - y(d[1]))); }
+}
+
 const STEPS = [["All sales", 2170000], ["Residential only", 1800000], ["Sales of $10k or more", 1276000], ["Market sales (ACRIS)", 1170000], ["Outliers vs Zillow removed", 1126000]];
 async function drawDatasets(){
   if (!A.ds) A.ds = await getJSON("data_a/datasets.json");
@@ -157,6 +192,7 @@ async function drawDatasets(){
     <p class="note">${esc(d.what)}</p>
     <div class="kpis"><div class="kpi"><div class="v">${d.sampleCols}</div><div class="k">columns</div></div><div class="kpi"><div class="v">${d.emptyCols}</div><div class="k">empty in the sample</div></div><div class="kpi"><div class="v">${d.mostlyEmpty}</div><div class="k">over 90% empty</div></div></div>
     <div class="tbl"><table><thead><tr>${d.cols.map(c => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${d.rows.map(r => `<tr>${r.map(v => `<td>${esc(String(v).slice(0, 40))}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div>`).join("");
+  salesP().then(drawSalesCharts);
 }
 
 const TEAM = [["Test sales", "74,528, January 2025 to October 2026"], ["Median miss", "9.79% (houses 9.68%, condos 8.59%, co-ops 11.24%)"],

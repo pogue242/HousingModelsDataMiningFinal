@@ -151,3 +151,6 @@ tr.pick:hover td{background:var(--accent-soft)}
 
 .controls.datamode #targetCtl,.controls.datamode #designCtl,.controls.datamode #modelCtl{display:none!important}
 .chip.on{background:var(--accent-soft);border-color:var(--accent)}
+.datapick{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0 4px}
+.datapick .seg button{font-size:15px;padding:8px 16px}
+html[data-edition="public"][data-view="data"] #v-explore .grid2,html[data-edition="public"][data-view="data"] #natCard,html[data-edition="public"][data-view="data"] #shapeCard,html[data-edition="public"][data-view="data"] #covCard{display:none!important}

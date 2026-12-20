@@ -40,6 +40,7 @@
 </div></header>
 
 <main class="wrap">
+<div class="datapick" id="dataPick" hidden><span class="eyebrow">Datasets for</span><div class="seg"><button type="button" data-v="data">Model B: every US area</button><button type="button" data-v="dataa">Model A: NYC homes</button></div></div>
 <section class="view" id="v-soon" hidden>
   <h1 id="soonTitle"></h1>
   <p class="lede">Coming soon.</p>
@@ -211,6 +212,18 @@
   <div class="panelstack"><h1>Model A data</h1><p class="lede">Six NYC sources, joined on the tax lot (BBL). The tables show rows from the public 1,000-row samples.</p></div>
   <div class="tiles" id="daTiles"></div>
   <div class="card panelstack"><h3>Rows kept at each cleaning step</h3><div class="chart" id="daSteps"></div></div>
+  <div class="card panelstack">
+    <div><div class="eyebrow">The 2025–26 test sales on the map</div><h2>What the homes look like</h2></div>
+    <div class="legend" id="daLegend"></div>
+    <div class="grid2">
+      <div><h3>Sale prices by home type</h3><p class="note">Middle 80% of sales (bar), middle half (dark) and median.</p><div class="chart" id="daPrice"></div></div>
+      <div><h3>Sales per month</h3><div class="chart" id="daMonth"></div></div>
+    </div>
+    <div class="grid2">
+      <div><h3>Sales by borough</h3><div class="chart" id="daBoro"></div></div>
+      <div><h3>Year built</h3><div class="chart" id="daYear"></div></div>
+    </div>
+  </div>
   <div class="dsgrid" id="daGrid"></div>
 </section>
 
@@ -233,11 +246,11 @@
     <div class="chart" id="edaChart"></div>
     <p class="note" id="edaNote"></p>
   </div>
-  <div class="card panelstack">
+  <div class="card panelstack" id="shapeCard">
     <div><div class="eyebrow">Zillow home values, every zip</div><h2>From Zillow's wide file to one row per zip-month</h2></div>
     <div class="shape" id="shapePanel"></div>
   </div>
-  <div class="card panelstack">
+  <div class="card panelstack" id="covCard">
     <div><div class="eyebrow">Zillow, every month, 2000 to 2026</div><h2>Areas with a home value</h2></div>
     <div class="chart" id="covchart"></div>
   </div>

@@ -1544,7 +1544,10 @@ function route(){
   VIEWS.forEach(k => { const e = document.getElementById("v-"+k); if (e) e.hidden = soon || !shown.includes(k); });
   const sv = document.getElementById("v-soon"); if (sv) sv.hidden = !soon;
   const ms = document.getElementById("modeSeg"); if (ms) ms.closest(".ctl").hidden = true;
-  document.querySelectorAll("nav.tabs a").forEach(a => { a.hidden = partOf(a.dataset.v) !== part; if (a.dataset.v===S.view) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
+  document.documentElement.dataset.view = S.view;
+  const dp = document.getElementById("dataPick");
+  if (dp) { dp.hidden = part !== "data"; dp.querySelectorAll("button").forEach(b => { b.setAttribute("aria-pressed", b.dataset.v === S.view); b.onclick = () => { location.hash = b.dataset.v; }; }); }
+  document.querySelectorAll("nav.tabs a").forEach(a => { a.hidden = partOf(a.dataset.v) !== part || part === "data"; if (a.dataset.v===S.view) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
   const ps = document.getElementById("partSel"); if (ps) ps.value = part;
   if (soon) { const a = document.querySelector(`nav.tabs a[data-v="${S.view}"]`); document.getElementById("soonTitle").textContent = a ? a.textContent : ""; return; }
   if (part === "a" || S.view === "dataa") { if (window.modelA) window.modelA.show(S.view); return; }
@@ -1553,7 +1556,7 @@ function route(){
 function drawView(){
   if (!D.meta) return;
   if (MAPVIEW(S.view) && S.mode !== (S.view === "data" ? "data" : "fc")) { setMode(S.view === "data" ? "data" : "fc").then(drawView); return; }
-  if (MAPVIEW(S.view) && !S.zipOpened) { S.zipOpened = true; if (S.level !== "zip") { setLevel("zip").then(() => { const i = findByName("zip", "85004", "AZ"); if (i != null) selectArea("zip", i, false); }); return; } }
+  if (MAPVIEW(S.view) && !S.zipOpened) { S.zipOpened = true; if (S.level !== "zip") { setLevel("zip").then(() => { const i = findByName("zip", "85004", "AZ"); if (i != null) selectArea("zip", i, false); drawView(); }); return; } }
   if (MAPVIEW(S.view)) { drawTimeline(); render(); drawDetail(); drawScores(); }
   if (S.view==="data") { drawData(); presData(); if (window.presEda) presEda(); }
   if (S.view==="how" && document.getElementById("wfchart")) {
