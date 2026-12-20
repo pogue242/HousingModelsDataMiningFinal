@@ -1538,7 +1538,7 @@ const MAPVIEW = v => v === "explore" || v === "data";
 const VIEWS = Object.values(PARTS).flat();
 const partOf = v => Object.keys(PARTS).find(p => PARTS[p].includes(v));
 function route(){
-  const v = (location.hash||"#explore").slice(1); S.view = VIEWS.includes(v) ? v : "explore";
+  const v = (location.hash||"#nyc").slice(1); S.view = VIEWS.includes(v) ? v : "nyc";
   const part = partOf(S.view), shown = SHOW[S.view] || [S.view];
   const soon = (ED.soon || []).includes(S.view);
   VIEWS.forEach(k => { const e = document.getElementById("v-"+k); if (e) e.hidden = soon || !shown.includes(k); });
