@@ -1,0 +1,1001 @@
+file,RegionID,RegionName,RegionType,StateName,State,City,Metro,CountyName,date,value
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58196,01001,zip,MA,MA,Agawam,"Springfield, MA",Hampden County,2014-04-30,184006.58565830093
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58229,01053,zip,MA,MA,Northampton,"Springfield, MA",Hampshire County,2004-02-29,236438.90033080895
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58241,01070,zip,MA,MA,Plainfield,"Springfield, MA",Hampshire County,2017-10-31,225475.1402940085
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58242,01071,zip,MA,MA,Russell,"Springfield, MA",Hampden County,2007-04-30,211759.84820525837
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58423,01560,zip,MA,MA,Grafton,"Worcester, MA-CT",Worcester County,2022-05-31,485984.9953201115
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58474,01747,zip,MA,MA,Hopedale,"Worcester, MA-CT",Worcester County,2021-07-31,420293.0165041844
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58490,01803,zip,MA,MA,Burlington,"Boston-Cambridge-Newton, MA-NH",Middlesex County,2007-10-31,419272.93920652586
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58599,02054,zip,MA,MA,Millis,"Boston-Cambridge-Newton, MA-NH",Norfolk County,2013-05-31,338292.1690271198
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58623,02109,zip,MA,MA,Boston,"Boston-Cambridge-Newton, MA-NH",Suffolk County,2004-05-31,489170.60593413824
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58630,02116,zip,MA,MA,Boston,"Boston-Cambridge-Newton, MA-NH",Suffolk County,2018-04-30,1281376.7603641516
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58638,02124,zip,MA,MA,Boston,"Boston-Cambridge-Newton, MA-NH",Suffolk County,2022-09-30,641107.0120360755
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58640,02126,zip,MA,MA,Boston,"Boston-Cambridge-Newton, MA-NH",Suffolk County,2006-03-31,312131.6981300863
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58658,02144,zip,MA,MA,Somerville,"Boston-Cambridge-Newton, MA-NH",Middlesex County,2025-09-30,1025930.4750970415
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58692,02210,zip,MA,MA,Boston,"Boston-Cambridge-Newton, MA-NH",Suffolk County,2005-11-30,868086.6805948805
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58746,02364,zip,MA,MA,Kingston,"Boston-Cambridge-Newton, MA-NH",Plymouth County,2016-12-31,381301.7076969798
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58760,02451,zip,MA,MA,Waltham,"Boston-Cambridge-Newton, MA-NH",Middlesex County,2009-02-28,378759.0978278991
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58761,02452,zip,MA,MA,Waltham,"Boston-Cambridge-Newton, MA-NH",Middlesex County,2017-07-31,576586.2139073974
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58774,02466,zip,MA,MA,Newton,"Boston-Cambridge-Newton, MA-NH",Middlesex County,2016-10-31,866717.724691859
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58778,02472,zip,MA,MA,Watertown,"Boston-Cambridge-Newton, MA-NH",Middlesex County,2003-04-30,380336.89604046196
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58823,02631,zip,MA,MA,Brewster,"Barnstable Town, MA",Barnstable County,2004-11-30,412919.75119150034
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58825,02633,zip,MA,MA,Chatham,"Barnstable Town, MA",Barnstable County,2026-02-28,1306940.445871263
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58841,02650,zip,MA,MA,Chatham,"Barnstable Town, MA",Barnstable County,2007-10-31,901545.9283243902
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58855,02668,zip,MA,MA,Barnstable,"Barnstable Town, MA",Barnstable County,2000-04-30,222480.15489912019
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58910,02807,zip,RI,RI,New Shoreham,"Providence-Warwick, RI-MA",Washington County,2025-10-31,1799866.6284164896
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58916,02815,zip,RI,RI,Scituate,"Providence-Warwick, RI-MA",Providence County,2018-09-30,321301.5137798473
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58958,02878,zip,RI,RI,Tiverton,"Providence-Warwick, RI-MA",Newport County,2016-10-31,271673.92776593077
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58968,02889,zip,RI,RI,Warwick,"Providence-Warwick, RI-MA",Kent County,2018-02-28,215290.57153696008
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58970,02892,zip,RI,RI,Richmond,"Providence-Warwick, RI-MA",Washington County,2017-06-30,307830.16543533513
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58983,02908,zip,RI,RI,Providence,"Providence-Warwick, RI-MA",Providence County,2001-08-31,110905.44203764743
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,58990,02916,zip,RI,RI,East Providence,"Providence-Warwick, RI-MA",Providence County,2014-08-31,209396.7698616099
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59035,03101,zip,NH,NH,Manchester,"Manchester-Nashua, NH",Hillsborough County,2017-12-31,298293.2306306989
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59062,03234,zip,NH,NH,Epsom,"Concord, NH",Merrimack County,2024-10-31,455837.1793708971
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59066,03240,zip,NH,NH,Grafton,"Lebanon, NH-VT",Grafton County,2019-03-31,155507.35864273735
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59079,03255,zip,NH,NH,Newbury,"Concord, NH",Merrimack County,2020-10-31,358013.8420516401
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59085,03261,zip,NH,NH,Northwood,"Boston-Cambridge-Newton, MA-NH",Rockingham County,2024-01-31,450443.78946746344
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59150,03580,zip,NH,NH,Easton,"Lebanon, NH-VT",Grafton County,2004-10-31,291648.70657671645
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59153,03583,zip,NH,NH,Low and Burbanks,"Berlin, NH",Coos County,2000-07-31,89582.05199747172
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59224,03826,zip,NH,NH,Hampstead,"Boston-Cambridge-Newton, MA-NH",Rockingham County,2000-06-30,187031.96091619646
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59234,03840,zip,NH,NH,Greenland,"Boston-Cambridge-Newton, MA-NH",Rockingham County,2023-09-30,738323.3371793915
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59262,03870,zip,NH,NH,Rye,"Boston-Cambridge-Newton, MA-NH",Rockingham County,2024-04-30,1207891.8348197374
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59269,03882,zip,NH,NH,Effingham,,Carroll County,2003-09-30,110134.01612954643
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59279,03901,zip,ME,ME,Berwick,"Portland-South Portland, ME",York County,2021-02-28,324231.9134011876
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59323,04042,zip,ME,ME,Hollis,"Portland-South Portland, ME",York County,2018-03-31,264883.46716972644
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59326,04047,zip,ME,ME,Parsonsfield,"Portland-South Portland, ME",York County,2026-02-28,359890.7516832258
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59336,04062,zip,ME,ME,Windham,"Portland-South Portland, ME",Cumberland County,2025-05-31,469842.6596508179
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59351,04079,zip,ME,ME,Harpswell,"Portland-South Portland, ME",Cumberland County,2025-12-31,683311.1460892287
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59369,04102,zip,ME,ME,Portland,"Portland-South Portland, ME",Cumberland County,2022-01-31,433892.7977466448
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59415,04258,zip,ME,ME,Minot,"Lewiston-Auburn, ME",Androscoggin County,2011-04-30,174224.77790502345
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59418,04261,zip,ME,ME,Newry,,Oxford County,2024-02-29,501996.9648587639
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59594,04640,zip,ME,ME,Hancock,,Hancock County,2016-06-30,196841.40410438066
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59698,04901,zip,ME,ME,Winslow,"Augusta-Waterville, ME",Kennebec County,2017-12-31,124424.38256722658
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59756,04978,zip,ME,ME,Smithfield,,Somerset County,2015-09-30,112250.74645884994
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59831,05151,zip,VT,VT,Weathersfield,"Lebanon, NH-VT",Windsor County,2010-06-30,174932.38209144873
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59931,05491,zip,VT,VT,Panton,,Addison County,2003-03-31,174779.4485003456
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59945,05641,zip,VT,VT,Barre,"Barre, VT",Washington County,2005-01-31,132645.29681285634
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,59961,05663,zip,VT,VT,Northfield,"Barre, VT",Washington County,2024-01-31,314821.898395248
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60023,05777,zip,VT,VT,West Rutland,"Rutland, VT",Rutland County,2004-05-31,106773.9068132444
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60093,06026,zip,CT,CT,East Granby,"Hartford-East Hartford-Middletown, CT",Hartford County,2021-05-31,288306.02710533945
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60162,06109,zip,CT,CT,Wethersfield,"Hartford-East Hartford-Middletown, CT",Hartford County,2019-04-30,245942.39832493468
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60164,06111,zip,CT,CT,Newington,"Hartford-East Hartford-Middletown, CT",Hartford County,2014-03-31,206074.8954280384
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60238,06268,zip,CT,CT,Mansfield,"Hartford-East Hartford-Middletown, CT",Tolland County,2020-03-31,240977.72436219265
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60263,06357,zip,CT,CT,East Lyme,"Norwich-New London, CT",New London County,2019-03-31,269938.86603894643
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60301,06418,zip,CT,CT,Derby,"New Haven-Milford, CT",New Haven County,2013-10-31,162979.08246412256
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60364,06512,zip,CT,CT,East Haven,"New Haven-Milford, CT",New Haven County,2010-04-30,209074.4410252095
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60388,06604,zip,CT,CT,Bridgeport,"Bridgeport-Stamford-Norwalk, CT",Fairfield County,2022-05-31,252302.83519459932
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60423,06754,zip,CT,CT,Warren,"Torrington, CT",Litchfield County,2020-03-31,359051.73689195263
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60430,06763,zip,CT,CT,Morris,"Torrington, CT",Litchfield County,2015-07-31,276933.64399068896
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60432,06776,zip,CT,CT,New Milford,"Torrington, CT",Litchfield County,2026-06-30,461903.8871374161
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60449,06796,zip,CT,CT,Cornwall,"Torrington, CT",Litchfield County,2012-11-30,371580.38356846006
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60461,06820,zip,CT,CT,Darien,"Bridgeport-Stamford-Norwalk, CT",Fairfield County,2010-02-28,1203103.3016243572
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60521,07005,zip,NJ,NJ,Boonton,"New York-Newark-Jersey City, NY-NJ-PA",Morris County,2013-07-31,417061.5178910698
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60534,07018,zip,NJ,NJ,East Orange,"New York-Newark-Jersey City, NY-NJ-PA",Essex County,2024-12-31,458312.4605557422
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60551,07036,zip,NJ,NJ,Linden,"New York-Newark-Jersey City, NY-NJ-PA",Union County,2016-07-31,237469.21467463384
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60586,07077,zip,NJ,NJ,Sewaren,"New York-Newark-Jersey City, NY-NJ-PA",Middlesex County,2014-11-30,265404.0289994679
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60589,07080,zip,NJ,NJ,South Plainfield,"New York-Newark-Jersey City, NY-NJ-PA",Middlesex County,2021-05-31,442949.8604170698
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60608,07104,zip,NJ,NJ,Newark,"New York-Newark-Jersey City, NY-NJ-PA",Essex County,2025-01-31,498067.7647696284
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60614,07110,zip,NJ,NJ,Nutley,"New York-Newark-Jersey City, NY-NJ-PA",Essex County,2006-01-31,417053.9718368777
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60634,07204,zip,NJ,NJ,Roselle Park,"New York-Newark-Jersey City, NY-NJ-PA",Union County,2013-08-31,244320.07392167207
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60691,07480,zip,NJ,NJ,West Milford,"New York-Newark-Jersey City, NY-NJ-PA",Passaic County,2014-01-31,247938.38676052587
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60717,07604,zip,NJ,NJ,Hasbrouck Heights,"New York-Newark-Jersey City, NY-NJ-PA",Bergen County,2005-06-30,422949.7445120639
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60756,07701,zip,NJ,NJ,Red Bank,"New York-Newark-Jersey City, NY-NJ-PA",Monmouth County,2011-04-30,325407.19112531794
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60773,07724,zip,NJ,NJ,Eatontown,"New York-Newark-Jersey City, NY-NJ-PA",Monmouth County,2001-07-31,220176.47115041746
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60817,07828,zip,NJ,NJ,Budd Lake,"New York-Newark-Jersey City, NY-NJ-PA",Morris County,2007-02-28,381819.2867231926
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60837,07850,zip,NJ,NJ,Landing,"New York-Newark-Jersey City, NY-NJ-PA",Morris County,2013-02-28,248434.09121537264
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60845,07863,zip,NJ,NJ,Oxford,"Allentown-Bethlehem-Easton, PA-NJ",Warren County,2014-07-31,230706.5538719116
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60850,07871,zip,NJ,NJ,Sparta Township,"New York-Newark-Jersey City, NY-NJ-PA",Sussex County,2026-07-31,604214.7008079084
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60881,07945,zip,NJ,NJ,Mendham,"New York-Newark-Jersey City, NY-NJ-PA",Morris County,2000-04-30,435620.10291320615
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60883,07950,zip,NJ,NJ,Morris Plains,"New York-Newark-Jersey City, NY-NJ-PA",Morris County,2019-09-30,481687.9489636617
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60928,08034,zip,NJ,NJ,Cherry Hill,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Camden County,2018-12-31,238129.36038715005
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60944,08053,zip,NJ,NJ,Evesham Township,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Burlington County,2016-06-30,266084.93831887335
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,60985,08096,zip,NJ,NJ,Woodbury,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Gloucester County,2014-07-31,175897.4511692983
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61037,08310,zip,NJ,NJ,Buena,"Atlantic City-Hammonton, NJ",Atlantic County,2006-02-28,194278.7295204959
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61058,08340,zip,NJ,NJ,Milmay,"Atlantic City-Hammonton, NJ",Atlantic County,2022-11-30,350476.2183868039
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61079,08406,zip,NJ,NJ,Ventnor City,"Atlantic City-Hammonton, NJ",Atlantic County,2005-01-31,286757.30290860817
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61106,08551,zip,NJ,NJ,Ringoes,"New York-Newark-Jersey City, NY-NJ-PA",Hunterdon County,2016-11-30,469379.8455033821
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61113,08559,zip,NJ,NJ,Stockton,"New York-Newark-Jersey City, NY-NJ-PA",Hunterdon County,2024-06-30,644133.6286561725
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61129,08618,zip,NJ,NJ,Ewing,"Trenton-Princeton, NJ",Mercer County,2009-04-30,154500.98132654722
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61157,08733,zip,NJ,NJ,Lakehurst,"New York-Newark-Jersey City, NY-NJ-PA",Ocean County,2018-04-30,191062.33654914968
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61195,08826,zip,NJ,NJ,Glen Gardner,"New York-Newark-Jersey City, NY-NJ-PA",Hunterdon County,2017-02-28,349151.6593013017
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61231,08876,zip,NJ,NJ,Somerville,"New York-Newark-Jersey City, NY-NJ-PA",Somerset County,2026-01-31,593043.377538099
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61784,10308,zip,NY,NY,New York,"New York-Newark-Jersey City, NY-NJ-PA",Richmond County,2025-01-31,680871.9215538702
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61803,10463,zip,NY,NY,New York,"New York-Newark-Jersey City, NY-NJ-PA",Bronx County,2016-07-31,395924.9667561152
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61813,10473,zip,NY,NY,New York,"New York-Newark-Jersey City, NY-NJ-PA",Bronx County,2012-11-30,299936.8440286654
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61822,10506,zip,NY,NY,Bedford,"New York-Newark-Jersey City, NY-NJ-PA",Westchester County,2011-10-31,1015709.7883444318
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61825,10510,zip,NY,NY,Briarcliff Manor,"New York-Newark-Jersey City, NY-NJ-PA",Westchester County,2007-04-30,772006.3616726691
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61836,10523,zip,NY,NY,Elmsford,"New York-Newark-Jersey City, NY-NJ-PA",Westchester County,2004-11-30,463203.68993984995
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61921,10920,zip,NY,NY,Congers,"New York-Newark-Jersey City, NY-NJ-PA",Rockland County,2023-05-31,600634.0148586987
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61931,10931,zip,NY,NY,Hillburn,"New York-Newark-Jersey City, NY-NJ-PA",Rockland County,2021-07-31,395955.4254246725
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61962,10983,zip,NY,NY,Tappan,"New York-Newark-Jersey City, NY-NJ-PA",Rockland County,2009-12-31,459355.77401054185
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,61981,11010,zip,NY,NY,Franklin Square,"New York-Newark-Jersey City, NY-NJ-PA",Nassau County,2000-07-31,246236.05363156382
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62035,11224,zip,NY,NY,New York,"New York-Newark-Jersey City, NY-NJ-PA",Kings County,2001-03-31,113799.30415896111
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62035,11224,zip,NY,NY,New York,"New York-Newark-Jersey City, NY-NJ-PA",Kings County,2010-01-31,224715.14389000498
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62035,11224,zip,NY,NY,New York,"New York-Newark-Jersey City, NY-NJ-PA",Kings County,2012-01-31,235065.47251326634
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62098,11412,zip,NY,NY,New York,"New York-Newark-Jersey City, NY-NJ-PA",Queens County,2001-03-31,244868.2963376035
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62127,11507,zip,NY,NY,Albertson,"New York-Newark-Jersey City, NY-NJ-PA",Nassau County,2021-05-31,824731.7692931541
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62152,11559,zip,NY,NY,Lawrence,"New York-Newark-Jersey City, NY-NJ-PA",Nassau County,2025-07-31,1973883.2092967452
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62154,11561,zip,NY,NY,Long Beach,"New York-Newark-Jersey City, NY-NJ-PA",Nassau County,2014-03-31,470478.955909112
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62155,11563,zip,NY,NY,Lynbrook,"New York-Newark-Jersey City, NY-NJ-PA",Nassau County,2006-01-31,446213.0507815103
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62189,11705,zip,NY,NY,Bayport,"New York-Newark-Jersey City, NY-NJ-PA",Suffolk County,2016-05-31,419848.9026620385
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62239,11765,zip,NY,NY,Oyster Bay,"New York-Newark-Jersey City, NY-NJ-PA",Nassau County,2017-04-30,1654596.5196099617
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62252,11778,zip,NY,NY,Rocky Point,"New York-Newark-Jersey City, NY-NJ-PA",Suffolk County,2025-09-30,524372.3291030772
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62260,11788,zip,NY,NY,Hauppauge,"New York-Newark-Jersey City, NY-NJ-PA",Suffolk County,2026-09-30,796469.2689755647
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62268,11796,zip,NY,NY,West Sayville,"New York-Newark-Jersey City, NY-NJ-PA",Suffolk County,2016-09-30,425984.1069402282
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62308,11961,zip,NY,NY,Ridge,"New York-Newark-Jersey City, NY-NJ-PA",Suffolk County,2001-04-30,138272.0219751623
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62312,11965,zip,NY,NY,Shelter Island,"New York-Newark-Jersey City, NY-NJ-PA",Suffolk County,2009-09-30,919744.1099894912
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62389,12087,zip,NY,NY,Hannacroix,"Albany-Schenectady-Troy, NY",Greene County,2015-03-31,164330.6306448816
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62393,12093,zip,NY,NY,Jefferson,"Albany-Schenectady-Troy, NY",Schoharie County,2024-04-30,218205.3053224897
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62402,12116,zip,NY,NY,Maryland,"Oneonta, NY",Otsego County,2015-10-31,116088.63729922804
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62405,12120,zip,NY,NY,Medusa,"Albany-Schenectady-Troy, NY",Albany County,2018-11-30,194636.05159748415
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62468,12196,zip,NY,NY,West Sand Lake,"Albany-Schenectady-Troy, NY",Rensselaer County,2008-02-29,235733.6074900986
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62527,12306,zip,NY,NY,Schenectady,"Albany-Schenectady-Troy, NY",Schenectady County,2003-01-31,111278.2829723814
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62543,12413,zip,NY,NY,Cairo,,Greene County,2006-07-31,126515.54575622508
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62553,12424,zip,NY,NY,East Jewett,,Greene County,2024-06-30,405429.07615355053
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62563,12436,zip,NY,NY,Haines Falls,,Greene County,2003-12-31,92326.03810586636
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62603,12484,zip,NY,NY,Stone Ridge,"Kingston, NY",Ulster County,2007-11-30,289160.8551366301
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62607,12489,zip,NY,NY,Wawarsing,"Kingston, NY",Ulster County,2007-08-31,182369.11355306502
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62613,12495,zip,NY,NY,Willow,"Kingston, NY",Ulster County,2024-08-31,665857.7342386699
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62622,12508,zip,NY,NY,Beacon,"Poughkeepsie-Newburgh-Middletown, NY",Dutchess County,2009-12-31,226205.48713533787
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62650,12542,zip,NY,NY,Marlboro,"Kingston, NY",Ulster County,2001-07-31,148020.31060507125
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62668,12567,zip,NY,NY,Pine Plains,"Poughkeepsie-Newburgh-Middletown, NY",Dutchess County,2017-06-30,249457.95587679907
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62760,12809,zip,NY,NY,Argyle,"Glens Falls, NY",Washington County,2018-07-31,156402.99691481
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62782,12837,zip,NY,NY,Hampton,"Glens Falls, NY",Washington County,2017-10-31,123293.89778785994
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62829,12914,zip,NY,NY,Bombay,"Malone, NY",Franklin County,2026-08-31,128330.5818504714
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62859,12950,zip,NY,NY,Lewis,,Essex County,2024-11-30,192585.3308307738
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62869,12962,zip,NY,NY,Morrisonville,"Plattsburgh, NY",Clinton County,2013-10-31,130473.71752667143
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62926,13060,zip,NY,NY,Elbridge,"Syracuse, NY",Onondaga County,2009-11-30,137774.7549566419
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62946,13084,zip,NY,NY,La Fayette,"Syracuse, NY",Onondaga County,2024-06-30,272923.8071083327
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62951,13092,zip,NY,NY,Locke,"Auburn, NY",Cayuga County,2026-01-31,229364.20322218418
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62974,13126,zip,NY,NY,Oswego,"Syracuse, NY",Oswego County,2000-03-31,63475.27038748478
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,62974,13126,zip,NY,NY,Oswego,"Syracuse, NY",Oswego County,2009-07-31,97628.49647785244
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63007,13167,zip,NY,NY,West Monroe,"Syracuse, NY",Oswego County,2026-03-31,259972.34664210107
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63048,13315,zip,NY,NY,Burlington Flats,"Oneonta, NY",Otsego County,2003-02-28,67089.41329702793
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63075,13345,zip,NY,NY,Brantingham,,Lewis County,2006-07-31,117917.61415116313
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63118,13438,zip,NY,NY,Remsen,"Utica-Rome, NY",Oneida County,2004-09-30,87636.4181507301
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63126,13454,zip,NY,NY,Salisbury Center,"Utica-Rome, NY",Herkimer County,2003-04-30,54298.612452213674
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63159,13495,zip,NY,NY,Yorkville,"Utica-Rome, NY",Oneida County,2011-03-31,97736.8606017675
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63159,13495,zip,NY,NY,Yorkville,"Utica-Rome, NY",Oneida County,2016-09-30,96170.6639398422
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63160,13501,zip,NY,NY,Utica,"Utica-Rome, NY",Oneida County,2017-11-30,99313.70383114165
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63186,13624,zip,NY,NY,Clayton,"Watertown-Fort Drum, NY",Jefferson County,2010-07-31,153657.57060040915
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63201,13640,zip,NY,NY,Alexandria Bay,"Watertown-Fort Drum, NY",Jefferson County,2008-09-30,182771.39821590864
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63212,13652,zip,NY,NY,Hermon,"Ogdensburg-Massena, NY",Saint Lawrence County,2019-04-30,96426.57694532785
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63213,13654,zip,NY,NY,Heuvelton,"Ogdensburg-Massena, NY",Saint Lawrence County,2024-05-31,142947.77122496965
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63224,13666,zip,NY,NY,Newton Falls,"Ogdensburg-Massena, NY",Saint Lawrence County,2026-09-30,55780.312318156364
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63227,13669,zip,NY,NY,Ogdensburg,"Ogdensburg-Massena, NY",Saint Lawrence County,2014-02-28,73300.03133169128
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63237,13679,zip,NY,NY,Redwood,"Watertown-Fort Drum, NY",Jefferson County,2004-07-31,83997.79006123704
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63252,13697,zip,NY,NY,Winthrop,"Ogdensburg-Massena, NY",Saint Lawrence County,2002-02-28,52135.25588819797
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63274,13753,zip,NY,NY,Delhi,,Delaware County,2018-02-28,161292.54572236424
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63300,13797,zip,NY,NY,Lisle,"Binghamton, NY",Broome County,2003-08-31,59701.462849505304
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63339,13856,zip,NY,NY,Walton,,Delaware County,2012-02-29,103182.68106231243
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63391,14057,zip,NY,NY,Eden,"Buffalo-Cheektowaga, NY",Erie County,2018-05-31,186378.36853807978
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63413,14092,zip,NY,NY,Lewiston,"Buffalo-Cheektowaga, NY",Niagara County,2004-02-29,123979.15838217446
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63420,14105,zip,NY,NY,Middleport,"Buffalo-Cheektowaga, NY",Niagara County,2024-09-30,200387.61575505417
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63483,14226,zip,NY,NY,Buffalo,"Buffalo-Cheektowaga, NY",Erie County,2005-04-30,117180.7864544185
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63510,14414,zip,NY,NY,Avon,"Rochester, NY",Livingston County,2023-11-30,240291.28191936252
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63515,14422,zip,NY,NY,Byron,"Batavia, NY",Genesee County,2018-03-31,131245.14102073814
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63593,14543,zip,NY,NY,Rush,"Rochester, NY",Monroe County,2018-02-28,195956.11186762984
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63606,14559,zip,NY,NY,Spencerport,"Rochester, NY",Monroe County,2023-02-28,248938.7498902123
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63685,14723,zip,NY,NY,Cherry Creek,"Jamestown-Dunkirk-Fredonia, NY",Chautauqua County,2016-08-31,74265.16793884205
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63706,14747,zip,NY,NY,Kennedy,"Jamestown-Dunkirk-Fredonia, NY",Chautauqua County,2001-07-31,53836.429115992534
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63717,14760,zip,NY,NY,Olean,"Olean, NY",Cattaraugus County,2014-11-30,65893.17301382574
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63727,14779,zip,NY,NY,Salamanca,"Olean, NY",Cattaraugus County,2022-03-31,90106.27021638378
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63894,15088,zip,PA,PA,West Elizabeth,"Pittsburgh, PA",Allegheny County,2021-03-31,79881.93019138626
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63903,15106,zip,PA,PA,Carnegie,"Pittsburgh, PA",Allegheny County,2010-10-31,111679.08060845785
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63903,15106,zip,PA,PA,Carnegie,"Pittsburgh, PA",Allegheny County,2022-01-31,184757.58478606996
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,63944,15213,zip,PA,PA,Pittsburgh,"Pittsburgh, PA",Allegheny County,2012-12-31,136435.0189440717
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64011,15311,zip,PA,PA,Amity,"Pittsburgh, PA",Washington County,2022-03-31,249064.4598744778
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64014,15314,zip,PA,PA,Bentleyville,"Pittsburgh, PA",Washington County,2022-11-30,151394.29235364278
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64195,15623,zip,PA,PA,Claridge,"Pittsburgh, PA",Westmoreland County,2017-06-30,159361.109844634
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64227,15666,zip,PA,PA,Mount Pleasant,"Pittsburgh, PA",Westmoreland County,2000-09-30,79723.330888943
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64249,15690,zip,PA,PA,Vandergrift,"Pittsburgh, PA",Westmoreland County,2001-11-30,47626.72050818751
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64372,15931,zip,PA,PA,Ebensburg,"Johnstown, PA",Cambria County,2016-06-30,150968.3082313347
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64374,15935,zip,PA,PA,Hollsopple,"Somerset, PA",Somerset County,2022-10-31,136140.41352001965
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64427,16049,zip,PA,PA,Parker,"Pittsburgh, PA",Armstrong County,2010-05-31,111306.1531115694
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64531,16301,zip,PA,PA,Oil City,"Oil City, PA",Venango County,2019-10-31,62378.80843416842
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64582,16403,zip,PA,PA,Cambridge Springs,"Meadville, PA",Crawford County,2017-07-31,125462.9924113161
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64591,16415,zip,PA,PA,Fairview,"Erie, PA",Erie County,2002-07-31,149613.9546986453
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64719,16720,zip,PA,PA,Austin,,Potter County,2012-12-31,106219.90846935975
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64748,16822,zip,PA,PA,Beech Creek,"Lock Haven, PA",Clinton County,2023-04-30,171525.35109706287
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64787,16868,zip,PA,PA,Pine Grove Mills,"State College, PA",Centre County,2015-09-30,166029.1208611263
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64830,16946,zip,PA,PA,Tioga,,Tioga County,2005-01-31,96641.9044512261
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64839,17006,zip,PA,PA,Blain,"Harrisburg-Carlisle, PA",Perry County,2022-10-31,194484.1637630528
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64851,17019,zip,PA,PA,Dillsburg,"York-Hanover, PA",York County,2004-03-31,168180.08816815444
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64864,17033,zip,PA,PA,Hershey,"Harrisburg-Carlisle, PA",Dauphin County,2025-05-31,386124.46666992345
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64894,17063,zip,PA,PA,Milroy,"Lewistown, PA",Mifflin County,2022-08-31,158908.26295654057
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,64920,17090,zip,PA,PA,Shermans Dale,"Harrisburg-Carlisle, PA",Perry County,2024-06-30,319584.0102691795
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65055,17364,zip,PA,PA,Thomasville,"York-Hanover, PA",York County,2020-09-30,225779.22933455696
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65066,17404,zip,PA,PA,York,"York-Hanover, PA",York County,2009-04-30,152389.7739110102
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65097,17538,zip,PA,PA,Salunga,"Lancaster, PA",Lancaster County,2019-04-30,263833.4183905628
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65106,17554,zip,PA,PA,Mountville,"Lancaster, PA",Lancaster County,2003-06-30,133148.45689292497
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65218,17851,zip,PA,PA,Mount Carmel,"Sunbury, PA",Northumberland County,2016-11-30,41256.495646215124
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65233,17870,zip,PA,PA,Selinsgrove,"Selinsgrove, PA",Snyder County,2025-08-31,233669.59923352394
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65308,18020,zip,PA,PA,Bethlehem,"Allentown-Bethlehem-Easton, PA-NJ",Northampton County,2007-03-31,290583.7737480642
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65311,18031,zip,PA,PA,Breinigsville,"Allentown-Bethlehem-Easton, PA-NJ",Lehigh County,2005-08-31,253167.56577639855
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65416,18322,zip,PA,PA,Brodheadsville,"East Stroudsburg, PA",Monroe County,2025-01-31,345003.707269791
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65483,18444,zip,PA,PA,Moscow,"Scranton--Wilkes-Barre, PA",Lackawanna County,2017-05-31,156159.9356780318
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65558,18643,zip,PA,PA,Exeter,"Scranton--Wilkes-Barre, PA",Luzerne County,2007-08-31,118894.80725522774
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65622,18853,zip,PA,PA,Wyalusing,"Sayre, PA",Bradford County,2023-10-31,212760.5740582568
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65629,18914,zip,PA,PA,Chalfont,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Bucks County,2014-12-31,344572.6951325425
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65634,18920,zip,PA,PA,Erwinna,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Bucks County,2024-03-31,637043.494625352
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65677,18974,zip,PA,PA,Warminster,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Bucks County,2001-04-30,173441.91378380675
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65692,19010,zip,PA,PA,Bryn Mawr,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Montgomery County,2004-09-30,445160.4278228613
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65741,19066,zip,PA,PA,Merion Station,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Montgomery County,2017-10-31,602522.321060884
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65772,19104,zip,PA,PA,Philadelphia,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Philadelphia County,2009-10-31,141171.1828550327
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65867,19342,zip,PA,PA,Glen Mills,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",Delaware County,2010-02-28,347815.7879119682
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65971,19504,zip,PA,PA,Barto,"Reading, PA",Berks County,2022-07-31,398183.8742942918
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,65996,19541,zip,PA,PA,Mohrsville,"Reading, PA",Berks County,2017-07-31,212082.85218493314
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66023,19610,zip,PA,PA,Wyomissing,"Reading, PA",Berks County,2021-03-31,279672.3020213453
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66031,19707,zip,DE,DE,Hockessin,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",New Castle County,2020-02-29,393960.1275012249
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66151,20032,zip,DC,DC,Washington,"Washington-Arlington-Alexandria, DC-VA-MD-WV",District of Columbia,2011-08-31,140406.24311799055
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66270,20184,zip,VA,VA,Upperville,"Washington-Arlington-Alexandria, DC-VA-MD-WV",Loudoun County,2016-08-31,742236.7111397212
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66507,20616,zip,MD,MD,Bryans Road,"Washington-Arlington-Alexandria, DC-VA-MD-WV",Charles County,2023-03-31,396758.23698988726
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66513,20622,zip,MD,MD,Charlotte Hall,"Washington-Arlington-Alexandria, DC-VA-MD-WV",Charles County,2009-07-31,370198.4504486816
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66540,20662,zip,MD,MD,Nanjemoy,"Washington-Arlington-Alexandria, DC-VA-MD-WV",Charles County,2022-06-30,360876.5919935181
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66567,20707,zip,MD,MD,Laurel,"Washington-Arlington-Alexandria, DC-VA-MD-WV",Prince Georges County,2005-05-31,270922.6634366636
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66615,20765,zip,MD,MD,Galesville,"Baltimore-Columbia-Towson, MD",Anne Arundel County,2013-10-31,424509.36838058237
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66624,20776,zip,MD,MD,Harwood,"Baltimore-Columbia-Towson, MD",Anne Arundel County,2008-04-30,582376.3979838736
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66629,20782,zip,MD,MD,Hyattsville,"Washington-Arlington-Alexandria, DC-VA-MD-WV",Prince Georges County,2020-12-31,392622.55063781893
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66817,21207,zip,MD,MD,Lochearn,"Baltimore-Columbia-Towson, MD",Baltimore County,2018-06-30,186620.5457525635
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66850,21244,zip,MD,MD,Windsor Mill,"Baltimore-Columbia-Towson, MD",Baltimore County,2018-07-31,223658.6562190842
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66896,21529,zip,MD,MD,Cumberland,"Cumberland, MD-WV",Allegany County,2009-07-31,129884.82452912843
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66897,21530,zip,MD,MD,Flintstone,"Cumberland, MD-WV",Allegany County,2018-09-30,140158.35988885016
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66974,21677,zip,MD,MD,Church Creek,"Cambridge, MD",Dorchester County,2001-08-31,167694.5609087233
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,66974,21677,zip,MD,MD,Church Creek,"Cambridge, MD",Dorchester County,2021-06-30,370852.56419691676
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67036,21778,zip,MD,MD,Rocky Ridge,"Washington-Arlington-Alexandria, DC-VA-MD-WV",Frederick County,2009-11-30,258554.79918532644
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67121,22031,zip,VA,VA,Fairfax,"Washington-Arlington-Alexandria, DC-VA-MD-WV",Fairfax County,2025-03-31,758207.8129970188
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67135,22046,zip,VA,VA,Falls Church,"Washington-Arlington-Alexandria, DC-VA-MD-WV",Falls Church City,2021-02-28,826344.9380931057
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67173,22172,zip,VA,VA,Triangle,"Washington-Arlington-Alexandria, DC-VA-MD-WV",Prince William County,2021-10-31,454695.8176040025
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67222,22304,zip,VA,VA,Alexandria,"Washington-Arlington-Alexandria, DC-VA-MD-WV",Alexandria City,2004-08-31,322157.43282986473
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67224,22306,zip,VA,VA,Alexandria,"Washington-Arlington-Alexandria, DC-VA-MD-WV",Fairfax County,2009-07-31,322564.38852803555
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67245,22405,zip,VA,VA,Fredericksburg,"Washington-Arlington-Alexandria, DC-VA-MD-WV",Stafford County,2025-01-31,459567.063374262
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67360,22713,zip,VA,VA,Boston,"Washington-Arlington-Alexandria, DC-VA-MD-WV",Culpeper County,2003-02-28,180105.07866021423
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67436,22920,zip,VA,VA,Afton,"Charlottesville, VA",Nelson County,2021-08-31,355709.0517114263
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67548,23120,zip,VA,VA,Moseley,"Richmond, VA",Chesterfield County,2007-02-28,398026.3571060752
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67657,23322,zip,VA,VA,Chesapeake,"Virginia Beach-Norfolk-Newport News, VA-NC",Chesapeake City,2004-07-31,246391.48329145403
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67747,23503,zip,VA,VA,Norfolk,"Virginia Beach-Norfolk-Newport News, VA-NC",Norfolk City,2014-05-31,175458.75238540058
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67748,23504,zip,VA,VA,Norfolk,"Virginia Beach-Norfolk-Newport News, VA-NC",Norfolk City,2007-02-28,182801.4468800864
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67760,23517,zip,VA,VA,Norfolk,"Virginia Beach-Norfolk-Newport News, VA-NC",Norfolk City,2009-01-31,255155.00442348502
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67785,23664,zip,VA,VA,Hampton,"Virginia Beach-Norfolk-Newport News, VA-NC",Hampton City,2023-05-31,307769.3420103698
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67802,23704,zip,VA,VA,Portsmouth,"Virginia Beach-Norfolk-Newport News, VA-NC",Portsmouth City,2020-08-31,159544.88399380475
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67816,23828,zip,VA,VA,Branchville,"Virginia Beach-Norfolk-Newport News, VA-NC",Southampton County,2022-09-30,172385.32392334825
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67846,23874,zip,VA,VA,Newsoms,"Virginia Beach-Norfolk-Newport News, VA-NC",Southampton County,2026-01-31,210314.10221058215
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,67884,23942,zip,VA,VA,Green Bay,,Lunenburg County,2015-10-31,134599.1492890476
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68016,24149,zip,VA,VA,Riner,"Blacksburg-Christiansburg, VA",Montgomery County,2005-10-31,190106.1486066703
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68110,24352,zip,VA,VA,Laurel Fork,,Carroll County,2023-04-30,195035.49080821316
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68148,24448,zip,VA,VA,Iron Gate,,Alleghany County,2021-09-30,105376.29598361855
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68151,24458,zip,VA,VA,McDowell,,Highland County,2024-08-31,289373.87239264493
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68198,24538,zip,VA,VA,Concord,"Lynchburg, VA",Appomattox County,2024-02-29,256352.6381523919
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68380,24946,zip,WV,WV,Hillsboro,,Pocahontas County,2016-04-30,91979.0439598022
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68515,25213,zip,WV,WV,Winfield,"Huntington-Ashland, WV-KY-OH",Putnam County,2022-05-31,246815.11802024514
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68530,25259,zip,WV,WV,Looneyville,,Roane County,2023-03-31,141029.838731334
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68549,25302,zip,WV,WV,Charleston,"Charleston, WV",Kanawha County,2023-05-31,105704.34717878822
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68661,25570,zip,WV,WV,Wayne,"Huntington-Ashland, WV-KY-OH",Wayne County,2006-06-30,94545.112071603
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68667,25607,zip,WV,WV,Amherstdale,"Mount Gay-Shamrock, WV",Logan County,2026-05-31,95162.26200847112
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68694,25661,zip,WV,WV,Chattaroy,,Mingo County,2024-12-31,86570.46832317498
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68807,25901,zip,WV,WV,Oak Hill,"Beckley, WV",Fayette County,2022-12-31,131228.36509999188
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68865,26040,zip,WV,WV,Glen Dale,"Wheeling, WV-OH",Marshall County,2014-07-31,48688.41516624498
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68889,26137,zip,WV,WV,Grantsville,,Calhoun County,2025-10-31,95763.03685276088
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,68914,26181,zip,WV,WV,Washington,"Parkersburg-Vienna, WV",Wood County,2011-06-30,125219.27890498267
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69030,26447,zip,WV,WV,Walkersville,,Lewis County,2021-04-30,141020.25289379133
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69060,26554,zip,WV,WV,Pleasant Valley,"Fairmont, WV",Marion County,2017-04-30,122112.33405654988
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69170,27013,zip,NC,NC,Cleveland,"Charlotte-Concord-Gastonia, NC-SC",Rowan County,2021-07-31,243761.1727397471
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69172,27016,zip,NC,NC,Danbury,"Winston-Salem, NC",Stokes County,2019-07-31,133553.94011198924
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69256,27244,zip,NC,NC,Elon,"Burlington, NC",Alamance County,2011-06-30,145528.75554473605
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69273,27282,zip,NC,NC,Jamestown,"Greensboro-High Point, NC",Guilford County,2015-01-31,173638.88246812305
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69338,27408,zip,NC,NC,Greensboro,"Greensboro-High Point, NC",Guilford County,2019-07-31,224385.8329483182
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69368,27509,zip,NC,NC,Butner,"Durham-Chapel Hill, NC",Granville County,2010-09-30,112190.08149012609
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69377,27518,zip,NC,NC,Cary,"Raleigh-Cary, NC",Wake County,2020-08-31,441199.982667615
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69377,27518,zip,NC,NC,Cary,"Raleigh-Cary, NC",Wake County,2021-11-30,560690.0552891941
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69530,27831,zip,NC,NC,Gaston,"Roanoke Rapids, NC",Northampton County,2016-06-30,41284.790392074494
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69559,27863,zip,NC,NC,Pikeville,"Goldsboro, NC",Wayne County,2017-10-31,139525.38476275827
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69560,27864,zip,NC,NC,Pinetops,"Rocky Mount, NC",Edgecombe County,2023-02-28,134673.4256871729
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69582,27886,zip,NC,NC,Tarboro,"Rocky Mount, NC",Edgecombe County,2003-06-30,67770.60301645864
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69588,27892,zip,NC,NC,Williamston,,Martin County,2019-07-31,89995.33388135275
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69592,27896,zip,NC,NC,Wilson,"Wilson, NC",Wilson County,2020-01-31,170314.0752403048
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69597,27910,zip,NC,NC,Ahoskie,,Hertford County,2015-11-30,70709.683010415
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69615,27936,zip,NC,NC,Frisco,"Kill Devil Hills, NC",Dare County,2010-06-30,277032.18977110996
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69615,27936,zip,NC,NC,Frisco,"Kill Devil Hills, NC",Dare County,2018-06-30,308545.5908917521
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69642,27970,zip,NC,NC,Roper,,Washington County,2012-04-30,72154.42978834345
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69676,28034,zip,NC,NC,Dallas,"Charlotte-Concord-Gastonia, NC-SC",Gaston County,2007-05-31,127819.3963653699
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69704,28083,zip,NC,NC,Kannapolis,"Charlotte-Concord-Gastonia, NC-SC",Cabarrus County,2024-01-31,261092.6597667633
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69712,28097,zip,NC,NC,Locust,"Albemarle, NC",Stanly County,2009-08-31,173667.15229904832
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69766,28203,zip,NC,NC,Charlotte,"Charlotte-Concord-Gastonia, NC-SC",Mecklenburg County,2018-12-31,456624.2614581892
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69851,28318,zip,NC,NC,Autryville,"Fayetteville, NC",Sampson County,2008-12-31,93645.89732863217
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69907,28382,zip,NC,NC,Roseboro,"Fayetteville, NC",Sampson County,2005-08-31,53732.74781056285
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69912,28387,zip,NC,NC,Southern Pines,"Pinehurst-Southern Pines, NC",Moore County,2021-03-31,309322.0108814005
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69914,28390,zip,NC,NC,Spring Lake,"Fayetteville, NC",Harnett County,2006-04-30,126244.39055436822
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69940,28425,zip,NC,NC,Burgaw,"Wilmington, NC",Pender County,2024-03-31,277746.66086689103
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69941,28428,zip,NC,NC,Carolina Beach,"Wilmington, NC",New Hanover County,2012-04-30,224079.03674715964
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69952,28441,zip,NC,NC,Garland,,Sampson County,2007-09-30,51886.40725256039
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69968,28458,zip,NC,NC,Rose Hill,,Duplin County,2005-07-31,74289.9113151814
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69984,28480,zip,NC,NC,Wrightsville Beach,"Wilmington, NC",New Hanover County,2011-02-28,729009.0968814278
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,69996,28516,zip,NC,NC,Beaufort,"Morehead City, NC",Carteret County,2018-07-31,232463.2919566175
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70039,28573,zip,NC,NC,Pollocksville,"New Bern, NC",Jones County,2010-04-30,92990.89776045847
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70079,28626,zip,NC,NC,Fleetwood,,Ashe County,2025-06-30,405648.5253883934
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70126,28676,zip,NC,NC,State Road,"Mount Airy, NC",Surry County,2024-08-31,231866.2180105579
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70131,28681,zip,NC,NC,Taylorsville,"Hickory-Lenoir-Morganton, NC",Alexander County,2019-02-28,140975.5343877451
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70143,28694,zip,NC,NC,West Jefferson,,Ashe County,2013-12-31,180317.77543306127
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70192,28748,zip,NC,NC,Leicester,"Asheville, NC",Buncombe County,2026-04-30,422005.53697483026
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70208,28766,zip,NC,NC,Penrose,"Brevard, NC",Transylvania County,2025-12-31,412352.6171047892
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70250,28909,zip,NC,NC,Warne,,Clay County,2018-07-31,154172.25126065558
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70270,29040,zip,SC,SC,Dalzell,"Sumter, SC",Sumter County,2014-10-31,113606.74076195073
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70277,29048,zip,SC,SC,Eutawville,"Orangeburg, SC",Orangeburg County,2017-02-28,109404.6437769318
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70307,29107,zip,SC,SC,Norway,"Orangeburg, SC",Orangeburg County,2008-10-31,78565.9681651599
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70407,29330,zip,SC,SC,Cowpens,"Gaffney, SC",Cherokee County,2025-07-31,199546.69883311915
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70412,29335,zip,SC,SC,Enoree,"Spartanburg, SC",Spartanburg County,2026-06-30,203378.95904311942
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70415,29340,zip,SC,SC,Gaffney,"Gaffney, SC",Cherokee County,2018-01-31,117422.77508912567
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70485,29448,zip,SC,SC,Harleyville,"Charleston-North Charleston, SC",Dorchester County,2021-03-31,184176.28590734478
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70511,29483,zip,SC,SC,Summerville,"Charleston-North Charleston, SC",Dorchester County,2016-12-31,211365.45224123777
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70516,29492,zip,SC,SC,Charleston,"Charleston-North Charleston, SC",Berkeley County,2025-03-31,952659.6473927005
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70611,29628,zip,SC,SC,Calhoun Falls,,Abbeville County,2019-01-31,65463.573343353
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70617,29635,zip,SC,SC,Cleveland,"Greenville-Anderson, SC",Greenville County,2009-11-30,157492.84512766133
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70619,29638,zip,SC,SC,Donalds,"Greenwood, SC",Greenwood County,2005-03-31,78870.28392910298
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70623,29642,zip,SC,SC,Easley,"Greenville-Anderson, SC",Pickens County,2016-03-31,186154.32838274795
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70635,29654,zip,SC,SC,Honea Path,"Greenville-Anderson, SC",Anderson County,2018-06-30,120473.77628809678
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70658,29681,zip,SC,SC,Simpsonville,"Greenville-Anderson, SC",Greenville County,2016-08-31,225572.35406544514
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70662,29685,zip,SC,SC,Sunset,"Greenville-Anderson, SC",Pickens County,2002-07-31,407003.6451311388
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70670,29693,zip,SC,SC,Westminster,"Seneca, SC",Oconee County,2024-04-30,207797.87553257906
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70708,29803,zip,SC,SC,Aiken,"Augusta-Richmond County, GA-SC",Aiken County,2010-11-30,190017.98723618043
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70755,29906,zip,SC,SC,Beaufort,"Hilton Head Island-Bluffton, SC",Beaufort County,2026-08-31,355581.700710223
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70763,29915,zip,SC,SC,Bluffton,"Hilton Head Island-Bluffton, SC",Beaufort County,2024-03-31,634141.1826543536
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,70789,30002,zip,GA,GA,Avondale Estates,"Atlanta-Sandy Springs-Alpharetta, GA",Dekalb County,2011-03-31,204512.71841495417
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71001,30274,zip,GA,GA,Riverdale,"Atlanta-Sandy Springs-Alpharetta, GA",Clayton County,2002-02-28,94424.01546607919
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71018,30296,zip,GA,GA,Riverdale,"Atlanta-Sandy Springs-Alpharetta, GA",Clayton County,2014-05-31,73115.88057623764
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71034,30314,zip,GA,GA,Atlanta,"Atlanta-Sandy Springs-Alpharetta, GA",Fulton County,2024-01-31,261329.26706345263
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71076,30360,zip,GA,GA,Dunwoody,"Atlanta-Sandy Springs-Alpharetta, GA",Dekalb County,2004-03-31,192136.70275892832
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71109,30413,zip,GA,GA,Davisboro,"Dublin, GA",Washington County,2020-04-30,113415.77891538544
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71176,30528,zip,GA,GA,Cleveland,,White County,2022-10-31,282138.08645731607
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71202,30558,zip,GA,GA,Maysville,"Jefferson, GA",Banks County,2023-05-31,299884.617557199
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71229,30605,zip,GA,GA,Athens,"Athens-Clarke County, GA",Clarke County,2011-02-28,144815.20273539316
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71291,30728,zip,GA,GA,Lafayette,"Chattanooga, TN-GA",Walker County,2023-11-30,216633.21601290707
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71297,30735,zip,GA,GA,Industrial,"Calhoun, GA",Gordon County,2017-06-30,109699.17647756495
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71399,31047,zip,GA,GA,Kathleen,"Warner Robins, GA",Houston County,2020-04-30,237948.5021287057
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71420,31071,zip,GA,GA,Pineview,,Pulaski County,2003-09-30,67961.6479954711
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71435,31089,zip,GA,GA,Tennille,"Dublin, GA",Washington County,2015-02-28,83999.7012565364
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71519,31404,zip,GA,GA,Savannah,"Savannah, GA",Chatham County,2022-10-31,232783.06007618608
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71532,31419,zip,GA,GA,Savannah,"Savannah, GA",Chatham County,2013-11-30,147686.83298496704
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71542,31513,zip,GA,GA,Baxley,,Appling County,2009-10-31,95737.3651947641
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71585,31568,zip,GA,GA,White Oak,"St. Marys, GA",Camden County,2016-09-30,124933.26067801694
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71589,31601,zip,GA,GA,Valdosta,"Valdosta, GA",Lowndes County,2003-06-30,108388.99635559232
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71612,31641,zip,GA,GA,Naylor,"Valdosta, GA",Lowndes County,2025-05-31,239967.89896154823
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71686,31801,zip,GA,GA,Box Springs,"Columbus, GA-AL",Talbot County,2008-02-29,143214.79072685572
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71750,32044,zip,FL,FL,Hampton,,Bradford County,2000-06-30,61979.95355648842
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71784,32096,zip,FL,FL,White Springs,"Lake City, FL",Hamilton County,2001-10-31,64087.93541100825
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71787,32102,zip,FL,FL,Astor,"Orlando-Kissimmee-Sanford, FL",Lake County,2000-03-31,111588.16394727147
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71811,32132,zip,FL,FL,Edgewater,"Deltona-Daytona Beach-Ormond Beach, FL",Volusia County,2003-07-31,94331.72134237735
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71824,32148,zip,FL,FL,Interlachen,"Palatka, FL",Putnam County,2022-12-31,153377.6817649347
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71824,32148,zip,FL,FL,Interlachen,"Palatka, FL",Putnam County,2026-04-30,166569.7300169073
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71859,32205,zip,FL,FL,Jacksonville,"Jacksonville, FL",Duval County,2016-04-30,123895.63259703456
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71907,32266,zip,FL,FL,Neptune Beach,"Jacksonville, FL",Duval County,2004-04-30,256536.90623513027
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71928,32317,zip,FL,FL,Tallahassee,"Tallahassee, FL",Leon County,2020-03-31,300974.42352321936
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71937,32328,zip,FL,FL,Eastpoint,,Franklin County,2020-09-30,525517.4167718412
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71949,32343,zip,FL,FL,Midway,"Tallahassee, FL",Gadsden County,2024-06-30,258495.51405704432
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,71989,32426,zip,FL,FL,Campbellton,,Jackson County,2007-04-30,109422.37340737144
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72000,32439,zip,FL,FL,Freeport,"Crestview-Fort Walton Beach-Destin, FL",Walton County,2021-09-30,354365.5672514085
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72020,32464,zip,FL,FL,Westville,"Crestview-Fort Walton Beach-Destin, FL",Holmes County,2006-03-31,158562.98149087958
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72026,32504,zip,FL,FL,Pensacola,"Pensacola-Ferry Pass-Brent, FL",Escambia County,2025-06-30,263166.78747155826
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72146,32686,zip,FL,FL,Reddick,"Ocala, FL",Marion County,2026-05-31,387464.3339688231
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72201,32767,zip,FL,FL,Paisley,"Orlando-Kissimmee-Sanford, FL",Lake County,2009-02-28,111997.43977519259
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72236,32810,zip,FL,FL,Orlando,"Orlando-Kissimmee-Sanford, FL",Orange County,2005-01-31,132070.1663523712
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72250,32826,zip,FL,FL,Orlando,"Orlando-Kissimmee-Sanford, FL",Orange County,2014-01-31,145021.0748693207
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72293,32905,zip,FL,FL,Palm Bay,"Palm Bay-Melbourne-Titusville, FL",Brevard County,2005-06-30,147680.43580079556
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72308,32927,zip,FL,FL,Cocoa,"Palm Bay-Melbourne-Titusville, FL",Brevard County,2019-08-31,193555.12647421472
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72312,32935,zip,FL,FL,Melbourne,"Palm Bay-Melbourne-Titusville, FL",Brevard County,2019-12-31,184132.78660176508
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72335,32966,zip,FL,FL,Vero Beach,"Sebastian-Vero Beach, FL",Indian River County,2023-07-31,368341.41294668027
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72345,33004,zip,FL,FL,Dania Beach,"Miami-Fort Lauderdale-Pompano Beach, FL",Broward County,2005-03-31,196886.00252271097
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72373,33035,zip,FL,FL,Homestead,"Miami-Fort Lauderdale-Pompano Beach, FL",Miami-Dade County,2010-03-31,76793.1699364679
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72384,33051,zip,FL,FL,Key Colony Beach,"Key West, FL",Monroe County,2024-10-31,931406.8262484396
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72443,33140,zip,FL,FL,Miami Beach,"Miami-Fort Lauderdale-Pompano Beach, FL",Miami-Dade County,2013-04-30,407395.6695788405
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72473,33170,zip,FL,FL,Miami,"Miami-Fort Lauderdale-Pompano Beach, FL",Miami-Dade County,2000-07-31,108214.69000643537
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72546,33327,zip,FL,FL,Weston,"Miami-Fort Lauderdale-Pompano Beach, FL",Broward County,2026-03-31,838464.4338177895
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72575,33408,zip,FL,FL,North Palm Beach,"Miami-Fort Lauderdale-Pompano Beach, FL",Palm Beach County,2017-10-31,361465.9728228685
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72606,33440,zip,FL,FL,Clewiston,"Clewiston, FL",Hendry County,2006-06-30,123666.57693274552
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72681,33565,zip,FL,FL,Plant City,"Tampa-St. Petersburg-Clearwater, FL",Hillsborough County,2019-01-31,235005.10799747892
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72719,33616,zip,FL,FL,Tampa,"Tampa-St. Petersburg-Clearwater, FL",Hillsborough County,2001-03-31,105542.43924140971
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72722,33619,zip,FL,FL,Tampa,"Tampa-St. Petersburg-Clearwater, FL",Hillsborough County,2009-03-31,107097.34032973337
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72773,33710,zip,FL,FL,Saint Petersburg,"Tampa-St. Petersburg-Clearwater, FL",Pinellas County,2011-04-30,113675.66960608949
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72774,33711,zip,FL,FL,Saint Petersburg,"Tampa-St. Petersburg-Clearwater, FL",Pinellas County,2017-03-31,124277.67373045931
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72776,33713,zip,FL,FL,Saint Petersburg,"Tampa-St. Petersburg-Clearwater, FL",Pinellas County,2022-07-31,363347.92600160046
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72810,33770,zip,FL,FL,Largo,"Tampa-St. Petersburg-Clearwater, FL",Pinellas County,2021-12-31,332235.0458196251
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72816,33776,zip,FL,FL,Seminole,"Tampa-St. Petersburg-Clearwater, FL",Pinellas County,2004-08-31,217729.4828719088
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72865,33855,zip,FL,FL,Lake Wales,"Lakeland-Winter Haven, FL",Polk County,2024-01-31,291649.976570395
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,72901,33908,zip,FL,FL,Fort Myers,"Cape Coral-Fort Myers, FL",Lee County,2000-07-31,151911.0489013227
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73002,34108,zip,FL,FL,Naples,"Naples-Marco Island, FL",Collier County,2008-04-30,647283.4543182865
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73057,34238,zip,FL,FL,Sarasota,"North Port-Sarasota-Bradenton, FL",Sarasota County,2015-08-31,335629.7417593533
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73071,34269,zip,FL,FL,Arcadia,"Arcadia, FL",De Soto County,2019-08-31,191212.2253656099
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73083,34285,zip,FL,FL,Venice,"North Port-Sarasota-Bradenton, FL",Sarasota County,2004-07-31,228083.0833641641
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73116,34470,zip,FL,FL,Ocala,"Ocala, FL",Marion County,2021-10-31,180752.70416323378
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73136,34498,zip,FL,FL,Yankeetown,"Gainesville, FL",Levy County,2009-05-31,139400.02752754264
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73138,34602,zip,FL,FL,Brooksville,"Tampa-St. Petersburg-Clearwater, FL",Hernando County,2017-11-30,170851.58594315877
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73146,34610,zip,FL,FL,Spring Hill,"Tampa-St. Petersburg-Clearwater, FL",Pasco County,2010-02-28,159944.20354147616
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73173,34685,zip,FL,FL,Palm Harbor,"Tampa-St. Petersburg-Clearwater, FL",Pinellas County,2026-02-28,478594.0406602898
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73183,34711,zip,FL,FL,Clermont,"Orlando-Kissimmee-Sanford, FL",Lake County,2017-08-31,250487.4713703074
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73191,34736,zip,FL,FL,Groveland,"Orlando-Kissimmee-Sanford, FL",Lake County,2024-03-31,390314.2108952706
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73285,35046,zip,AL,AL,Clanton,"Birmingham-Hoover, AL",Chilton County,2022-12-31,233153.1934335058
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73316,35091,zip,AL,AL,Kimberly,"Birmingham-Hoover, AL",Jefferson County,2024-12-31,298134.2635289132
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73347,35146,zip,AL,AL,Springville,"Birmingham-Hoover, AL",Saint Clair County,2016-05-31,203337.63704340495
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73384,35214,zip,AL,AL,Forestdale,"Birmingham-Hoover, AL",Jefferson County,2017-02-28,82110.61960138388
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73556,35634,zip,AL,AL,Saint Florian,"Florence-Muscle Shoals, AL",Lauderdale County,2020-07-31,195988.8077159907
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73593,35755,zip,AL,AL,Langston,"Albertville, AL",Marshall County,2025-11-30,267492.02970671136
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73660,35967,zip,AL,AL,Fort Payne,"Fort Payne, AL",De Kalb County,2021-08-31,155990.34993333524
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73680,36005,zip,AL,AL,Louisville,"Troy, AL",Pike County,2017-08-31,123416.60301596567
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73792,36256,zip,AL,AL,Daviston,"Alexander City, AL",Tallapoosa County,2012-03-31,85432.81105321569
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73799,36264,zip,AL,AL,Heflin,,Cleburne County,2014-10-31,108183.0905963538
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73807,36273,zip,AL,AL,Ranburne,,Cleburne County,2016-01-31,117700.80442081724
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73830,36321,zip,AL,AL,Cowarts,"Dothan, AL",Houston County,2017-08-31,106407.52876303752
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73854,36401,zip,AL,AL,Evergreen,,Conecuh County,2024-10-31,132141.49125725208
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,73947,36575,zip,AL,AL,Semmes,"Mobile, AL",Mobile County,2019-07-31,160138.33944311956
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74103,37015,zip,TN,TN,Ashland City,"Nashville-Davidson--Murfreesboro--Franklin, TN",Cheatham County,2011-10-31,131534.68165930387
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74142,37061,zip,TN,TN,Erin,,Houston County,2019-04-30,120276.09417131759
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74171,37095,zip,TN,TN,Liberty,"Nashville-Davidson--Murfreesboro--Franklin, TN",Dekalb County,2001-10-31,65452.55822608061
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74192,37135,zip,TN,TN,Nolensville,"Nashville-Davidson--Murfreesboro--Franklin, TN",Williamson County,2001-05-31,222835.69292965624
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74215,37171,zip,TN,TN,Southside,"Clarksville, TN-KY",Montgomery County,2024-10-31,381232.0653692033
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74239,37208,zip,TN,TN,Nashville,"Nashville-Davidson--Murfreesboro--Franklin, TN",Davidson County,2020-10-31,345473.17799957894
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74288,37313,zip,TN,TN,Coalmont,,Grundy County,2017-11-30,119280.07735923427
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74308,37334,zip,TN,TN,Fayetteville,,Lincoln County,2001-07-31,90411.70700463827
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74310,37336,zip,TN,TN,Georgetown,"Chattanooga, TN-GA",Meigs County,2001-04-30,116890.0286480537
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74317,37343,zip,TN,TN,Hixson,"Chattanooga, TN-GA",Hamilton County,2002-09-30,149922.8610754111
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74403,37650,zip,TN,TN,Erwin,"Johnson City, TN",Unicoi County,2024-04-30,218822.93670745954
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74459,37752,zip,TN,TN,Harrogate,,Claiborne County,2018-04-30,142077.01153180382
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74460,37753,zip,TN,TN,Hartford,"Newport, TN",Cocke County,2023-11-30,178321.6041493105
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74502,37829,zip,TN,TN,Oakdale,"Knoxville, TN",Morgan County,2020-05-31,135039.4022384918
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74528,37870,zip,TN,TN,Speedwell,"Knoxville, TN",Claiborne County,2008-01-31,92589.98438243818
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74533,37876,zip,TN,TN,Sevierville,"Sevierville, TN",Sevier County,2018-05-31,219704.10984961336
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74614,38049,zip,TN,TN,Braden,"Memphis, TN-MS-AR",Fayette County,2003-03-31,98101.3294033321
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74645,38107,zip,TN,TN,Memphis,"Memphis, TN-MS-AR",Shelby County,2010-03-31,47214.46363448971
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74652,38114,zip,TN,TN,Memphis,"Memphis, TN-MS-AR",Shelby County,2004-05-31,53368.021690955175
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74795,38369,zip,TN,TN,Rutherford,"Jackson, TN",Gibson County,2023-09-30,144104.2950602305
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74827,38459,zip,TN,TN,Frankewing,,Lincoln County,2022-03-31,282681.5653224576
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74873,38559,zip,TN,TN,Quebeck,,Van Buren County,2013-07-31,95685.24373738724
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,74891,38580,zip,TN,TN,Rickman,"Cookeville, TN",Overton County,2011-08-31,122348.21483967909
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75154,39114,zip,MS,MS,Mendenhall,"Jackson, MS",Simpson County,2014-10-31,111553.18190780653
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75198,39183,zip,MS,MS,Vicksburg,"Vicksburg, MS",Warren County,2018-07-31,135649.74668084554
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75207,39203,zip,MS,MS,Jackson,"Jackson, MS",Hinds County,2017-08-31,37271.6563494549
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75325,39483,zip,MS,MS,Kokomo,,Marion County,2015-04-30,104332.60508874174
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75432,39813,zip,GA,GA,Arlington,,Calhoun County,2017-09-30,61732.971562203595
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75437,39823,zip,GA,GA,Blakely,,Early County,2012-01-31,69511.4001070056
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75472,40009,zip,KY,KY,Bradfordsville,"Campbellsville, KY",Marion County,2013-03-31,74648.91990971928
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75479,40019,zip,KY,KY,Eminence,"Louisville/Jefferson County, KY-IN",Henry County,2018-11-30,129295.65984359277
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75498,40050,zip,KY,KY,New Castle,"Louisville/Jefferson County, KY-IN",Henry County,2023-03-31,188021.75464356146
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75499,40051,zip,KY,KY,New Haven,"Bardstown, KY",Nelson County,2026-04-30,209979.15009048567
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75502,40056,zip,KY,KY,Pewee Valley,"Louisville/Jefferson County, KY-IN",Oldham County,2012-05-31,179496.29207378952
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75564,40210,zip,KY,KY,Louisville,"Louisville/Jefferson County, KY-IN",Jefferson County,2017-10-31,34148.811216177106
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75576,40222,zip,KY,KY,Louisville,"Louisville/Jefferson County, KY-IN",Jefferson County,2022-05-31,346945.0993711735
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75671,40403,zip,KY,KY,Berea,"Richmond-Berea, KY",Madison County,2002-10-31,93099.11645770715
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75683,40444,zip,KY,KY,Lancaster,,Garrard County,2009-10-31,103577.01503269676
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75693,40468,zip,KY,KY,Perryville,"Danville, KY",Boyle County,2011-05-31,98139.82527392554
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75700,40486,zip,KY,KY,Tyner,,Jackson County,2025-07-31,182456.63017795305
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75716,40513,zip,KY,KY,Lexington,"Lexington-Fayette, KY",Fayette County,2022-07-31,474470.0215692507
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75717,40514,zip,KY,KY,Lexington,"Lexington-Fayette, KY",Fayette County,2008-03-31,182815.86002551322
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75854,40988,zip,KY,KY,Helton,"Middlesborough, KY",Bell County,2024-08-31,84644.70664082935
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75859,41002,zip,KY,KY,Augusta,"Cincinnati, OH-KY-IN",Bracken County,2005-09-30,65501.503276459545
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,75879,41034,zip,KY,KY,Dover,"Maysville, KY",Mason County,2023-04-30,170906.9054950154
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76084,41636,zip,KY,KY,Hi Hat,,Floyd County,2022-09-30,90229.0442148549
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76109,41723,zip,KY,KY,Busy,,Perry County,2022-02-28,108422.41010769554
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76157,41837,zip,KY,KY,Mayking,,Letcher County,2018-08-31,57894.91999315224
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76185,42024,zip,KY,KY,Barlow,"Paducah, KY-IL",Ballard County,2021-09-30,99587.31786900864
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76228,42086,zip,KY,KY,West Paducah,"Paducah, KY-IL",McCracken County,2008-09-30,116861.79770143308
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76366,42445,zip,KY,KY,Princeton,,Caldwell County,2008-02-29,68239.87016646603
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76374,42458,zip,KY,KY,Spottsville,"Evansville, IN-KY",Henderson County,2017-12-31,111912.72764329753
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76383,42503,zip,KY,KY,Somerset,"Somerset, KY",Pulaski County,2001-04-30,83919.65241797369
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76388,42533,zip,KY,KY,Ferguson,"Somerset, KY",Pulaski County,2025-07-31,172402.206831929
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76389,42539,zip,KY,KY,Liberty,,Casey County,2016-09-30,75560.08245429251
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76390,42541,zip,KY,KY,Middleburg,,Casey County,2026-01-31,150542.2961994428
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76481,43037,zip,OH,OH,Gambier,"Mount Vernon, OH",Knox County,2015-10-31,93605.54863770817
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76498,43065,zip,OH,OH,Powell,"Columbus, OH",Delaware County,2010-08-31,268692.3930426168
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76521,43103,zip,OH,OH,Ashville,"Columbus, OH",Pickaway County,2021-05-31,272206.70284546976
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76546,43143,zip,OH,OH,Mount Sterling,"Columbus, OH",Pickaway County,2011-07-31,122787.05881182959
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76557,43154,zip,OH,OH,Stoutsville,"Columbus, OH",Fairfield County,2005-05-31,172581.84025987625
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76571,43202,zip,OH,OH,Columbus,"Columbus, OH",Franklin County,2013-12-31,183840.5338191701
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76571,43202,zip,OH,OH,Columbus,"Columbus, OH",Franklin County,2017-05-31,245707.604064432
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76575,43206,zip,OH,OH,Columbus,"Columbus, OH",Franklin County,2023-05-31,292530.44976866426
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76627,43319,zip,OH,OH,East Liberty,"Bellefontaine, OH",Logan County,2026-09-30,293057.22338440927
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76647,43343,zip,OH,OH,Quincy,"Bellefontaine, OH",Logan County,2006-11-30,107882.06022284429
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76679,43437,zip,OH,OH,Cygnet,"Toledo, OH",Wood County,2022-06-30,112090.98170590894
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76705,43501,zip,OH,OH,Alvordton,,Williams County,2015-11-30,79653.67019320915
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76743,43549,zip,OH,OH,Ney,"Defiance, OH",Defiance County,2015-09-30,104040.21447115396
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76755,43566,zip,OH,OH,Waterville,"Toledo, OH",Lucas County,2005-01-31,178445.88795338603
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76825,43749,zip,OH,OH,Kimbolton,"Cambridge, OH",Guernsey County,2009-01-31,58445.08256305385
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76866,43830,zip,OH,OH,Nashport,"Zanesville, OH",Muskingum County,2010-08-31,140758.7536047861
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76895,43930,zip,OH,OH,Hammondsville,"Weirton-Steubenville, WV-OH",Jefferson County,2024-07-31,175298.64048274723
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76902,43938,zip,OH,OH,Mingo Junction,"Weirton-Steubenville, WV-OH",Jefferson County,2025-03-31,93328.55930345769
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76938,44004,zip,OH,OH,Ashtabula,"Ashtabula, OH",Ashtabula County,2024-07-31,138867.22127831078
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76946,44023,zip,OH,OH,Chagrin Falls,"Cleveland-Elyria, OH",Geauga County,2017-10-31,300936.6170075166
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,76956,44040,zip,OH,OH,Gates Mills,"Cleveland-Elyria, OH",Cuyahoga County,2022-10-31,604091.3614732441
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77021,44121,zip,OH,OH,Cleveland Heights,"Cleveland-Elyria, OH",Cuyahoga County,2015-06-30,78972.23320931202
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77107,44278,zip,OH,OH,Tallmadge,"Akron, OH",Summit County,2015-04-30,150106.03765920506
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77178,44442,zip,OH,OH,New Middletown,"Youngstown-Warren-Boardman, OH-PA",Mahoning County,2001-03-31,119660.47040035816
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77179,44443,zip,OH,OH,New Springfield,"Youngstown-Warren-Boardman, OH-PA",Mahoning County,2023-12-31,207030.67882484393
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77215,44511,zip,OH,OH,Youngstown,"Youngstown-Warren-Boardman, OH-PA",Mahoning County,2018-02-28,65784.764749373
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77229,44611,zip,OH,OH,Big Prairie,,Holmes County,2012-12-31,112619.94627328096
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77306,44706,zip,OH,OH,Canton,"Canton-Massillon, OH",Stark County,2001-02-28,66115.70524911558
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77315,44720,zip,OH,OH,North Canton,"Canton-Massillon, OH",Stark County,2012-02-29,134381.5008962371
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77346,44837,zip,OH,OH,Greenwich,"Norwalk, OH",Huron County,2001-06-30,72268.08355671952
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77577,45315,zip,OH,OH,Clayton,"Dayton-Kettering, OH",Montgomery County,2022-06-30,239688.46444997485
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77633,45378,zip,OH,OH,Verona,"Dayton-Kettering, OH",Preble County,2017-07-31,84439.09134506894
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77656,45415,zip,OH,OH,Clayton,"Dayton-Kettering, OH",Montgomery County,2002-04-30,138207.6290565317
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77677,45440,zip,OH,OH,Kettering,"Dayton-Kettering, OH",Greene County,2021-08-31,248464.42976641186
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77694,45503,zip,OH,OH,Springfield,"Springfield, OH",Clark County,2023-10-31,164731.32159452795
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77714,45631,zip,OH,OH,Gallipolis,"Point Pleasant, WV-OH",Gallia County,2001-12-31,85770.02408070643
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77730,45653,zip,OH,OH,Minford,"Portsmouth, OH",Scioto County,2015-08-31,112027.21647641237
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77836,45821,zip,OH,OH,Cecil,,Paulding County,2020-03-31,112847.39992025302
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77842,45831,zip,OH,OH,Continental,,Putnam County,2017-10-31,109596.22095698149
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77887,45882,zip,OH,OH,Rockford,"Celina, OH",Mercer County,2020-12-31,148565.4812293177
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77918,46032,zip,IN,IN,Carmel,"Indianapolis-Carmel-Anderson, IN",Hamilton County,2011-01-31,268427.35850687156
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77948,46069,zip,IN,IN,Sheridan,"Indianapolis-Carmel-Anderson, IN",Hamilton County,2022-10-31,288398.90060394956
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,77991,46149,zip,IN,IN,Lizton,"Indianapolis-Carmel-Anderson, IN",Hendricks County,2019-02-28,211441.4422581809
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78006,46167,zip,IN,IN,Pittsboro,"Indianapolis-Carmel-Anderson, IN",Hendricks County,2014-11-30,183468.00049289604
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78024,46205,zip,IN,IN,Indianapolis,"Indianapolis-Carmel-Anderson, IN",Marion County,2004-03-31,66699.32603723597
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78032,46217,zip,IN,IN,Indianapolis,"Indianapolis-Carmel-Anderson, IN",Marion County,2004-08-31,117201.31171864002
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78100,46342,zip,IN,IN,Hobart,"Chicago-Naperville-Elgin, IL-IN-WI",Lake County,2025-09-30,235560.41029771185
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78130,46391,zip,IN,IN,Westville,"Michigan City-La Porte, IN",La Porte County,2010-03-31,166103.65671293947
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78174,46545,zip,IN,IN,Mishawaka,"South Bend-Mishawaka, IN-MI",Saint Joseph County,2022-12-31,179789.3108169899
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78278,46795,zip,IN,IN,Wolcottville,,Lagrange County,2018-03-31,178634.74178728438
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78375,46970,zip,IN,IN,Peru,"Peru, IN",Miami County,2021-10-31,109871.65555178146
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78412,47025,zip,IN,IN,Bright,"Cincinnati, OH-KY-IN",Dearborn County,2015-04-30,156083.30324423045
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78442,47120,zip,IN,IN,Fredericksburg,"Louisville/Jefferson County, KY-IN",Washington County,2018-04-30,139818.0877914758
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78447,47126,zip,IN,IN,Henryville,"Louisville/Jefferson County, KY-IN",Clark County,2011-10-31,148940.88237862554
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78471,47162,zip,IN,IN,New Washington,"Louisville/Jefferson County, KY-IN",Clark County,2024-07-31,214224.9531053498
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78485,47203,zip,IN,IN,Columbus,"Columbus, IN",Bartholomew County,2014-07-31,153446.9114440694
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78496,47232,zip,IN,IN,Elizabethtown,"Columbus, IN",Bartholomew County,2003-12-31,122159.59291640761
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78517,47280,zip,IN,IN,Taylorsville,"Columbus, IN",Bartholomew County,2015-02-28,77023.27184373821
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78521,47302,zip,IN,IN,Muncie,"Muncie, IN",Delaware County,2016-04-30,44803.38005277092
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78558,47360,zip,IN,IN,Mooreland,"New Castle, IN",Henry County,2026-10-31,251364.10615478354
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78658,47546,zip,IN,IN,Jasper,"Jasper, IN",Dubois County,2017-08-31,156520.87329486627
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78717,47660,zip,IN,IN,Oakland City,"Jasper, IN",Gibson County,2016-05-31,80842.11391892837
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78759,47802,zip,IN,IN,Terre Haute,"Terre Haute, IN",Vigo County,2018-09-30,117346.4651136764
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78782,47846,zip,IN,IN,Cory,"Terre Haute, IN",Clay County,2020-08-31,165985.6758150429
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78856,47951,zip,IN,IN,Kentland,"Chicago-Naperville-Elgin, IL-IN-WI",Newton County,2019-02-28,101698.35061963659
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78948,48072,zip,MI,MI,Berkley,"Detroit-Warren-Dearborn, MI",Oakland County,2014-05-31,159816.90087577343
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,78961,48088,zip,MI,MI,Warren,"Detroit-Warren-Dearborn, MI",Macomb County,2019-04-30,151222.0500369139
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79092,48237,zip,MI,MI,Oak Park,"Detroit-Warren-Dearborn, MI",Oakland County,2007-08-31,112163.60878380151
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79128,48317,zip,MI,MI,Shelby Township,"Detroit-Warren-Dearborn, MI",Macomb County,2022-01-31,253843.53370357878
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79132,48322,zip,MI,MI,West Bloomfield,"Detroit-Warren-Dearborn, MI",Oakland County,2004-02-29,296718.3986516812
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79167,48374,zip,MI,MI,Novi,"Detroit-Warren-Dearborn, MI",Oakland County,2020-11-30,477624.527257967
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79191,48418,zip,MI,MI,Byron,"Lansing-East Lansing, MI",Shiawassee County,2004-08-31,143883.72088524693
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79208,48438,zip,MI,MI,Goodrich,"Flint, MI",Genesee County,2015-03-31,174578.2392332756
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79216,48449,zip,MI,MI,Lennon,"Flint, MI",Genesee County,2016-10-31,110196.94709716823
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79224,48458,zip,MI,MI,Mount Morris,"Flint, MI",Genesee County,2013-02-28,28360.206292228395
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79276,48614,zip,MI,MI,Brant,"Saginaw, MI",Saginaw County,2013-06-30,92907.0432342821
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79291,48629,zip,MI,MI,Houghton Lake,,Roscommon County,2025-02-28,189511.2013698117
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79304,48647,zip,MI,MI,Mio,,Oscoda County,2013-04-30,73339.81385795085
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79317,48662,zip,MI,MI,Wheeler,"Alma, MI",Gratiot County,2020-11-30,155185.48975898474
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79396,48821,zip,MI,MI,Dimondale,"Lansing-East Lansing, MI",Eaton County,2023-11-30,268758.5076922858
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79402,48827,zip,MI,MI,Eaton Rapids,"Lansing-East Lansing, MI",Eaton County,2020-06-30,179675.36054262563
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79403,48829,zip,MI,MI,Edmore,"Grand Rapids-Kentwood, MI",Montcalm County,2009-04-30,76931.50271268631
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79406,48832,zip,MI,MI,Elwell,"Alma, MI",Gratiot County,2017-05-31,116121.35404895118
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79429,48856,zip,MI,MI,Middleton,"Alma, MI",Gratiot County,2025-10-31,157394.92155157652
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79437,48864,zip,MI,MI,Okemos,"Lansing-East Lansing, MI",Ingham County,2007-07-31,197380.16116425177
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79438,48865,zip,MI,MI,Orleans,"Grand Rapids-Kentwood, MI",Ionia County,2023-08-31,213460.35244615786
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79443,48872,zip,MI,MI,Perry,"Lansing-East Lansing, MI",Shiawassee County,2009-02-28,120808.91977875539
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79447,48876,zip,MI,MI,Potterville,"Lansing-East Lansing, MI",Eaton County,2015-05-31,146126.45346018256
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79450,48879,zip,MI,MI,Saint Johns,"Lansing-East Lansing, MI",Clinton County,2010-01-31,125227.87375951711
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79463,48892,zip,MI,MI,Webberville,"Lansing-East Lansing, MI",Ingham County,2013-01-31,105340.29059413083
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79599,49120,zip,MI,MI,Niles,"Niles, MI",Berrien County,2021-12-31,172660.12409725867
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79603,49127,zip,MI,MI,Stevensville,"Niles, MI",Berrien County,2007-12-31,195532.46052327074
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79647,49264,zip,MI,MI,Onondaga,"Lansing-East Lansing, MI",Ingham County,2003-04-30,112228.25678213565
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79648,49265,zip,MI,MI,Onsted,"Adrian, MI",Lenawee County,2020-04-30,199380.49479842224
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79667,49286,zip,MI,MI,Tecumseh,"Adrian, MI",Lenawee County,2014-02-28,113566.13244091853
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79695,49328,zip,MI,MI,Hopkins,"Holland, MI",Allegan County,2006-07-31,152949.80644722018
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79736,49419,zip,MI,MI,Hamilton,"Holland, MI",Allegan County,2021-12-31,313951.49915223493
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79737,49420,zip,MI,MI,Hart,,Oceana County,2009-07-31,108090.22220056858
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79767,49455,zip,MI,MI,Shelby,,Oceana County,2010-03-31,103583.68076297753
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79773,49461,zip,MI,MI,Whitehall,"Muskegon, MI",Muskegon County,2013-03-31,126361.13851268751
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79792,49519,zip,MI,MI,Wyoming,"Grand Rapids-Kentwood, MI",Kent County,2008-05-31,114398.9052214551
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79825,49629,zip,MI,MI,Elk Rapids,,Antrim County,2026-06-30,504751.5336224395
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79836,49640,zip,MI,MI,Honor,"Traverse City, MI",Benzie County,2016-08-31,218561.3769517104
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,79850,49657,zip,MI,MI,McBain,"Cadillac, MI",Missaukee County,2018-02-28,156170.0259017164
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80095,50036,zip,IA,IA,Boone,"Ames, IA",Boone County,2016-05-31,121757.26532597996
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80118,50061,zip,IA,IA,Cumming,"Des Moines-West Des Moines, IA",Warren County,2026-09-30,594496.0285090628
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80162,50131,zip,IA,IA,Johnston,"Des Moines-West Des Moines, IA",Polk County,2003-05-31,211418.03066375814
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80282,50311,zip,IA,IA,Des Moines,"Des Moines-West Des Moines, IA",Polk County,2002-07-31,94395.32573531436
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80291,50320,zip,IA,IA,Des Moines,"Des Moines-West Des Moines, IA",Polk County,2018-06-30,173180.49397581015
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80295,50325,zip,IA,IA,Clive,"Des Moines-West Des Moines, IA",Polk County,2009-08-31,241959.15415855625
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80366,50461,zip,IA,IA,Osage,,Mitchell County,2016-05-31,114951.48695171434
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80528,50677,zip,IA,IA,Waverly,"Waterloo-Cedar Falls, IA",Bremer County,2012-01-31,155579.13230964702
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80720,51525,zip,IA,IA,Carson,"Omaha-Council Bluffs, NE-IA",Pottawattamie County,2014-06-30,116586.65431704011
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80726,51531,zip,IA,IA,Elk Horn,,Shelby County,2023-07-31,176369.7564877319
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80788,51652,zip,IA,IA,Sidney,,Fremont County,2016-01-31,95840.50023494386
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80935,52318,zip,IA,IA,Norway,"Cedar Rapids, IA",Benton County,2017-02-28,158092.7041277104
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80948,52332,zip,IA,IA,Shellsburg,"Cedar Rapids, IA",Benton County,2010-01-31,153651.67055583754
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80952,52336,zip,IA,IA,Springville,"Cedar Rapids, IA",Linn County,2019-11-30,179243.8069547291
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80968,52353,zip,IA,IA,Washington,"Iowa City, IA",Washington County,2014-03-31,100954.33439990501
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,80990,52501,zip,IA,IA,Ottumwa,"Ottumwa, IA",Wapello County,2022-08-31,112007.85116628507
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81126,52804,zip,IA,IA,Davenport,"Davenport-Moline-Rock Island, IA-IL",Scott County,2006-11-30,103037.13899779995
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81213,53098,zip,WI,WI,Watertown,"Beaver Dam, WI",Dodge County,2017-09-30,164486.33650890618
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81248,53149,zip,WI,WI,Mukwonago,"Milwaukee-Waukesha, WI",Waukesha County,2003-02-28,206994.16052857658
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81264,53177,zip,WI,WI,Sturtevant,"Racine, WI",Racine County,2026-01-31,309259.80916310154
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81290,53210,zip,WI,WI,Milwaukee,"Milwaukee-Waukesha, WI",Milwaukee County,2010-09-30,72323.92099966803
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81344,53516,zip,WI,WI,Mineral Point,"Madison, WI",Iowa County,2018-02-28,167093.57653821327
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81385,53561,zip,WI,WI,Merrimac,"Baraboo, WI",Sauk County,2013-11-30,239280.26261273617
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81428,53713,zip,WI,WI,Madison,"Madison, WI",Dane County,2003-02-28,127810.32315465609
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81459,53806,zip,WI,WI,Cassville,"Platteville, WI",Grant County,2016-10-31,105755.89110739628
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81479,53913,zip,WI,WI,Baraboo,"Baraboo, WI",Sauk County,2025-01-31,300288.28563083283
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81486,53925,zip,WI,WI,Columbus,"Madison, WI",Columbia County,2012-08-31,144879.21372394977
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81493,53932,zip,WI,WI,Fall River,"Madison, WI",Columbia County,2010-02-28,144213.42127293753
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81503,53943,zip,WI,WI,Loganville,"Baraboo, WI",Sauk County,2023-04-30,300982.58219610754
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81509,53950,zip,WI,WI,New Lisbon,,Juneau County,2021-09-30,219379.54655818603
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81533,54007,zip,WI,WI,Deer Park,"Minneapolis-St. Paul-Bloomington, MN-WI",Saint Croix County,2013-07-31,141875.3867811229
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81542,54020,zip,WI,WI,Osceola,,Polk County,2010-02-28,152646.3190052877
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81568,54124,zip,WI,WI,Gillett,"Green Bay, WI",Oconto County,2009-06-30,88460.84060571024
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81572,54128,zip,WI,WI,Gresham,"Shawano, WI",Shawano County,2024-03-31,199793.973136614
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81604,54175,zip,WI,WI,Townsend,"Green Bay, WI",Oconto County,2024-04-30,274507.9334859623
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81613,54208,zip,WI,WI,Denmark,"Green Bay, WI",Brown County,2014-04-30,160637.6191455654
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81641,54304,zip,WI,WI,Ashwaubenon,"Green Bay, WI",Brown County,2023-09-30,237555.4172979833
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81654,54405,zip,WI,WI,Abbotsford,"Wausau-Weston, WI",Clark County,2019-04-30,114930.56204698153
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81704,54462,zip,WI,WI,Pearson,,Langlade County,2026-05-31,217722.5622167484
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81797,54623,zip,WI,WI,Coon Valley,"La Crosse-Onalaska, WI-MN",La Crosse County,2020-10-31,254918.15927057373
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81875,54754,zip,WI,WI,Merrillan,,Jackson County,2011-12-31,91115.44003540702
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81896,54801,zip,WI,WI,Spooner,,Washburn County,2015-08-31,135601.52782591162
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81913,54828,zip,WI,WI,Couderay,,Sawyer County,2025-06-30,318101.0183678348
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,81959,54893,zip,WI,WI,Webster,,Burnett County,2021-04-30,210580.47219382017
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82031,55005,zip,MN,MN,East Bethel,"Minneapolis-St. Paul-Bloomington, MN-WI",Anoka County,2022-02-28,355407.6427843413
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82069,55052,zip,MN,MN,Morristown,"Faribault-Northfield, MN",Rice County,2001-08-31,130477.9330273597
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82083,55071,zip,MN,MN,Saint Paul Park,"Minneapolis-St. Paul-Bloomington, MN-WI",Washington County,2009-05-31,154223.0020057522
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82086,55074,zip,MN,MN,Shafer,"Minneapolis-St. Paul-Bloomington, MN-WI",Chisago County,2005-06-30,175385.41575718284
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82120,55119,zip,MN,MN,Maplewood,"Minneapolis-St. Paul-Bloomington, MN-WI",Ramsey County,2013-10-31,145882.25035227762
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82130,55129,zip,MN,MN,Woodbury,"Minneapolis-St. Paul-Bloomington, MN-WI",Washington County,2007-04-30,374931.53626762866
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82166,55313,zip,MN,MN,Buffalo,"Minneapolis-St. Paul-Bloomington, MN-WI",Wright County,2020-06-30,274970.17640232627
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82213,55362,zip,MN,MN,Monticello,"Minneapolis-St. Paul-Bloomington, MN-WI",Wright County,2020-01-31,256824.7560645739
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82242,55391,zip,MN,MN,Woodland,"Minneapolis-St. Paul-Bloomington, MN-WI",Hennepin County,2001-05-31,392054.1542429827
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82271,55421,zip,MN,MN,Columbia Heights,"Minneapolis-St. Paul-Bloomington, MN-WI",Anoka County,2020-11-30,239108.48383364722
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82379,55612,zip,MN,MN,Lutsen,,Cook County,2017-09-30,273523.28457004915
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82395,55712,zip,MN,MN,Bruno,,Pine County,2017-12-31,113511.24214925837
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82428,55756,zip,MN,MN,Kerrick,"Duluth, MN-WI",Pine County,2010-12-31,82492.39925927659
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82452,55790,zip,MN,MN,Tower,"Duluth, MN-WI",Saint Louis County,2024-03-31,324852.0698665904
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82480,55909,zip,MN,MN,Adams,"Austin, MN",Mower County,2014-06-30,111351.96747474925
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82484,55918,zip,MN,MN,Brownsdale,"Austin, MN",Mower County,2017-02-28,96068.98741325457
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82501,55939,zip,MN,MN,Harmony,"Rochester, MN",Fillmore County,2016-03-31,137109.83545834076
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82551,56007,zip,MN,MN,Albert Lea,"Albert Lea, MN",Freeborn County,2017-01-31,96782.45716139408
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82589,56052,zip,MN,MN,Kilkenny,"Faribault-Northfield, MN",Rice County,2024-02-29,346960.28557628795
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82731,56258,zip,MN,MN,Marshall,"Marshall, MN",Lyon County,2017-07-31,150831.27357034796
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82735,56264,zip,MN,MN,Minneota,"Marshall, MN",Lyon County,2023-12-31,163413.66320724704
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82778,56318,zip,MN,MN,Burtrum,,Todd County,2009-02-28,167182.97542806814
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82783,56324,zip,MN,MN,Dalton,"Fergus Falls, MN",Otter Tail County,2018-10-31,186801.43728843014
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82868,56455,zip,MN,MN,Ironton,"Brainerd, MN",Crow Wing County,2025-08-31,260467.22865416668
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82909,56531,zip,MN,MN,Elbow Lake,,Grant County,2014-02-28,88813.91945150863
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82958,56587,zip,MN,MN,Vergas,"Fergus Falls, MN",Otter Tail County,2021-04-30,286868.2947245639
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,82977,56634,zip,MN,MN,Clearbrook,,Clearwater County,2019-02-28,152422.67998351032
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,83008,56678,zip,MN,MN,Solway,"Bemidji, MN",Beltrami County,2002-03-31,97442.00814788142
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,83068,57005,zip,SD,SD,Brandon,"Sioux Falls, SD",Minnehaha County,2021-09-30,321826.5680871983
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,83285,57430,zip,SD,SD,Britton,,Marshall County,2025-03-31,182788.98109900276
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,83518,58102,zip,ND,ND,Fargo,"Fargo, ND-MN",Cass County,2011-07-31,165585.87551178355
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,83631,58368,zip,ND,ND,Rugby,,Pierce County,2017-11-30,216084.67402508095
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,83808,58736,zip,ND,ND,Drake,"Minot, ND",McHenry County,2024-04-30,89544.66754208917
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,83880,59018,zip,MT,MT,Clyde Park,,Park County,2026-06-30,637197.6742715212
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,83966,59223,zip,MT,MT,Circle,,McCone County,2021-07-31,265181.6756457077
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,84125,59634,zip,MT,MT,Clancy,"Helena, MT",Jefferson County,2024-01-31,587704.6128633645
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,84196,59820,zip,MT,MT,Alberton,"Missoula, MT",Mineral County,2025-02-28,492621.4041837713
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,84227,59859,zip,MT,MT,Plains,,Sanders County,2014-06-30,149379.6292387146
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,84241,59901,zip,MT,MT,Kalispell,"Kalispell, MT",Flathead County,2025-02-28,549552.892822816
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,84244,59910,zip,MT,MT,Big Arm,,Lake County,2022-06-30,881664.042527215
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,84257,59923,zip,MT,MT,Libby,,Lincoln County,2019-03-31,156915.20836915422
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,84462,60407,zip,IL,IL,Braceville,"Chicago-Naperville-Elgin, IL-IN-WI",Grundy County,2021-09-30,167982.30326249244
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,84605,60603,zip,IL,IL,Chicago,"Chicago-Naperville-Elgin, IL-IN-WI",Cook County,2017-11-30,666205.4042093913
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,84625,60623,zip,IL,IL,Chicago,"Chicago-Naperville-Elgin, IL-IN-WI",Cook County,2005-01-31,152971.30102749215
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,84649,60652,zip,IL,IL,Chicago,"Chicago-Naperville-Elgin, IL-IN-WI",Cook County,2001-06-30,112551.35998020634
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,84654,60657,zip,IL,IL,Chicago,"Chicago-Naperville-Elgin, IL-IN-WI",Cook County,2019-02-28,421157.70832853764
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,84771,61030,zip,IL,IL,Forreston,"Rochelle, IL",Ogle County,2015-01-31,97420.12038508129
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,84850,61240,zip,IL,IL,Coal Valley,"Davenport-Moline-Rock Island, IA-IL",Rock Island County,2020-07-31,196668.57627605274
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,84872,61273,zip,IL,IL,Orion,"Davenport-Moline-Rock Island, IA-IL",Henry County,2010-07-31,126497.65568497533
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85034,61533,zip,IL,IL,Glasford,"Peoria, IL",Peoria County,2003-10-31,80995.57906411849
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85049,61550,zip,IL,IL,Morton,"Peoria, IL",Tazewell County,2025-12-31,276837.76716929657
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85064,61569,zip,IL,IL,Trivoli,"Peoria, IL",Peoria County,2004-09-30,125929.30010826718
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85141,61756,zip,IL,IL,Maroa,"Decatur, IL",Macon County,2011-06-30,103811.75787287358
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85169,61816,zip,IL,IL,Broadlands,"Champaign-Urbana, IL",Champaign County,2026-08-31,160755.30090732616
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85190,61846,zip,IL,IL,Georgetown,"Danville, IL",Vermilion County,2023-05-31,90850.18733680424
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85247,61951,zip,IL,IL,Sullivan,,Moultrie County,2016-01-31,104973.824590438
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85260,62014,zip,IL,IL,Bunker Hill,"St. Louis, MO-IL",Macoupin County,2012-09-30,124573.49669590587
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85273,62028,zip,IL,IL,Elsah,"St. Louis, MO-IL",Jersey County,2020-04-30,147469.3829490028
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85318,62086,zip,IL,IL,Greenville,"St. Louis, MO-IL",Bond County,2022-06-30,132722.925800817
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85355,62234,zip,IL,IL,Collinsville,"St. Louis, MO-IL",Madison County,2022-08-31,164558.12974615933
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85420,62321,zip,IL,IL,Carthage,"Fort Madison-Keokuk, IA-IL-MO",Hancock County,2024-09-30,106149.10565648398
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85597,62634,zip,IL,IL,Mount Pulaski,"Lincoln, IL",Logan County,2024-12-31,146922.8910593623
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85809,62949,zip,IL,IL,Hurst,"Carbondale-Marion, IL",Williamson County,2024-10-31,63086.53026381297
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85811,62951,zip,IL,IL,Johnston City,"Carbondale-Marion, IL",Williamson County,2012-10-31,79156.01759522992
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85863,63017,zip,MO,MO,Chesterfield,"St. Louis, MO-IL",Saint Louis County,2010-08-31,313323.48192390363
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85892,63051,zip,MO,MO,House Springs,"St. Louis, MO-IL",Jefferson County,2011-03-31,151816.42067229943
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85912,63084,zip,MO,MO,Union,"St. Louis, MO-IL",Franklin County,2011-01-31,141550.15149488367
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85947,63129,zip,MO,MO,Oakville,"St. Louis, MO-IL",Saint Louis County,2001-08-31,165523.76521463145
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,85956,63138,zip,MO,MO,Spanish Lake,"St. Louis, MO-IL",Saint Louis County,2016-02-29,66155.81407000848
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86012,63352,zip,MO,MO,Laddonia,"Mexico, MO",Audrain County,2025-08-31,166525.47063889398
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86022,63368,zip,MO,MO,O Fallon,"St. Louis, MO-IL",Saint Charles County,2018-04-30,265135.5677601921
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86035,63386,zip,MO,MO,West Alton,"St. Louis, MO-IL",Saint Charles County,2019-06-30,132829.94480014636
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86096,63544,zip,MO,MO,Greencastle,"Kirksville, MO",Adair County,2015-08-31,91233.2087337559
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86213,63845,zip,MO,MO,East Prairie,,Mississippi County,2022-04-30,111151.52807694588
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86233,63874,zip,MO,MO,Risco,,New Madrid County,2018-09-30,55790.83792866755
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86290,64029,zip,MO,MO,Grain Valley,"Kansas City, MO-KS",Jackson County,2006-08-31,170992.38078590078
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86323,64076,zip,MO,MO,Odessa,"Kansas City, MO-KS",Lafayette County,2020-08-31,165018.7145716794
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86333,64086,zip,MO,MO,Lees Summit,"Kansas City, MO-KS",Jackson County,2011-06-30,179287.2288384332
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86333,64086,zip,MO,MO,Lees Summit,"Kansas City, MO-KS",Jackson County,2023-04-30,341577.49171775463
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86342,64098,zip,MO,MO,Weston,"Kansas City, MO-KS",Platte County,2013-03-31,161039.11039184927
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86471,64474,zip,MO,MO,Osborn,"St. Joseph, MO-KS",DeKalb County,2018-11-30,191113.08389727518
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86511,64632,zip,MO,MO,Cainsville,,Mercer County,2024-01-31,149003.4293665688
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86534,64656,zip,MO,MO,Ludlow,,Livingston County,2026-08-31,167647.10049110235
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86577,64746,zip,MO,MO,Freeman,"Kansas City, MO-KS",Cass County,2021-11-30,233338.07632010954
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86581,64752,zip,MO,MO,Rich Hill,"Kansas City, MO-KS",Bates County,2024-02-29,206426.8245339739
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86658,65026,zip,MO,MO,Eldon,,Miller County,2022-06-30,196284.43531009505
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86773,65323,zip,MO,MO,Calhoun,,Henry County,2021-09-30,165755.6728036698
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86798,65360,zip,MO,MO,Windsor,"Sedalia, MO",Henry County,2013-06-30,65493.02254682479
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86833,65536,zip,MO,MO,Lebanon,"Lebanon, MO",Laclede County,2017-08-31,125230.18437214497
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,86844,65559,zip,MO,MO,Saint James,"Rolla, MO",Phelps County,2022-08-31,198494.83183478858
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87031,66008,zip,KS,KS,Bendena,"St. Joseph, MO-KS",Doniphan County,2022-06-30,164813.2319274013
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87057,66042,zip,KS,KS,Lane,"Ottawa, KS",Franklin County,2009-07-31,87562.97752941796
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87065,66050,zip,KS,KS,Lecompton,"Lawrence, KS",Douglas County,2017-06-30,182745.750118803
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87083,66075,zip,KS,KS,Pleasanton,"Kansas City, MO-KS",Linn County,2014-12-31,60231.167168237036
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87133,66217,zip,KS,KS,Shawnee,"Kansas City, MO-KS",Johnson County,2023-02-28,495335.4774328174
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87143,66227,zip,KS,KS,Lenexa,"Kansas City, MO-KS",Johnson County,2019-01-31,342059.3755837633
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87236,66605,zip,KS,KS,Topeka,"Topeka, KS",Shawnee County,2007-02-28,99678.17731346941
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87366,66935,zip,KS,KS,Belleville,,Republic County,2016-08-31,65177.8017494007
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87378,66948,zip,KS,KS,Concordia,,Cloud County,2017-09-30,78695.50243657513
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87416,67026,zip,KS,KS,Clearwater,"Wichita, KS",Sedgwick County,2017-08-31,164115.15206193406
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87447,67067,zip,KS,KS,Kechi,"Wichita, KS",Sedgwick County,2015-03-31,149220.58154611697
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87536,67301,zip,KS,KS,Independence,"Coffeyville, KS",Montgomery County,2024-01-31,100519.92639899626
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87567,67417,zip,KS,KS,Aurora,,Cloud County,2026-03-31,174109.97685736915
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87805,68015,zip,NE,NE,Cedar Bluffs,"Omaha-Council Bluffs, NE-IA",Saunders County,2003-08-31,94116.59687477752
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87823,68038,zip,NE,NE,Oakland,,Burt County,2015-09-30,72919.52797606883
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87861,68110,zip,NE,NE,Omaha,"Omaha-Council Bluffs, NE-IA",Douglas County,2009-08-31,46554.86879214062
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87863,68112,zip,NE,NE,Omaha,"Omaha-Council Bluffs, NE-IA",Douglas County,2018-01-31,95407.64560127653
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87878,68132,zip,NE,NE,Omaha,"Omaha-Council Bluffs, NE-IA",Douglas County,2014-01-31,177310.55096892882
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87882,68136,zip,NE,NE,Omaha,"Omaha-Council Bluffs, NE-IA",Sarpy County,2017-03-31,257759.49421007742
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87906,68301,zip,NE,NE,Adams,"Beatrice, NE",Gage County,2022-07-31,324733.58503087494
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,87924,68324,zip,NE,NE,Burr,,Otoe County,2024-10-31,279327.5739297759
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88097,68664,zip,NE,NE,Snyder,"Fremont, NE",Dodge County,2022-05-31,119961.37459409372
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88132,68741,zip,NE,NE,Hubbard,"Sioux City, IA-NE-SD",Dakota County,2022-06-30,257974.3156163101
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88164,68779,zip,NE,NE,Stanton,"Norfolk, NE",Stanton County,2023-05-31,207561.66834518444
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88167,68783,zip,NE,NE,Winnetoon,,Knox County,2023-04-30,176522.3942239601
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88194,68826,zip,NE,NE,Central City,"Grand Island, NE",Merrick County,2017-10-31,111975.28836377269
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88369,69169,zip,NE,NE,Sutherland,"North Platte, NE",Lincoln County,2015-12-31,110780.28089603501
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88389,69336,zip,NE,NE,Bridgeport,,Morrill County,2025-11-30,149231.97149354385
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88414,70001,zip,LA,LA,Metairie,"New Orleans-Metairie, LA",Jefferson Parish,2014-12-31,236226.897437598
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88416,70003,zip,LA,LA,Metairie,"New Orleans-Metairie, LA",Jefferson Parish,2001-05-31,190619.08658489698
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88452,70067,zip,LA,LA,Belle Chasse,"New Orleans-Metairie, LA",Jefferson Parish,2020-04-30,319994.3059540473
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88488,70125,zip,LA,LA,New Orleans,"New Orleans-Metairie, LA",Orleans Parish,2007-07-31,117553.39361082458
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88491,70128,zip,LA,LA,New Orleans,"New Orleans-Metairie, LA",Orleans Parish,2019-03-31,141579.51187336465
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88699,70601,zip,LA,LA,Lake Charles,"Lake Charles, LA",Calcasieu Parish,2017-07-31,179872.04890235318
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88819,70810,zip,LA,LA,Baton Rouge,"Baton Rouge, LA",East Baton Rouge Parish,2014-03-31,238034.30248647963
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88886,71052,zip,LA,LA,Mansfield,"Shreveport-Bossier City, LA",De Soto Parish,2023-07-31,129128.37256386764
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,88889,71060,zip,LA,LA,Mooringsport,"Shreveport-Bossier City, LA",Caddo Parish,2022-09-30,161962.45377228034
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89011,71302,zip,LA,LA,Alexandria,"Alexandria, LA",Rapides Parish,2014-03-31,91647.1636229357
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89089,71433,zip,LA,LA,Glenmora,"Alexandria, LA",Rapides Parish,2017-12-31,141638.1958636087
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89197,71762,zip,AR,AR,Smackover,"El Dorado, AR",Union County,2015-05-31,77331.80588194869
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89205,71801,zip,AR,AR,Hope,"Hope, AR",Hempstead County,2016-09-30,85710.16033465533
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89281,71968,zip,AR,AR,Royal,"Hot Springs, AR",Garland County,2011-10-31,103334.7744336683
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89281,71968,zip,AR,AR,Royal,"Hot Springs, AR",Garland County,2014-02-28,137050.4519341506
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89319,72034,zip,AR,AR,Conway,"Little Rock-North Little Rock-Conway, AR",Faulkner County,2002-12-31,129530.80378578532
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89352,72073,zip,AR,AR,Humphrey,"Pine Bluff, AR",Arkansas County,2011-06-30,69301.24544030918
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89372,72104,zip,AR,AR,Malvern,"Malvern, AR",Hot Spring County,2006-02-28,94457.28263256246
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89504,72364,zip,AR,AR,Marion,"Memphis, TN-MS-AR",Crittenden County,2001-10-31,119870.03426678052
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89586,72472,zip,AR,AR,Trumann,"Jonesboro, AR",Poinsett County,2020-09-30,99293.77794396318
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89594,72501,zip,AR,AR,Batesville,"Batesville, AR",Independence County,2008-12-31,113638.72610449599
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89698,72675,zip,AR,AR,Saint Joe,,Searcy County,2010-01-31,86995.54433251772
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89827,72946,zip,AR,AR,Mountainburg,"Fort Smith, AR-OK",Crawford County,2021-03-31,144445.02868471644
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89838,72959,zip,AR,AR,Winslow,"Fayetteville-Springdale-Rogers, AR",Washington County,2021-12-31,206781.16811787212
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89866,73030,zip,OK,OK,Davis,,Murray County,2016-01-31,94947.05212026469
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89884,73052,zip,OK,OK,Lindsay,"Oklahoma City, OK",Garvin County,2019-02-28,87102.80622753926
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89886,73054,zip,OK,OK,Luther,"Oklahoma City, OK",Oklahoma County,2002-09-30,79521.81428463953
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89908,73078,zip,OK,OK,Piedmont,"Oklahoma City, OK",Canadian County,2006-01-31,135234.9032322116
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,89915,73086,zip,OK,OK,Sulphur,,Murray County,2026-09-30,161657.8671495203
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90067,73542,zip,OK,OK,Frederick,,Tillman County,2023-01-31,59201.57699951894
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90147,73730,zip,OK,OK,Covington,"Enid, OK",Garfield County,2024-03-31,89819.34230862999
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90151,73735,zip,OK,OK,Drummond,"Enid, OK",Garfield County,2017-08-31,122083.74676344637
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90224,74010,zip,OK,OK,Castle,"Tulsa, OK",Creek County,2010-10-31,83449.81976805934
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90255,74044,zip,OK,OK,Mannford,"Tulsa, OK",Creek County,2017-11-30,141577.79675582153
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90258,74047,zip,OK,OK,Mounds,"Tulsa, OK",Creek County,2015-05-31,146675.42206997922
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90273,74066,zip,OK,OK,Sapulpa,"Tulsa, OK",Creek County,2009-10-31,107198.22754833619
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90299,74108,zip,OK,OK,Tulsa,"Tulsa, OK",Tulsa County,2022-01-31,137296.8780280094
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90315,74132,zip,OK,OK,Tulsa,"Tulsa, OK",Tulsa County,2022-06-30,262127.2228056076
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90367,74354,zip,OK,OK,Miami,"Miami, OK",Ottawa County,2019-11-30,84286.9229752081
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90381,74370,zip,OK,OK,Wyandotte,"Miami, OK",Ottawa County,2007-09-30,86213.11059255958
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90385,74421,zip,OK,OK,Beggs,"Tulsa, OK",Okmulgee County,2011-12-31,98759.77226399806
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90408,74450,zip,OK,OK,Warner,"Muskogee, OK",Muskogee County,2003-12-31,105133.828605364
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90467,74570,zip,OK,OK,Wardville,"McAlester, OK",Pittsburg County,2019-08-31,104717.51648870029
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90564,74864,zip,OK,OK,Prague,"Oklahoma City, OK",Lincoln County,2018-04-30,100251.6163412878
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90613,75006,zip,TX,TX,Carrollton,"Dallas-Fort Worth-Arlington, TX",Dallas County,2009-10-31,132718.23228093373
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90668,75070,zip,TX,TX,McKinney,"Dallas-Fort Worth-Arlington, TX",Collin County,2020-11-30,341067.1000070451
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90673,75077,zip,TX,TX,Highland Village,"Dallas-Fort Worth-Arlington, TX",Denton County,2021-05-31,382058.3218356735
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90675,75080,zip,TX,TX,Richardson,"Dallas-Fort Worth-Arlington, TX",Dallas County,2003-01-31,144656.29806385384
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90687,75093,zip,TX,TX,Plano,"Dallas-Fort Worth-Arlington, TX",Collin County,2007-07-31,342590.4945809515
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90756,75203,zip,TX,TX,Dallas,"Dallas-Fort Worth-Arlington, TX",Dallas County,2011-10-31,44127.29850948724
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90762,75209,zip,TX,TX,Dallas,"Dallas-Fort Worth-Arlington, TX",Dallas County,2007-04-30,400190.46169955604
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90927,75460,zip,TX,TX,Paris,"Paris, TX",Lamar County,2014-07-31,89462.61591534175
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90960,75503,zip,TX,TX,Texarkana,"Texarkana, TX-AR",Bowie County,2022-12-31,246614.5862231117
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90980,75569,zip,TX,TX,Nash,"Texarkana, TX-AR",Bowie County,2026-09-30,160086.95955492195
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,90991,75605,zip,TX,TX,Longview,"Longview, TX",Gregg County,2021-06-30,225139.20240797897
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91104,75846,zip,TX,TX,Jewett,,Leon County,2009-10-31,134899.87824143338
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91132,75929,zip,TX,TX,Broaddus,,San Augustine County,2019-12-31,195224.48377016364
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91149,75948,zip,TX,TX,Hemphill,,Sabine County,2021-02-28,177575.09594966154
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91192,76018,zip,TX,TX,Arlington,"Dallas-Fort Worth-Arlington, TX",Tarrant County,2023-09-30,298071.71178596915
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91195,76021,zip,TX,TX,Bedford,"Dallas-Fort Worth-Arlington, TX",Tarrant County,2001-11-30,144860.07378803988
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91216,76055,zip,TX,TX,Itasca,,Hill County,2022-05-31,200352.4434372556
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91224,76066,zip,TX,TX,Millsap,"Dallas-Fort Worth-Arlington, TX",Parker County,2019-12-31,301681.8394707593
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91256,76111,zip,TX,TX,Fort Worth,"Dallas-Fort Worth-Arlington, TX",Tarrant County,2009-05-31,75496.0162912718
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91262,76117,zip,TX,TX,Haltom City,"Dallas-Fort Worth-Arlington, TX",Tarrant County,2021-06-30,196649.0844434474
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91278,76135,zip,TX,TX,Fort Worth,"Dallas-Fort Worth-Arlington, TX",Tarrant County,2011-10-31,98730.3087782291
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91290,76177,zip,TX,TX,Fort Worth,"Dallas-Fort Worth-Arlington, TX",Tarrant County,2026-09-30,364394.27264186786
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91313,76210,zip,TX,TX,Corinth,"Dallas-Fort Worth-Arlington, TX",Denton County,2012-04-30,162019.37396008393
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91404,76450,zip,TX,TX,Graham,,Young County,2014-08-31,118928.74612173326
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91425,76474,zip,TX,TX,Sidney,,Comanche County,2026-06-30,376183.8871633148
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91474,76557,zip,TX,TX,Moody,"Killeen-Temple, TX",Bell County,2024-06-30,313368.453741445
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91664,77015,zip,TX,TX,Houston,"Houston-The Woodlands-Sugar Land, TX",Harris County,2003-01-31,70180.35359641702
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91673,77024,zip,TX,TX,Houston,"Houston-The Woodlands-Sugar Land, TX",Harris County,2024-03-31,1160067.854807521
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91693,77044,zip,TX,TX,Houston,"Houston-The Woodlands-Sugar Land, TX",Harris County,2021-08-31,253626.89879593012
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91710,77061,zip,TX,TX,Houston,"Houston-The Woodlands-Sugar Land, TX",Harris County,2005-03-31,96855.21808181854
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91871,77358,zip,TX,TX,New Waverly,"Huntsville, TX",Walker County,2013-10-31,189075.1256465572
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91899,77389,zip,TX,TX,Spring,"Houston-The Woodlands-Sugar Land, TX",Harris County,2024-12-31,502488.7415797656
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91904,77401,zip,TX,TX,Bellaire,"Houston-The Woodlands-Sugar Land, TX",Harris County,2002-05-31,568370.0238800496
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91948,77457,zip,TX,TX,Matagorda,"Bay City, TX",Matagorda County,2013-05-31,171449.05346972574
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,91974,77485,zip,TX,TX,East Bernard,"Houston-The Woodlands-Sugar Land, TX",Austin County,2013-10-31,170462.4815500801
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92047,77586,zip,TX,TX,El Lago,"Houston-The Woodlands-Sugar Land, TX",Harris County,2024-10-31,353745.7072564209
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92098,77708,zip,TX,TX,Beaumont,"Beaumont-Port Arthur, TX",Jefferson County,2019-10-31,149110.9379659874
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92180,77983,zip,TX,TX,Seadrift,"Port Lavaca, TX",Calhoun County,2016-05-31,131557.60545205598
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92201,78011,zip,TX,TX,Charlotte,"San Antonio-New Braunfels, TX",Atascosa County,2026-06-30,186050.8301301731
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92322,78226,zip,TX,TX,San Antonio,"San Antonio-New Braunfels, TX",Bexar County,2009-01-31,74844.15452858165
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92323,78227,zip,TX,TX,San Antonio,"San Antonio-New Braunfels, TX",Bexar County,2016-02-29,96961.71442367793
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92329,78233,zip,TX,TX,San Antonio,"San Antonio-New Braunfels, TX",Bexar County,2024-07-31,241177.48803368377
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92348,78252,zip,TX,TX,San Antonio,"San Antonio-New Braunfels, TX",Bexar County,2026-09-30,242185.2372168574
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92359,78263,zip,TX,TX,San Antonio,"San Antonio-New Braunfels, TX",Bexar County,2005-06-30,126432.28407494603
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92359,78263,zip,TX,TX,San Antonio,"San Antonio-New Braunfels, TX",Bexar County,2007-07-31,146650.06373697205
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92530,78589,zip,TX,TX,San Juan,"McAllen-Edinburg-Mission, TX",Hidalgo County,2008-10-31,75069.54583400389
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92547,78609,zip,TX,TX,Buchanan Dam,,Llano County,2020-04-30,275375.60655762133
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92550,78612,zip,TX,TX,Cedar Creek,"Austin-Round Rock-Georgetown, TX",Bastrop County,2014-10-31,187239.1591035704
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92576,78641,zip,TX,TX,Leander,"Austin-Round Rock-Georgetown, TX",Williamson County,2024-06-30,470089.39444003365
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92651,78741,zip,TX,TX,Austin,"Austin-Round Rock-Georgetown, TX",Travis County,2017-03-31,236243.18294042756
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92739,78945,zip,TX,TX,La Grange,,Fayette County,2021-01-31,302406.66167044913
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92829,79098,zip,TX,TX,Wildorado,"Hereford, TX",Deaf Smith County,2026-04-30,290771.50119231705
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92836,79107,zip,TX,TX,Amarillo,"Amarillo, TX",Potter County,2013-01-31,47074.34035957168
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92836,79107,zip,TX,TX,Amarillo,"Amarillo, TX",Potter County,2023-11-30,99835.50418450234
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,92901,79322,zip,TX,TX,Crosbyton,"Lubbock, TX",Crosby County,2017-02-28,67754.80318402928
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93074,79765,zip,TX,TX,Odessa,"Odessa, TX",Ector County,2016-04-30,254581.49932929323
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93197,80005,zip,CO,CO,Arvada,"Denver-Aurora-Lakewood, CO",Jefferson County,2015-08-31,343242.4616003509
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93216,80027,zip,CO,CO,Louisville,"Boulder, CO",Boulder County,2026-05-31,804048.6406685017
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93242,80110,zip,CO,CO,Sheridan,"Denver-Aurora-Lakewood, CO",Arapahoe County,2001-02-28,167969.89919136174
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93264,80135,zip,CO,CO,Sedalia,"Denver-Aurora-Lakewood, CO",Douglas County,2009-10-31,327705.1095060027
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93316,80241,zip,CO,CO,Thornton,"Denver-Aurora-Lakewood, CO",Adams County,2015-11-30,289815.88943507965
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93357,80305,zip,CO,CO,Boulder,"Boulder, CO",Boulder County,2014-09-30,503142.17161169654
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93449,80525,zip,CO,CO,Fort Collins,"Fort Collins, CO",Larimer County,2013-02-28,257944.5491692374
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93690,81120,zip,CO,CO,Antonito,,Conejos County,2019-05-31,155088.58656413585
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93803,81505,zip,CO,CO,Grand Junction,"Grand Junction, CO",Mesa County,2009-04-30,281993.9844977283
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93822,81624,zip,CO,CO,Collbran,"Grand Junction, CO",Mesa County,2003-05-31,154755.45339096684
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93833,81639,zip,CO,CO,Hayden,"Steamboat Springs, CO",Routt County,2024-07-31,488537.46505778254
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93848,81656,zip,CO,CO,Woody Creek,"Glenwood Springs, CO",Pitkin County,2024-03-31,4529058.033908587
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93863,82053,zip,WY,WY,Burns,"Cheyenne, WY",Laramie County,2025-11-30,405013.1017669016
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93880,82201,zip,WY,WY,Wheatland,"Laramie, WY",Platte County,2019-05-31,203394.87151945024
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,93986,82801,zip,WY,WY,Sheridan,"Sheridan, WY",Sheridan County,2012-09-30,221039.57779205067
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94130,83342,zip,ID,ID,Malta,"Burley, ID",Cassia County,2024-02-29,367034.11204766156
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94181,83462,zip,ID,ID,Carmen,,Lemhi County,2014-02-28,171862.15515015656
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94227,83616,zip,ID,ID,Eagle,"Boise City, ID",Ada County,2002-09-30,257619.88472668626
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94244,83637,zip,ID,ID,Lowman,"Boise City, ID",Boise County,2019-10-31,188001.25076482352
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94259,83655,zip,ID,ID,New Plymouth,"Ontario, OR-ID",Payette County,2014-03-31,137950.2176505789
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94345,83847,zip,ID,ID,Sandpoint,,Boundary County,2016-11-30,231662.90986889406
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94367,83872,zip,ID,ID,Viola,"Moscow, ID",Latah County,2025-02-28,614823.227182826
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94384,84015,zip,UT,UT,Clearfield,"Ogden-Clearfield, UT",Davis County,2009-07-31,175801.14745235478
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94410,84043,zip,UT,UT,Lehi,"Provo-Orem, UT",Utah County,2003-10-31,195795.96821351082
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94411,84044,zip,UT,UT,Magna,"Salt Lake City, UT",Salt Lake County,2026-09-30,434968.5056317286
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94424,84059,zip,UT,UT,Vineyard,"Provo-Orem, UT",Utah County,2016-04-30,291494.9764227686
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94461,84101,zip,UT,UT,Salt Lake City,"Salt Lake City, UT",Salt Lake County,2005-03-31,202047.456331139
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94468,84108,zip,UT,UT,Salt Lake City,"Salt Lake City, UT",Salt Lake County,2019-11-30,593301.8526207799
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94749,85033,zip,AZ,AZ,Phoenix,"Phoenix-Mesa-Chandler, AZ",Maricopa County,2014-11-30,104315.1196751884
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94803,85208,zip,AZ,AZ,Mesa,"Phoenix-Mesa-Chandler, AZ",Maricopa County,2007-02-28,225471.22417079064
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,94820,85225,zip,AZ,AZ,Chandler,"Phoenix-Mesa-Chandler, AZ",Maricopa County,2003-08-31,154534.27921562394
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95003,85619,zip,AZ,AZ,Mount Lemmon,"Tucson, AZ",Pima County,2025-02-28,523908.10662137787
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95005,85621,zip,AZ,AZ,Nogales,"Nogales, AZ",Santa Cruz County,2024-06-30,218210.39462145814
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95009,85625,zip,AZ,AZ,Pearce,"Sierra Vista-Douglas, AZ",Cochise County,2020-02-29,136116.81336892166
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95123,86004,zip,AZ,AZ,Flagstaff,"Flagstaff, AZ",Coconino County,2002-08-31,166486.8991108065
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95164,86320,zip,AZ,AZ,Ash Fork,"Prescott Valley-Prescott, AZ",Yavapai County,2017-08-31,116388.8241239154
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95304,87109,zip,NM,NM,Albuquerque,"Albuquerque, NM",Bernalillo County,2024-07-31,366196.58975707
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95495,87931,zip,NM,NM,Caballo,,Sierra County,2024-11-30,194413.69299180256
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95591,88240,zip,NM,NM,Hobbs,"Hobbs, NM",Lea County,2025-03-31,188246.72830579837
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95597,88253,zip,NM,NM,Lake Arthur,"Roswell, NM",Chaves County,2025-07-31,137378.85858757902
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95746,89007,zip,NV,NV,Bunkerville,"Las Vegas-Henderson-Paradise, NV",Clark County,2012-08-31,101125.41247306771
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95768,89029,zip,NV,NV,Laughlin,"Las Vegas-Henderson-Paradise, NV",Clark County,2007-07-31,217371.9079023921
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95779,89044,zip,NV,NV,Henderson,"Las Vegas-Henderson-Paradise, NV",Clark County,2024-11-30,542228.2078676431
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95784,89049,zip,NV,NV,Tonopah,"Pahrump, NV",Nye County,2021-04-30,185512.74110913416
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95817,89121,zip,NV,NV,Las Vegas,"Las Vegas-Henderson-Paradise, NV",Clark County,2005-06-30,214482.49099586127
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95835,89139,zip,NV,NV,Las Vegas,"Las Vegas-Henderson-Paradise, NV",Clark County,2013-03-31,175798.24892624482
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95844,89148,zip,NV,NV,Las Vegas,"Las Vegas-Henderson-Paradise, NV",Clark County,2006-04-30,401762.48789930163
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95856,89161,zip,NV,NV,Las Vegas,"Las Vegas-Henderson-Paradise, NV",Clark County,2018-06-30,591890.8900905083
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95866,89179,zip,NV,NV,Las Vegas,"Las Vegas-Henderson-Paradise, NV",Clark County,2018-06-30,312678.20109087677
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,95985,90004,zip,CA,CA,Los Angeles,"Los Angeles-Long Beach-Anaheim, CA",Los Angeles County,2008-06-30,708059.0481618937
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96005,90024,zip,CA,CA,Los Angeles,"Los Angeles-Long Beach-Anaheim, CA",Los Angeles County,2002-02-28,488542.461727109
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96009,90028,zip,CA,CA,Los Angeles,"Los Angeles-Long Beach-Anaheim, CA",Los Angeles County,2009-08-31,589035.8956723016
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96086,90210,zip,CA,CA,Beverly Hills,"Los Angeles-Long Beach-Anaheim, CA",Los Angeles County,2025-07-31,4801791.9202476805
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96120,90272,zip,CA,CA,Los Angeles,"Los Angeles-Long Beach-Anaheim, CA",Los Angeles County,2006-04-30,1698492.532194266
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96121,90274,zip,CA,CA,Rolling Hills Estates,"Los Angeles-Long Beach-Anaheim, CA",Los Angeles County,2002-06-30,840034.4504451609
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96169,90601,zip,CA,CA,Whittier,"Los Angeles-Long Beach-Anaheim, CA",Los Angeles County,2010-10-31,358831.0672164561
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96172,90604,zip,CA,CA,Whittier,"Los Angeles-Long Beach-Anaheim, CA",Los Angeles County,2025-07-31,800096.3960930528
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96220,90723,zip,CA,CA,Paramount,"Los Angeles-Long Beach-Anaheim, CA",Los Angeles County,2010-07-31,207276.94305281353
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96271,91011,zip,CA,CA,La Canada Flintridge,"Los Angeles-Long Beach-Anaheim, CA",Los Angeles County,2000-06-30,607073.2094779153
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96282,91040,zip,CA,CA,Los Angeles,"Los Angeles-Long Beach-Anaheim, CA",Los Angeles County,2003-08-31,327337.56250645826
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96364,91335,zip,CA,CA,Los Angeles,"Los Angeles-Long Beach-Anaheim, CA",Los Angeles County,2022-02-28,725045.489637956
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96475,91724,zip,CA,CA,Covina,"Los Angeles-Long Beach-Anaheim, CA",Los Angeles County,2017-05-31,530248.2130091806
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96503,91763,zip,CA,CA,Montclair,"Riverside-San Bernardino-Ontario, CA",San Bernardino County,2002-07-31,179667.08778856267
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96646,92104,zip,CA,CA,San Diego,"San Diego-Chula Vista-Carlsbad, CA",San Diego County,2001-12-31,286535.4733670648
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96795,92311,zip,CA,CA,Barstow,"Riverside-San Bernardino-Ontario, CA",San Bernardino County,2000-08-31,82315.484622565
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96800,92316,zip,CA,CA,Bloomington,"Riverside-San Bernardino-Ontario, CA",San Bernardino County,2018-07-31,329122.0436251531
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96817,92336,zip,CA,CA,Fontana,"Riverside-San Bernardino-Ontario, CA",San Bernardino County,2017-10-31,412846.6913811267
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96907,92548,zip,CA,CA,Homeland,"Riverside-San Bernardino-Ontario, CA",Riverside County,2004-07-31,260315.38512334912
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,96927,92584,zip,CA,CA,Menifee,"Riverside-San Bernardino-Ontario, CA",Riverside County,2024-08-31,635830.1938108386
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97005,92705,zip,CA,CA,North Tustin,"Los Angeles-Long Beach-Anaheim, CA",Orange County,2005-09-30,734475.7637208648
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97126,93103,zip,CA,CA,Santa Barbara,"Santa Maria-Santa Barbara, CA",Santa Barbara County,2017-01-31,1011576.3849392514
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97186,93254,zip,CA,CA,New Cuyama,"Santa Maria-Santa Barbara, CA",Santa Barbara County,2024-06-30,317535.6571835155
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97186,93254,zip,CA,CA,New Cuyama,"Santa Maria-Santa Barbara, CA",Santa Barbara County,2025-08-31,295413.5700957304
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97224,93308,zip,CA,CA,Bakersfield,"Bakersfield, CA",Kern County,2000-03-31,93118.74506501424
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97315,93531,zip,CA,CA,Keene,"Bakersfield, CA",Kern County,2007-07-31,448316.6867558838
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97348,93601,zip,CA,CA,Ahwahnee,"Madera, CA",Madera County,2018-06-30,318083.83429955
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97368,93622,zip,CA,CA,Firebaugh,"Fresno, CA",Fresno County,2010-07-31,106425.59003298411
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97389,93646,zip,CA,CA,Orange Cove,"Fresno, CA",Fresno County,2015-05-31,124188.73191281162
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97391,93648,zip,CA,CA,Parlier,"Fresno, CA",Fresno County,2026-01-31,320538.15178094094
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97393,93650,zip,CA,CA,Fresno,"Fresno, CA",Fresno County,2000-12-31,54849.21221654347
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97399,93657,zip,CA,CA,Sanger,"Fresno, CA",Fresno County,2005-01-31,205951.85402701705
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97402,93662,zip,CA,CA,Selma,"Fresno, CA",Fresno County,2025-08-31,353465.07953606563
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97436,93728,zip,CA,CA,Fresno,"Fresno, CA",Fresno County,2024-06-30,299134.0813268963
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97479,93923,zip,CA,CA,Carmel-by-the-Sea,"Salinas, CA",Monterey County,2025-09-30,2210055.945147153
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97496,93960,zip,CA,CA,Soledad,"Salinas, CA",Monterey County,2025-08-31,614873.2272239598
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97500,94005,zip,CA,CA,Brisbane,"San Francisco-Oakland-Berkeley, CA",San Mateo County,2015-06-30,771414.0889512068
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97500,94005,zip,CA,CA,Brisbane,"San Francisco-Oakland-Berkeley, CA",San Mateo County,2015-08-31,787727.7523112897
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97516,94025,zip,CA,CA,Menlo Park,"San Francisco-Oakland-Berkeley, CA",San Mateo County,2000-08-31,664257.615457898
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97530,94043,zip,CA,CA,Mountain View,"San Jose-Sunnyvale-Santa Clara, CA",Santa Clara County,2008-05-31,611337.0806306881
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97702,94402,zip,CA,CA,San Mateo,"San Francisco-Oakland-Berkeley, CA",San Mateo County,2007-11-30,1024717.5511858674
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97860,94904,zip,CA,CA,Kentfield,"San Francisco-Oakland-Berkeley, CA",Marin County,2025-06-30,2155715.3814621908
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97879,94939,zip,CA,CA,Larkspur,"San Francisco-Oakland-Berkeley, CA",Marin County,2000-09-30,645507.0818620175
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97894,94956,zip,CA,CA,Point Reyes Station,"San Francisco-Oakland-Berkeley, CA",Marin County,2001-11-30,632374.5377181779
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97955,95054,zip,CA,CA,Santa Clara,"San Jose-Sunnyvale-Santa Clara, CA",Santa Clara County,2007-12-31,642410.2150896256
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97970,95076,zip,CA,CA,Watsonville,"Santa Cruz-Watsonville, CA",Santa Cruz County,2004-11-30,528714.8729619965
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,97995,95127,zip,CA,CA,San Jose,"San Jose-Sunnyvale-Santa Clara, CA",Santa Clara County,2011-01-31,328712.12065272214
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98036,95202,zip,CA,CA,Stockton,"Stockton, CA",San Joaquin County,2002-01-31,121776.18944861628
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98200,95437,zip,CA,CA,Fort Bragg,"Ukiah, CA",Mendocino County,2024-08-31,589713.6986143627
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98201,95439,zip,CA,CA,Fulton,"Santa Rosa-Petaluma, CA",Sonoma County,2022-01-31,939122.6077363315
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98206,95445,zip,CA,CA,Gualala,"Ukiah, CA",Mendocino County,2015-05-31,478559.2027395547
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98236,95482,zip,CA,CA,Ukiah,"Ukiah, CA",Mendocino County,2019-01-31,494452.4882623592
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98266,95542,zip,CA,CA,Redway,"Eureka-Arcata, CA",Humboldt County,2018-12-31,588571.3124987503
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98323,95628,zip,CA,CA,Fair Oaks,"Sacramento-Roseville-Folsom, CA",Sacramento County,2019-05-31,462246.82442765805
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98363,95672,zip,CA,CA,Rescue,"Sacramento-Roseville-Folsom, CA",El Dorado County,2012-07-31,342735.4511339274
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98377,95686,zip,CA,CA,Thornton,"Stockton, CA",San Joaquin County,2002-11-30,210123.49793793933
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98476,95922,zip,CA,CA,Camptonville,"Yuba City, CA",Yuba County,2006-02-28,261264.18746835925
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98527,95977,zip,CA,CA,Smartsville,"Truckee-Grass Valley, CA",Nevada County,2012-03-31,175369.08469867098
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98558,96022,zip,CA,CA,Cottonwood,"Red Bluff, CA",Tehama County,2007-08-31,223806.39160128555
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98885,96748,zip,HI,HI,Kaunakakai,"Kahului-Wailuku-Lahaina, HI",Maui County,2020-07-31,367287.39600684
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98899,96763,zip,HI,HI,Lanai City,"Kahului-Wailuku-Lahaina, HI",Maui County,2015-03-31,433569.3662494707
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98916,96781,zip,HI,HI,Papaikou,"Hilo, HI",Hawaii County,2026-04-30,532270.6012538192
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,98930,96797,zip,HI,HI,Waipahu,"Urban Honolulu, HI",Honolulu County,2022-05-31,863835.0773803192
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99035,97031,zip,OR,OR,Hood River,"Hood River, OR",Hood River County,2011-10-31,289029.3818664633
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99071,97078,zip,OR,OR,Beaverton,"Portland-Vancouver-Hillsboro, OR-WA",Washington County,2010-01-31,213913.76984535062
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99083,97113,zip,OR,OR,Cornelius,"Portland-Vancouver-Hillsboro, OR-WA",Washington County,2026-09-30,474177.6682826635
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99234,97375,zip,OR,OR,Scotts Mills,"Salem, OR",Marion County,2008-10-31,358250.9342036741
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99235,97376,zip,OR,OR,Seal Rock,"Newport, OR",Lincoln County,2010-08-31,213135.81481707058
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99238,97380,zip,OR,OR,Siletz,"Newport, OR",Lincoln County,2003-07-31,126014.5579186582
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99249,97394,zip,OR,OR,Waldport,"Newport, OR",Lincoln County,2020-06-30,303460.3054115494
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99263,97413,zip,OR,OR,Blue River,"Eugene-Springfield, OR",Lane County,2018-07-31,291173.1337704255
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99271,97424,zip,OR,OR,Cottage Grove,"Eugene-Springfield, OR",Lane County,2018-11-30,249242.62384195605
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99278,97431,zip,OR,OR,Dexter,"Eugene-Springfield, OR",Lane County,2015-09-30,287282.4787071079
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99304,97459,zip,OR,OR,North Bend,"Coos Bay, OR",Coos County,2013-04-30,153864.41648332446
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99331,97493,zip,OR,OR,Mapleton,"Eugene-Springfield, OR",Lane County,2013-04-30,239800.8918358756
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99344,97523,zip,OR,OR,Cave Junction,"Grants Pass, OR",Josephine County,2015-06-30,149705.89246778708
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99363,97544,zip,OR,OR,Williams,"Grants Pass, OR",Josephine County,2011-09-30,219366.3291007461
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99369,97621,zip,OR,OR,Sprague River,"Klamath Falls, OR",Klamath County,2024-05-31,263950.79945728276
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99517,98032,zip,WA,WA,Kent,"Seattle-Tacoma-Bellevue, WA",King County,2006-05-31,277100.5584081839
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99546,98065,zip,WA,WA,Snoqualmie,"Seattle-Tacoma-Bellevue, WA",King County,2018-10-31,658877.0204105559
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99562,98102,zip,WA,WA,Seattle,"Seattle-Tacoma-Bellevue, WA",King County,2006-01-31,505798.9339958383
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99580,98121,zip,WA,WA,Seattle,"Seattle-Tacoma-Bellevue, WA",King County,2022-04-30,671975.8647060636
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99607,98166,zip,WA,WA,Burien,"Seattle-Tacoma-Bellevue, WA",King County,2006-11-30,424444.90994469053
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99613,98177,zip,WA,WA,Shoreline,"Seattle-Tacoma-Bellevue, WA",King County,2022-07-31,1132278.6194934342
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99635,98222,zip,WA,WA,Blakely Island,"Mount Vernon-Anacortes, WA",San Juan County,2024-10-31,990102.7031683297
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99690,98284,zip,WA,WA,Mount Vernon,"Mount Vernon-Anacortes, WA",Skagit County,2011-02-28,193715.28601755077
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99825,98498,zip,WA,WA,Lakewood,"Seattle-Tacoma-Bellevue, WA",Pierce County,2022-09-30,515572.67166044755
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99828,98502,zip,WA,WA,Olympia,"Olympia-Lacey-Tumwater, WA",Thurston County,2016-09-30,298439.7790512551
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99909,98606,zip,WA,WA,Brush Prairie,"Portland-Vancouver-Hillsboro, OR-WA",Clark County,2014-12-31,368200.49104321393
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99986,98830,zip,WA,WA,Bridgeport,"Wenatchee, WA",Douglas County,2022-08-31,237447.29667725248
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,99993,98840,zip,WA,WA,Okanogan,,Okanogan County,2021-08-31,232428.83801824553
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,100041,98946,zip,WA,WA,Thorp,"Ellensburg, WA",Kittitas County,2014-06-30,177439.85300696094
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,100068,99025,zip,WA,WA,Newman Lake,"Spokane-Spokane Valley, WA",Spokane County,2003-11-30,159842.00533549147
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,100135,99163,zip,WA,WA,Pullman,"Pullman, WA",Whitman County,2012-08-31,217479.71123564863
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,100222,99503,zip,AK,AK,Anchorage,"Anchorage, AK",Anchorage Borough,2013-06-30,248916.02370108824
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,100393,99723,zip,AK,AK,Barrow,,North Slope Borough,2023-01-31,255822.62484866052
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,399643,80924,zip,CO,CO,Colorado Springs,"Colorado Springs, CO",El Paso County,2025-02-28,654925.2097099476
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,399654,85140,zip,AZ,AZ,San Tan Valley,"Phoenix-Mesa-Chandler, AZ",Pinal County,2012-01-31,125185.41006123823
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,399674,89519,zip,NV,NV,Reno,"Reno, NV",Washoe County,2003-07-31,425369.6392831521
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,399725,77498,zip,TX,TX,Sugar Land,"Houston-The Woodlands-Sugar Land, TX",Fort Bend County,2016-10-31,206737.62441824345
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,417434,85118,zip,AZ,AZ,Gold Canyon,"Phoenix-Mesa-Chandler, AZ",Pinal County,2022-04-30,497363.6067422074
+Zip_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv,417438,85128,zip,AZ,AZ,Coolidge,"Phoenix-Mesa-Chandler, AZ",Pinal County,2023-10-31,282872.86748484854

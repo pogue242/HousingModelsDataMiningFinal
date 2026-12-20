@@ -1,0 +1,49 @@
+dataset,level,home_type,index,model,year,rows,rmse,mae,national_rmse,direction_right
+"every zip, all homes",zip,all,published,main model,2014,253025,4.2384,3.1445,1.5247,0.8623
+"every zip, all homes",zip,all,published,averaged national + main model,2014,253025,4.1597,3.0731,1.291,0.8802
+"every zip, all homes",zip,all,published,main model,2015,257111,3.9168,2.9071,1.5543,0.9045
+"every zip, all homes",zip,all,published,averaged national + main model,2015,257111,3.7581,2.7417,1.0916,0.9158
+"every zip, all homes",zip,all,published,main model,2016,261229,3.8156,2.7665,1.2651,0.8881
+"every zip, all homes",zip,all,published,averaged national + main model,2016,261229,3.7511,2.6706,1.056,0.896
+"every zip, all homes",zip,all,published,main model,2017,275774,3.9308,2.7679,1.7668,0.9389
+"every zip, all homes",zip,all,published,averaged national + main model,2017,275774,4.2596,3.127,2.4099,0.921
+"every zip, all homes",zip,all,published,main model,2018,283178,3.7784,2.6991,0.6543,0.9133
+"every zip, all homes",zip,all,published,averaged national + main model,2018,283178,4.0563,2.9673,1.6135,0.8887
+"every zip, all homes",zip,all,published,main model,2019,286743,4.4023,3.2575,2.8257,0.9562
+"every zip, all homes",zip,all,published,averaged national + main model,2019,286743,4.0105,2.9025,2.1665,0.9604
+"every zip, all homes",zip,all,published,main model,2020,293960,9.6547,8.0933,8.1221,0.9812
+"every zip, all homes",zip,all,published,averaged national + main model,2020,293960,6.8901,5.46,4.5138,0.9856
+"every zip, all homes",zip,all,published,main model,2021,296269,5.7676,4.4288,2.6987,0.9755
+"every zip, all homes",zip,all,published,averaged national + main model,2021,296269,5.5331,4.2823,2.1519,0.9751
+"every zip, all homes",zip,all,published,main model,2022,299584,8.7594,6.9907,7.2002,0.7177
+"every zip, all homes",zip,all,published,averaged national + main model,2022,299584,7.8707,6.2526,6.0889,0.6828
+"every zip, all homes",zip,all,published,main model,2023,307499,4.4936,3.2063,0.7201,0.8313
+"every zip, all homes",zip,all,published,averaged national + main model,2023,307499,5.1539,3.8804,2.634,0.7619
+"every zip, all homes",zip,all,published,main model,2024,309916,4.8372,3.5226,2.7032,0.7579
+"every zip, all homes",zip,all,published,averaged national + main model,2024,309916,4.6618,3.3359,2.375,0.7602
+"every zip, all homes",zip,all,published,main model,2025,265496,4.6505,3.1439,1.4809,0.7752
+"every zip, all homes",zip,all,published,averaged national + main model,2025,265496,4.6605,3.148,1.5121,0.7748
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2014,283553,4.9047,3.6498,2.0871,0.8509
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,averaged national + main model,2014,283553,4.7441,3.5007,1.675,0.8863
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2015,287286,4.4619,3.3097,1.987,0.8749
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,averaged national + main model,2015,287286,4.2447,3.104,1.4322,0.8956
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2016,294812,4.4116,3.1921,1.4905,0.8647
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,averaged national + main model,2016,294812,4.4539,3.2049,1.6114,0.8612
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2017,296551,4.2934,3.0441,1.9448,0.9223
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,averaged national + main model,2017,296551,4.9131,3.7365,3.0802,0.876
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2018,299876,4.288,3.1332,1.2351,0.8925
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,averaged national + main model,2018,299876,4.533,3.3683,1.9203,0.8568
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2019,308227,5.541,4.1186,4.0823,0.955
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,averaged national + main model,2019,308227,5.149,3.826,3.5336,0.9588
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2020,310296,10.3712,8.8771,8.6743,0.9762
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,averaged national + main model,2020,310296,7.8265,6.2768,5.3751,0.9801
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2021,320597,6.3212,4.7974,2.9659,0.9557
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,averaged national + main model,2021,320597,5.711,4.2965,1.1649,0.9558
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2022,330172,9.1774,7.2972,7.2423,0.6649
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,averaged national + main model,2022,330172,8.3103,6.4632,6.1038,0.6576
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2023,335425,4.9558,3.553,1.0039,0.7992
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,averaged national + main model,2023,335425,5.288,3.8412,2.1018,0.7625
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2024,336011,5.5847,4.0102,2.9919,0.7182
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,averaged national + main model,2024,336011,5.7836,4.1968,3.3485,0.7104
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2025,280061,4.9379,3.3264,1.0988,0.7589
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,averaged national + main model,2025,280061,5.0967,3.4876,1.6737,0.7516
