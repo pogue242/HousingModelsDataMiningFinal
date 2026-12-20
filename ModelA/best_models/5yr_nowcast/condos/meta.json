@@ -1,0 +1,103 @@
+{
+ "kind": "condo",
+ "features": [
+  "code",
+  "building_class_at_time_of_sale",
+  "zip",
+  "neighborhood",
+  "t",
+  "log_gsf",
+  "land_square_feet",
+  "year_built",
+  "total_units",
+  "log_zhvi",
+  "latitude",
+  "longitude",
+  "bldgarea",
+  "numfloors",
+  "unitsres",
+  "unitstotal",
+  "yearbuilt",
+  "years_since_alter",
+  "builtfar",
+  "lotfront",
+  "lotdepth",
+  "bldgfront",
+  "bldgdepth",
+  "bsmtcode",
+  "bldgclass",
+  "zonedist1",
+  "r_beds",
+  "r_full_baths",
+  "log_r_sqft",
+  "r_hoa_fee",
+  "bldg_rel_24m",
+  "cell_rel_12m",
+  "cell_rel_36m",
+  "prev_rel",
+  "months_since_prev",
+  "roll_log_sqft",
+  "roll_share",
+  "roll_share_rank",
+  "roll_condo_units",
+  "roll_log_mv",
+  "floor",
+  "floor_frac",
+  "is_ph",
+  "is_combined",
+  "line_rel_120m",
+  "line_n_120m",
+  "bldg_rel_60m",
+  "bldg_n_60m",
+  "line_log_r_sqft",
+  "line_r_beds"
+ ],
+ "members": [
+  "lgb",
+  "cb",
+  "xgb"
+ ],
+ "member_settings": [
+  {
+   "model": "lgb",
+   "w": 1,
+   "params": {
+    "feature_fraction": 0.5
+   },
+   "rounds": 1500
+  },
+  {
+   "model": "cb",
+   "w": 1,
+   "params": {
+    "iterations": 1500,
+    "learning_rate": 0.1,
+    "depth": 8
+   }
+  },
+  {
+   "model": "xgb",
+   "w": 1,
+   "rounds": 1500
+  }
+ ],
+ "seeds": [
+  0
+ ],
+ "shift": -0.013467879287545989,
+ "shift_rule": "half1",
+ "shift_errors": [
+  -0.026935758575091978
+ ],
+ "train": "2003-2020",
+ "train_drop": null,
+ "test": "2021-2026",
+ "mode": "nowcast",
+ "feature_module": "coops/05_unit_features_v2/features_v2.py",
+ "fix_values": true,
+ "files": [
+  "lgb_s0.txt",
+  "cb_s0.cbm",
+  "xgb_s0.json"
+ ]
+}

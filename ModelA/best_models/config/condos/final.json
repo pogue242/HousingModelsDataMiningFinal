@@ -1,0 +1,10 @@
+{
+ "start": 2003,
+ "bias": 0.5,
+ "members": [
+  {"model": "lgb", "w": 1, "params": {"feature_fraction": 0.5}, "rounds": 1500},
+  {"model": "cb", "w": 1, "params": {"iterations": 1500, "learning_rate": 0.1, "depth": 8}},
+  {"model": "xgb", "w": 1, "rounds": 1500}
+ ],
+ "why": "04_boosting: equal LightGBM + CatBoost + XGBoost blend best (8.21% on 2024); LightGBM settings within noise, default kept; 04b: start 2003 = 2010 within noise; 07: half bias shift (-0.17 pt mean over 2022-24)"
+}

@@ -1,0 +1,6 @@
+{
+ "train_drop": null,
+ "shift": "half1",
+ "seeds": 1,
+ "why": "the round-1 final rules (08_final / current_best): no training cleaning, half of last year's bias, one seed"
+}

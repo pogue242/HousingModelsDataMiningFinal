@@ -1,0 +1,46 @@
+# Full datasets: too large for git. Only samples and small lookup tables are tracked.
+datasets/**/*.csv
+!datasets/**/*_sample.csv
+!datasets/deeds/codes_*.csv
+*.parquet
+*.feather
+*.zip
+*.gz
+*.tar
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model training output
+catboost_info/
+*.log
+
+# Secrets
+.env
+.env.*
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Zone.Identifier
+*:Zone.Identifier
+
+# Trained model files (3.3 GB, many over GitHub's 100 MB limit): rebuild with best_models/code/run_best.sh
+best_models/**/*.cbm
+best_models/**/lgb_s*.txt
+best_models/**/xgb_s*.json
+best_models/data/
+best_models/**/train_status.log
+
+# Experiment output: regenerated when the testing_models scripts run
+testing_models/**/output/
+testing_models/**/*.csv

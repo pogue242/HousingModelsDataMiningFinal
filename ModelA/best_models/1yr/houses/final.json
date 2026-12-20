@@ -1,0 +1,10 @@
+{
+ "start": 2003,
+ "bias": 0.5,
+ "members": [
+  {"model": "lgb", "w": 1, "params": {"feature_fraction": 0.3}, "rounds": 1500},
+  {"model": "cb", "w": 1, "params": {"iterations": 1500, "learning_rate": 0.1, "depth": 8}},
+  {"model": "xgb", "w": 1, "rounds": 1500}
+ ],
+ "why": "04_boosting: equal LightGBM + CatBoost + XGBoost blend was best (10.58% on 2024); 07: half type bias correction (-0.35 pt mean over 2022-24; full -0.38, but half is never worse than raw and is the better choice for condos)"
+}

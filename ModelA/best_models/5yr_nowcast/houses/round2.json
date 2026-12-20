@@ -1,0 +1,6 @@
+{
+ "train_drop": "both",
+ "shift": "mean3",
+ "seeds": 3,
+ "why": "houses/19-20: dropping estate and far-below-prior sales from training + full 3-year shift: 9.78% -> 9.36% (LightGBM, mean 2021-24)"
+}

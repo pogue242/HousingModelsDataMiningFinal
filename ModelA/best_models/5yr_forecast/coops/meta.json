@@ -1,0 +1,115 @@
+{
+ "kind": "coop",
+ "features": [
+  "code",
+  "building_class_at_time_of_sale",
+  "zip",
+  "neighborhood",
+  "t",
+  "log_gsf",
+  "year_built",
+  "total_units",
+  "log_zhvi",
+  "latitude",
+  "longitude",
+  "bldgarea",
+  "lotarea",
+  "numfloors",
+  "unitsres",
+  "unitstotal",
+  "yearbuilt",
+  "years_since_alter",
+  "builtfar",
+  "lotfront",
+  "lotdepth",
+  "bldgfront",
+  "bldgdepth",
+  "bsmtcode",
+  "bldgclass",
+  "zonedist1",
+  "r_beds",
+  "r_full_baths",
+  "log_r_sqft",
+  "r_hoa_fee",
+  "bldg_rel_24m",
+  "cell_rel_12m",
+  "cell_rel_36m",
+  "prev_rel",
+  "months_since_prev",
+  "roll_log_sqft",
+  "roll_log_mv",
+  "floor",
+  "floor_frac",
+  "is_ph",
+  "is_combined",
+  "line_rel_120m",
+  "line_n_120m",
+  "bldg_rel_60m",
+  "bldg_n_60m",
+  "line_log_r_sqft",
+  "line_r_beds",
+  "line_rel_all",
+  "line_n_all",
+  "unit_rel_all",
+  "unit_n_all",
+  "bldg_rel_all",
+  "bldg_n_all",
+  "line_log_hoa",
+  "line_r_baths"
+ ],
+ "members": [
+  "lgb",
+  "cb",
+  "xgb"
+ ],
+ "member_settings": [
+  {
+   "model": "lgb",
+   "w": 1,
+   "params": {
+    "feature_fraction": 0.5,
+    "learning_rate": 0.03
+   },
+   "rounds": 2500
+  },
+  {
+   "model": "cb",
+   "w": 1,
+   "params": {
+    "iterations": 1500,
+    "learning_rate": 0.1,
+    "depth": 8
+   }
+  },
+  {
+   "model": "xgb",
+   "w": 1,
+   "rounds": 1500
+  }
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "shift": 0.0,
+ "shift_rule": "none",
+ "shift_errors": [],
+ "train": "2003-2020",
+ "train_drop": null,
+ "test": "2021-2026",
+ "mode": "forecast",
+ "feature_module": "coops/09_unit_features_v3/features_v3.py",
+ "fix_values": true,
+ "files": [
+  "lgb_s0.txt",
+  "lgb_s1.txt",
+  "lgb_s2.txt",
+  "cb_s0.cbm",
+  "cb_s1.cbm",
+  "cb_s2.cbm",
+  "xgb_s0.json",
+  "xgb_s1.json",
+  "xgb_s2.json"
+ ]
+}

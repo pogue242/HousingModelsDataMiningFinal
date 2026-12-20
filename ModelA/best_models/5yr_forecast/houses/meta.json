@@ -1,0 +1,100 @@
+{
+ "kind": "sfr",
+ "features": [
+  "code",
+  "building_class_at_time_of_sale",
+  "zip",
+  "neighborhood",
+  "t",
+  "log_gsf",
+  "land_square_feet",
+  "year_built",
+  "total_units",
+  "log_zhvi",
+  "latitude",
+  "longitude",
+  "bldgarea",
+  "numfloors",
+  "unitsres",
+  "unitstotal",
+  "yearbuilt",
+  "years_since_alter",
+  "builtfar",
+  "lotfront",
+  "lotdepth",
+  "bldgfront",
+  "bldgdepth",
+  "bsmtcode",
+  "bldgclass",
+  "zonedist1",
+  "r_beds",
+  "r_full_baths",
+  "log_r_sqft",
+  "r_hoa_fee",
+  "bldg_rel_24m",
+  "cell_rel_12m",
+  "cell_rel_36m",
+  "prev_rel",
+  "months_since_prev",
+  "roll_log_sqft",
+  "roll_log_mv"
+ ],
+ "members": [
+  "lgb",
+  "cb",
+  "xgb"
+ ],
+ "member_settings": [
+  {
+   "model": "lgb",
+   "w": 1,
+   "params": {
+    "feature_fraction": 0.3
+   },
+   "rounds": 1500
+  },
+  {
+   "model": "cb",
+   "w": 1,
+   "params": {
+    "iterations": 1500,
+    "learning_rate": 0.1,
+    "depth": 8
+   }
+  },
+  {
+   "model": "xgb",
+   "w": 1,
+   "rounds": 1500
+  }
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "shift": -0.0020576760310206266,
+ "shift_rule": "mean3",
+ "shift_errors": [
+  -0.008635693890608476,
+  0.01641796502998867,
+  -0.013955299232442075
+ ],
+ "train": "2003-2020",
+ "train_drop": "both",
+ "test": "2021-2026",
+ "mode": "forecast",
+ "feature_module": null,
+ "fix_values": true,
+ "files": [
+  "lgb_s0.txt",
+  "lgb_s1.txt",
+  "lgb_s2.txt",
+  "cb_s0.cbm",
+  "cb_s1.cbm",
+  "cb_s2.cbm",
+  "xgb_s0.json",
+  "xgb_s1.json",
+  "xgb_s2.json"
+ ]
+}
