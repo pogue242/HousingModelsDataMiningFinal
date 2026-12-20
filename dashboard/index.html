@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Housing Price Models</title>
+<meta name="description" content="Data Mining final project: NYC home prices (Model A) and 12-month regional home value and rent forecasts (Model B).">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pres.css">
+<link rel="stylesheet" href="modela.css">
+<script src="edition.js"></script>
+<script src="vendor/d3.v7.8.5.min.js"></script>
+<script src="vendor/topojson-client.v3.1.0.min.js"></script>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <div class="partpick">
+    <label for="partSel" class="sr">Section</label>
+    <select id="partSel" aria-label="Section">
+      <option value="data">Datasets</option>
+      <option value="a">Model A: NYC homes</option>
+      <option value="b">Model B: regional forecasts</option>
+    </select>
+  </div>
+  <div class="brand">Housing Price Models <small id="edLabel"></small></div>
+  <nav class="tabs" aria-label="Pages">
+    <a href="#data" data-v="data">Model B data</a>
+    <a href="#dataa" data-v="dataa">Model A data</a>
+    <a href="#nyc" data-v="nyc">NYC map</a>
+    <a href="#abouta" data-v="abouta">About</a>
+    <a href="#explore" data-v="explore">Map</a>
+    <a href="#forecast" data-v="forecast">Forecast</a>
+    <a href="#models" data-v="models">Models</a>
+    <a href="#how" data-v="how">About</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+<section class="view" id="v-soon" hidden>
+  <h1 id="soonTitle"></h1>
+  <p class="lede">Coming soon.</p>
+</section>
+
+<section class="view" id="v-forecast" hidden>
+  <div class="panelstack"><div class="eyebrow">Data to October 2026, forecasts to October 2027</div><h1>Where home values and rents go next</h1><p class="lede" id="fcLede"></p></div>
+  <div class="tiles" id="fcTiles"></div>
+  <div class="card panelstack">
+    <div class="row" style="justify-content:space-between;align-items:flex-end">
+      <div><div class="eyebrow" id="cmapEyebrow"></div><h2>Forecast by county, October 2026 to October 2027</h2></div>
+      <div class="ctl"><label>Series</label><div class="seg" id="cmapSeg"></div></div>
+    </div>
+    <div class="legend" id="cmapLegend"></div>
+    <div class="cmapbox" id="cmapBox"><svg id="cmapSvg" role="img" aria-label="Map of U.S. counties colored by the forecast 12-month change"></svg></div>
+  </div>
+  <div class="card panelstack">
+    <div class="row" style="justify-content:space-between;align-items:flex-end">
+      <div><div class="eyebrow">Every zip, all homes, average 12-month change, dated by the month it ends</div><h2>What happened, what was forecast, and what comes next</h2></div>
+      <div class="legend" id="pathLegend"></div>
+    </div>
+    <div class="chart" id="pathChart"></div>
+  </div>
+  <div class="card panelstack">
+    <div class="row" style="justify-content:space-between;align-items:flex-end">
+      <div><div class="eyebrow">Average area, 12-month change, October 2026 to October 2027</div><h2>Every dataset</h2></div>
+      <div class="legend" id="futLegend"></div>
+    </div>
+    <div class="chart" id="futChart"></div>
+  </div>
+</section>
+
+<section class="view" id="v-explore">
+  <div class="panelstack">
+    <h1>Forecast</h1>
+  </div>
+  <div class="card controls" id="controls">
+    <div class="ctl"><label>Show</label><div class="seg" id="modeSeg"></div></div>
+    <div class="ctl"><label>Level</label><div class="seg" id="levelSeg"></div></div>
+    <div class="ctl"><label for="metricSel">Color the map by</label><select id="metricSel"></select></div>
+    <div class="ctl" id="targetCtl"><label for="targetSel" title="What the models predict and are checked against: home values (all homes, published or unsmoothed index), single-family homes, condos or rent.">What to predict</label><select id="targetSel"></select></div>
+    <div class="ctl" id="modelCtl"><label for="modelSel" title="The forecasting method. Models not run for this prediction are greyed out.">Model</label><select id="modelSel"></select></div>
+    <div class="ctl" id="designCtl"><label for="designSel" title="What the model learned from: which areas, which rows (every month or quarter-ends), which columns, which years. Setups the chosen model was not run on are greyed out.">Data &amp; setup</label><select id="designSel"></select></div>
+    <div class="ctl search" style="flex:1;min-width:200px"><label for="q">Find an area</label><input type="search" id="q" placeholder="Zip, city, county or metro name" autocomplete="off"><div class="sugg" id="sugg" hidden></div></div>
+    <div class="picknote" id="pickNote"></div>
+  </div>
+  <div class="explore">
+    <div class="panelstack">
+      <div class="card panelstack" style="gap:10px">
+        <div class="row" style="justify-content:space-between">
+          <div><div class="eyebrow" id="mapEyebrow"></div><h2 id="mapTitle"></h2></div>
+          <div class="legend" id="legend"></div>
+        </div>
+        <div class="mapbox" id="mapbox">
+          <svg id="mapsvg" role="img" aria-label="Map of the United States colored by the chosen measure"></svg>
+          <canvas id="mapcanvas"></canvas>
+          <svg id="mapsel" aria-hidden="true"></svg>
+          <div class="mapzoom"><button class="btn" id="zin" aria-label="Zoom in">+</button><button class="btn" id="zout" aria-label="Zoom out">−</button><button class="btn" id="zreset" aria-label="Reset zoom" style="font-size:12px">Reset</button></div>
+          <div class="maphint">Scroll or pinch to zoom, drag to pan, click an area</div>
+          <div class="tip" id="tip" hidden></div>
+          <div class="loading" id="maploading" hidden>Loading…</div>
+        </div>
+        <div class="timeline">
+          <div class="tl-row"><button class="btn" id="play" aria-label="Play timeline">Play</button><div class="datebig" id="dateBig"></div><input type="range" id="slider" min="0" max="106" step="1" aria-label="Date"></div>
+          <div class="chart" id="tlchart"></div>
+          <p class="note" id="tlnote"></p>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="card panelstack" style="gap:8px">
+          <h3>Forecast vs actual, every area</h3>
+          <p class="note" id="scatterNote"></p>
+          <div class="chart" id="scatter"></div>
+        </div>
+        <div class="card panelstack" style="gap:8px">
+          <h3 id="listsTitle">Largest forecasts</h3>
+          <div class="lists"><div id="listUp"></div><div id="listDown"></div></div>
+        </div>
+      </div>
+      <div class="card panelstack" id="cmpCard" style="gap:10px">
+        <div class="row" style="justify-content:space-between;align-items:flex-end">
+          <div><div class="eyebrow" id="cmpEyebrow"></div><h2 id="cmpTitle">Actual vs every design</h2><p class="note" id="cmpNote"></p></div>
+          <div class="ctl"><label for="cmpMode">Compare</label><select id="cmpMode"><option value="designs">Designs (data and setup)</option><option value="models">Model types in the chosen design</option><option value="targets">Home vs single-family vs condo vs rent</option></select></div>
+          <div class="ctl"><label for="cmpScope">Areas averaged</label><select id="cmpScope"></select></div>
+        </div>
+        <div class="chips" id="cmpChips" role="group" aria-label="Designs shown"></div>
+        <h3>Average 12-month change, forecast vs actual</h3>
+        <div class="chart" id="cmpMean"></div>
+        <div class="grid2">
+          <div><h3>Average miss (forecast − actual)</h3><div class="chart" id="cmpBias"></div></div>
+          <div><h3>Typical miss (RMSE, percentage points)</h3><div class="chart" id="cmpRmse"></div></div>
+        </div>
+        <div class="tbl" id="cmpTable"></div>
+      </div>
+    </div>
+    <aside class="card panelstack" id="detail" aria-live="polite"></aside>
+  </div>
+      <div class="card panelstack" id="natCard" style="gap:10px;margin-top:16px" hidden>
+        <div><div class="eyebrow">Base data, FRED (Federal Reserve Bank of St. Louis)</div><h2>The national economy</h2>
+        <p class="note">National series used as model columns. The dashed line marks the map's date.</p></div>
+        <div class="natgrid" id="natGrid"></div>
+      </div>
+      <div class="card panelstack" id="scCard" style="gap:10px;margin-top:16px" hidden>
+        <div class="row" style="justify-content:space-between;align-items:flex-end">
+          <div><div class="eyebrow" id="scEyebrow"></div><h2>Model scores</h2><p class="note" id="scNote"></p></div>
+          <div class="ctl" id="scWinCtl"><label>Test years</label><div class="seg" id="scWin"></div></div>
+          <div class="ctl" id="scViewCtl"><label for="scView">Checked against</label><select id="scView"></select></div>
+          <div class="ctl"><label for="scScope">Areas</label><select id="scScope"></select></div>
+        </div>
+        <div class="tbl" id="scTable"></div>
+        <div class="chips" id="scChips" role="group" aria-label="Models drawn in the charts"></div>
+        <h3>Typical miss by the year the forecast was made</h3>
+        <div class="chart" id="scYears"></div>
+        <div class="grid2">
+          <div><h3>National average, forecast vs actual</h3><p class="note">Dated by when the forecast was made. A forecast that trails the black line is late.</p><div class="chart" id="scNat"></div></div>
+          <div><h3>Forecast lag</h3><p class="note">Correlation of the national forecast made k months later with what happened; the big dot is each model's best match.</p><div class="chart" id="scLag"></div></div>
+        </div>
+      </div>
+</section>
+
+<section class="view" id="v-how" hidden>
+  <div class="panelstack narrow">
+    <h1>Model B</h1>
+    <p class="prose">Model B forecasts the change in Zillow's typical home value and rent over the next 12 months for every US zip, county, metro and city. Each area's change is split into a national part, forecast with a small time-series model, and a local part, where two LightGBMs and a ridge regression learn how the area differs from the nation. Models are tested walk-forward with a 12-month gap: choices were made on 2014–2021 and scored once on 2022–2025.</p>
+    <dl class="facts" id="aboutB">
+      <dt>Rows</dt><dd>6.5 million zip-months, March 2000 to October 2026</dd>
+      <dt>Main test</dt><dd>2022–2025, 1.18 million zip forecasts</dd>
+      <dt>Score</dt><dd>Typical miss (RMSE) of the 12-month change, in percentage points</dd>
+      <dt>Code</dt><dd><a href="https://github.com/pogue242/HousingModelsDataMiningFinal/tree/model-B">model-B branch</a></dd>
+    </dl>
+  </div>
+</section>
+
+<section class="view" id="v-nyc" hidden>
+  <div class="panelstack">
+    <h1>NYC sale prices: estimate vs sale</h1>
+    <p class="lede">Sales from January 2025 to October 2026, valued by the 1-year model (trained on 2003–2024). A lot with several sales shows their median.</p>
+  </div>
+  <div class="tiles" id="aTiles"></div>
+  <div class="amap-wrap">
+    <div class="card amap-card">
+      <div class="controls acontrols">
+        <div class="ctl"><label for="aColor">Color sold lots by</label><select id="aColor"></select></div>
+        <div class="ctl"><label>Type</label><div class="seg" id="aType"></div></div>
+        <div class="ctl"><label>All PLUTO lots</label><div class="seg" id="aLots"></div></div>
+        <div class="ctl search" style="flex:1;min-width:180px"><label for="aQ">Find an address</label><input type="search" id="aQ" placeholder="Address" autocomplete="off"><div class="sugg" id="aSugg" hidden></div></div>
+      </div>
+      <div class="legend" id="aLegend"></div>
+      <div class="amap" id="amap"><div class="loading" id="aLoading">Loading…</div></div>
+    </div>
+    <aside class="card panelstack" id="aDetail" aria-live="polite"><p class="note">Click a lot to see its sales.</p></aside>
+  </div>
+  <div class="grid2">
+    <div class="card panelstack"><h3>Median error by borough and type</h3><div class="tbl" id="aBoro"></div></div>
+    <div class="card panelstack"><h3>Median error by type</h3><div class="chart" id="aTypeChart"></div></div>
+  </div>
+</section>
+
+<section class="view" id="v-abouta" hidden>
+  <div class="panelstack narrow">
+    <h1>Model A</h1>
+    <p class="prose">Model A estimates the sale price of one home in New York City. NYC Department of Finance sales are cleaned with ACRIS deeds, then joined with PLUTO lot facts, DOF assessment rolls, Realtor.com listings and Zillow's zip-level home value. Houses, condos and co-ops each get their own equal average of LightGBM, CatBoost and XGBoost, so there are nine models in total.</p>
+    <dl class="facts" id="aboutA"></dl>
+    <p class="note">Built by the Model A team. Code: <a href="https://github.com/pogue242/HousingModelsDataMiningFinal/tree/model-A">model-A branch</a>. Lot shapes: NYC DCP MapPLUTO 26v2.</p>
+  </div>
+</section>
+
+<section class="view" id="v-dataa" hidden>
+  <div class="panelstack"><h1>Model A data</h1><p class="lede">Six NYC sources, joined on the tax lot (BBL). The tables show rows from the public 1,000-row samples.</p></div>
+  <div class="tiles" id="daTiles"></div>
+  <div class="card panelstack"><h3>Rows kept at each cleaning step</h3><div class="chart" id="daSteps"></div></div>
+  <div class="dsgrid" id="daGrid"></div>
+</section>
+
+<section class="view" id="v-data" hidden>
+  <div class="panelstack"><h2>Each dataset</h2><p class="lede">Public sources joined into one row per area per month. Pick a dataset below for its distributions and trends; the map above shows any of them by area.</p></div>
+  <div class="tiles" id="dataTiles"></div>
+  <div class="card panelstack">
+    <div class="row" style="justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px">
+      <div><h2>Explore a dataset</h2></div>
+      <div class="row" style="gap:14px;flex-wrap:wrap;align-items:flex-end">
+        <div class="ctl"><label for="edaDs">Dataset</label><select id="edaDs"></select></div>
+        <div class="ctl"><label for="edaView">View</label><select id="edaView"></select></div>
+        <div class="ctl" id="edaLevelCtl"><label>Level</label><div class="seg" id="edaLevel"></div></div>
+        <div class="ctl" id="edaTypeCtl"><label>Home type</label><div class="seg" id="edaType"></div></div>
+      </div>
+    </div>
+    <div><div class="eyebrow" id="edaEyebrow"></div><h3 id="edaTitle"></h3></div>
+    <div class="tiles" id="edaStats"></div>
+    <div class="legend" id="edaLegend"></div>
+    <div class="chart" id="edaChart"></div>
+    <p class="note" id="edaNote"></p>
+  </div>
+  <div class="card panelstack">
+    <div><div class="eyebrow">Zillow home values, every zip</div><h2>From Zillow's wide file to one row per zip-month</h2></div>
+    <div class="shape" id="shapePanel"></div>
+  </div>
+  <div class="card panelstack">
+    <div><div class="eyebrow">Zillow, every month, 2000 to 2026</div><h2>Areas with a home value</h2></div>
+    <div class="chart" id="covchart"></div>
+  </div>
+  <div class="dsgrid" id="dsGrid"></div>
+</section>
+
+<section class="view" id="v-models" hidden>
+  <div class="panelstack"><div class="eyebrow">Zillow published index, every zip, all homes</div><h1>The models</h1></div>
+
+  <div class="sechead"><h2>How the model evolved</h2></div>
+  <div class="evo" id="evo"></div>
+
+  <div class="sechead"><div class="eyebrow">Choices made on 2014–2021, scored once on 2022–2025</div><h2>Every model on the same rows</h2></div>
+  <div class="card panelstack">
+    <div class="row" style="gap:14px;flex-wrap:wrap;align-items:flex-end">
+      <div class="ctl"><label>Level</label><div class="seg" id="mLevel"></div></div>
+      <div class="ctl"><label>Home type</label><div class="seg" id="mType"></div></div>
+      <div class="ctl"><label>Index</label><div class="seg" id="ladIdx"></div></div>
+      <div class="ctl"><label>Test years</label><div class="seg" id="ladWin"></div></div>
+    </div>
+    <div class="tiles" id="ladTiles"></div>
+    <div><div class="eyebrow" id="ladEyebrow"></div><h3 id="ladTitle">Typical miss: total, national part and local part</h3></div>
+    <div class="legend" id="ladLegend"></div>
+    <div class="chart" id="ladChart"></div>
+    <p class="note" id="ladNote"></p>
+  </div>
+
+  <div class="sechead"><h2 id="htHead">Home types</h2></div>
+  <div class="grid3" id="htGrid"></div>
+
+  <div class="card panelstack">
+    <div class="row" style="justify-content:space-between;align-items:flex-end">
+      <div><div class="eyebrow" id="everyEyebrow"></div><h3>Every dataset</h3></div>
+      <div class="ctl"><label>Test years</label><div class="seg" id="everyWin"></div></div>
+    </div>
+    <div class="legend" id="everyLegend"></div>
+    <div class="chart" id="everyChart"></div>
+  </div>
+
+</section>
+</main>
+
+<script src="app.js"></script>
+<script src="pres.js"></script>
+<script src="eda.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.js"></script>
+<script src="https://unpkg.com/pmtiles@3.2.1/dist/pmtiles.js"></script>
+<script src="modela.js"></script>
+</body>
+</html>
