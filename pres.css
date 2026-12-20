@@ -1,0 +1,65 @@
+#v-explore p.note, #natCard p.note, .maphint { display: none; }
+
+.ph { border: 1.5px dashed var(--line); border-radius: 8px; background: repeating-linear-gradient(135deg, transparent 0 10px, var(--line2) 10px 11px); min-height: 18px; }
+.ph-text { height: 44px; max-width: 72ch; width: 100%; }
+.ph-title { height: 26px; width: 42%; }
+.ph-block { height: 180px; }
+.ph-chart { height: 260px; }
+.flow .st.ph { min-height: 150px; padding: 0; }
+
+.sechead { display: flex; flex-direction: column; gap: 4px; padding-top: 18px; border-top: 1px solid var(--line); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 12px; }
+.tile { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.tile .v { font-family: var(--f-display); font-weight: 800; font-size: 26px; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.tile .k { font-size: 12px; color: var(--ink3); }
+
+.dsgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap: 16px; }
+.ds { display: flex; flex-direction: column; gap: 12px; }
+.ds .dshead { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.ds .kpis, .grid3 .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 10px 14px; }
+.ds .kpi .v, .grid3 .kpi .v { font-family: var(--f-display); font-weight: 700; font-size: 19px; font-variant-numeric: tabular-nums; }
+.ds .kpi .k, .grid3 .kpi .k { font-size: 11.5px; color: var(--ink3); line-height: 1.3; }
+.ds .maplinks { display: flex; gap: 6px; flex-wrap: wrap; }
+.ds .maplinks button { font-size: 12px; padding: 4px 10px; }
+
+.pchart svg { display: block; width: 100%; overflow: visible; }
+.pchart .lbl { font-size: 12px; fill: var(--ink2); }
+.pchart .lbl.strong { fill: var(--ink); font-weight: 600; }
+.pchart .val { font-size: 11.5px; fill: var(--ink); font-family: var(--f-mono); }
+.pchart .stage { font-size: 10.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; fill: var(--ink3); }
+.pchart .axis text { fill: var(--ink3); font-size: 11px; }
+.pchart .axis path, .pchart .axis line { stroke: var(--line); }
+.pchart .grid line { stroke: var(--line2); }
+.pchart .grid path { stroke: none; }
+.pchart .ref { stroke: var(--ink3); stroke-dasharray: 3 3; stroke-width: 1; }
+.ptip { position: fixed; z-index: 50; pointer-events: none; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.12); max-width: 280px; }
+.ptip b { font-weight: 700; }
+.ptip .r { display: flex; justify-content: space-between; gap: 14px; font-family: var(--f-mono); }
+.legend .sw.ring { background: transparent !important; border: 2px solid currentColor; border-radius: 50%; }
+.flow .st.ph::before{display:none}
+#pickNote{display:none}
+.evo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 560px), 1fr)); gap: 16px; }
+.evopart { display: flex; flex-direction: column; gap: 10px; }
+.evosteps { display: flex; flex-direction: column; }
+.evostep { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; gap: 12px; align-items: start; padding: 12px 0; border-top: 1px solid var(--line2); }
+.evostep:first-child { border-top: 0; }
+.evonum { width: 28px; height: 28px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-family: var(--f-mono); font-weight: 600; display: flex; align-items: center; justify-content: center; font-size: 13px; }
+.evoname { font-family: var(--f-display); font-weight: 700; font-size: 15px; }
+.evochange { font-size: 13px; color: var(--ink2); }
+.evoresult { font-size: 13px; color: var(--ink); margin-top: 2px; font-weight: 500; }
+.evoverdict { font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; border: 1.5px solid; border-radius: 999px; padding: 2px 9px; white-space: nowrap; }
+.cmapbox { width: 100%; }
+.cmapbox svg { display: block; width: 100%; }
+
+.shape { display: flex; align-items: stretch; gap: 10px; flex-wrap: wrap; }
+.shapestep { flex: 1 1 180px; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 3px; }
+.shapestep .v { font-family: var(--f-display); font-weight: 800; font-size: 24px; font-variant-numeric: tabular-nums; }
+.shapestep .t { font-weight: 600; font-size: 13px; }
+.shapestep .k { font-size: 12px; color: var(--ink3); }
+.shapearrow { align-self: center; color: var(--ink3); font-size: 20px; }
+@media (max-width: 640px) { .shapearrow { display: none; } }
+
+.grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 14px; }
+.grid3 .card { cursor: pointer; }
+.grid3 .card.picked { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+#edaDs, #edaView { max-width: 100%; }

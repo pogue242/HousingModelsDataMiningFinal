@@ -1,0 +1,69 @@
+{
+ "n": 72411,
+ "lots": 39225,
+ "byType": {
+  "houses": {
+   "n": 30609,
+   "mdape": 9.3,
+   "within10": 52.9,
+   "within20": 78.6
+  },
+  "condos": {
+   "n": 19249,
+   "mdape": 8.6,
+   "within10": 56.4,
+   "within20": 83.2
+  },
+  "coops": {
+   "n": 22553,
+   "mdape": 11.2,
+   "within10": 46.0,
+   "within20": 72.8
+  }
+ },
+ "byBoro": {
+  "Manhattan": {
+   "houses": 20.3,
+   "condos": 8.5,
+   "coops": 12.3
+  },
+  "Bronx": {
+   "houses": 10.4,
+   "condos": 10.4,
+   "coops": 10.3
+  },
+  "Brooklyn": {
+   "houses": 11.2,
+   "condos": 9.1,
+   "coops": 10.4
+  },
+  "Queens": {
+   "houses": 9.0,
+   "condos": 8.3,
+   "coops": 10.0
+  },
+  "Staten Island": {
+   "houses": 7.1,
+   "condos": 6.7,
+   "coops": 12.0
+  }
+ },
+ "all": {
+  "mdape": 9.6,
+  "within20": 78.0
+ },
+ "landUse": [
+  "1-2 family",
+  "Multifamily walk-up",
+  "Multifamily elevator",
+  "Mixed residential/commercial",
+  "Commercial/office",
+  "Industrial/manufacturing",
+  "Transportation/utility",
+  "Public facilities/institutions",
+  "Open space/recreation",
+  "Parking",
+  "Vacant land",
+  "Other/unknown"
+ ]
+}
