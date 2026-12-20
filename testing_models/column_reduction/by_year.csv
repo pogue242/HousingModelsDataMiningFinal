@@ -1,0 +1,25 @@
+dataset,level,home_type,index,model,year,rows,rmse,mae,national_rmse,direction_right
+"every zip, all homes",zip,all,published,main model,2014,253025,4.2384,3.1445,1.5247,0.8623
+"every zip, all homes",zip,all,published,"main model, 61 columns",2014,253025,4.2703,3.1697,1.5247,0.8564
+"every zip, all homes",zip,all,published,main model,2015,257111,3.9168,2.9071,1.5543,0.9045
+"every zip, all homes",zip,all,published,"main model, 61 columns",2015,257111,3.9371,2.9181,1.5543,0.9008
+"every zip, all homes",zip,all,published,main model,2016,261229,3.8156,2.7665,1.2651,0.8881
+"every zip, all homes",zip,all,published,"main model, 61 columns",2016,261229,3.7956,2.7586,1.2651,0.8899
+"every zip, all homes",zip,all,published,main model,2017,275774,3.9308,2.7679,1.7668,0.9389
+"every zip, all homes",zip,all,published,"main model, 61 columns",2017,275774,3.9458,2.7826,1.7668,0.9385
+"every zip, all homes",zip,all,published,main model,2018,283178,3.7784,2.6991,0.6543,0.9133
+"every zip, all homes",zip,all,published,"main model, 61 columns",2018,283178,3.7832,2.6888,0.6543,0.914
+"every zip, all homes",zip,all,published,main model,2019,286743,4.4023,3.2575,2.8257,0.9562
+"every zip, all homes",zip,all,published,"main model, 61 columns",2019,286743,4.3881,3.2522,2.8257,0.9551
+"every zip, all homes",zip,all,published,main model,2020,293960,9.6547,8.0933,8.1221,0.9812
+"every zip, all homes",zip,all,published,"main model, 61 columns",2020,293960,9.6755,8.1141,8.1221,0.9814
+"every zip, all homes",zip,all,published,main model,2021,296269,5.7676,4.4288,2.6987,0.9755
+"every zip, all homes",zip,all,published,"main model, 61 columns",2021,296269,5.7437,4.4147,2.6987,0.9746
+"every zip, all homes",zip,all,published,main model,2022,299584,8.7594,6.9907,7.2002,0.7177
+"every zip, all homes",zip,all,published,"main model, 61 columns",2022,299584,8.7455,7.0028,7.2002,0.7184
+"every zip, all homes",zip,all,published,main model,2023,307499,4.4936,3.2063,0.7201,0.8313
+"every zip, all homes",zip,all,published,"main model, 61 columns",2023,307499,4.436,3.1618,0.7201,0.8335
+"every zip, all homes",zip,all,published,main model,2024,309916,4.8372,3.5226,2.7032,0.7579
+"every zip, all homes",zip,all,published,"main model, 61 columns",2024,309916,4.813,3.5202,2.7032,0.7504
+"every zip, all homes",zip,all,published,main model,2025,265496,4.6505,3.1439,1.4809,0.7752
+"every zip, all homes",zip,all,published,"main model, 61 columns",2025,265496,4.65,3.141,1.4809,0.7702

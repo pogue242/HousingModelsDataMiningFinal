@@ -1,0 +1,53 @@
+dataset,level,home_type,index,model,window,year_from,year_to,rows,areas,rmse,mae,national_rmse,direction_right
+"every zip, all homes",zip,all,published,main model,2022-2025,2022,2025,1182495,26887,5.9731,4.234,4.0053,0.7707
+"every zip, all homes",zip,all,published,"ARIMA(1,1,0) per area",2022-2025,2022,2025,1182495,26887,6.734,4.7658,4.2676,0.761
+"every zip, all homes",zip,all,published,main model,all,2014,2025,3389784,26887,5.5814,3.9605,3.5914,0.8742
+"every zip, all homes",zip,all,published,"ARIMA(1,1,0) per area",all,2014,2025,3389784,26887,6.3745,4.6023,3.9121,0.83
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2022-2025,2022,2025,1281669,28008,6.4521,4.5879,4.0673,0.7346
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",2022-2025,2022,2025,1281669,28008,7.1647,5.3488,4.4233,0.7257
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,all,2014,2025,3682867,28008,6.1272,4.4018,3.8997,0.8509
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",all,2014,2025,3682867,28008,7.3403,5.6139,4.7832,0.766
+"every zip, single-family",zip,sfr,published,main model,2022-2025,2022,2025,1177347,26783,5.9805,4.2387,4.0158,0.7687
+"every zip, single-family",zip,sfr,published,"ARIMA(1,1,0) per area",2022-2025,2022,2025,1177347,26783,6.7633,4.7776,4.2902,0.7615
+"every zip, single-family",zip,sfr,published,main model,all,2014,2025,3373245,26783,5.6009,3.971,3.6264,0.874
+"every zip, single-family",zip,sfr,published,"ARIMA(1,1,0) per area",all,2014,2025,3373245,26783,6.4019,4.6163,3.9497,0.8303
+"every zip, condos",zip,condo,published,main model,2022-2025,2022,2025,293405,6672,5.9989,4.4139,4.1634,0.7452
+"every zip, condos",zip,condo,published,"ARIMA(1,1,0) per area",2022-2025,2022,2025,293405,6672,7.1453,5.2077,4.6585,0.7174
+"every zip, condos",zip,condo,published,main model,all,2014,2025,843955,6672,5.7689,4.1869,3.6832,0.8521
+"every zip, condos",zip,condo,published,"ARIMA(1,1,0) per area",all,2014,2025,843955,6672,6.6933,4.9302,3.9487,0.8104
+"every zip, rent",zip,rent,published,main model,2022-2025,2022,2025,193739,5561,4.6659,3.7994,3.0865,0.8203
+"every zip, rent",zip,rent,published,"ARIMA(1,1,0) per area",2022-2025,2022,2025,193739,5561,5.7391,4.2583,3.1209,0.8097
+"every zip, rent",zip,rent,published,main model,all,2018,2025,290907,5561,5.5402,4.1603,4.1701,0.8544
+"every zip, rent",zip,rent,published,"ARIMA(1,1,0) per area",all,2018,2025,290907,5561,6.3498,4.623,4.2183,0.8356
+"metro, all homes",metro,all,published,main model,2022-2025,2022,2025,41118,894,5.1117,3.4926,3.7233,0.8077
+"metro, all homes",metro,all,published,"ARIMA(1,1,0) per area",2022-2025,2022,2025,41118,894,5.5609,3.8379,3.8013,0.8031
+"metro, all homes",metro,all,published,main model,all,2010,2025,162147,894,4.7339,3.3442,3.0918,0.8419
+"metro, all homes",metro,all,published,"ARIMA(1,1,0) per area",all,2010,2025,162147,894,5.2997,3.8211,3.2709,0.8087
+"metro, single-family",metro,sfr,published,main model,2022-2025,2022,2025,41119,894,5.1285,3.5041,3.7336,0.8069
+"metro, single-family",metro,sfr,published,"ARIMA(1,1,0) per area",2022-2025,2022,2025,41119,894,5.5825,3.8515,3.8163,0.803
+"metro, single-family",metro,sfr,published,main model,all,2010,2025,162150,894,4.7457,3.3531,3.1018,0.8409
+"metro, single-family",metro,sfr,published,"ARIMA(1,1,0) per area",all,2010,2025,162150,894,5.3168,3.8326,3.2835,0.8081
+"metro, condos",metro,condo,published,main model,2022-2025,2022,2025,23474,528,5.3122,3.7961,3.7461,0.7893
+"metro, condos",metro,condo,published,"ARIMA(1,1,0) per area",2022-2025,2022,2025,23474,528,6.2133,4.3664,3.9249,0.7718
+"metro, condos",metro,condo,published,main model,all,2010,2025,89329,528,5.4788,3.8809,3.6888,0.8352
+"metro, condos",metro,condo,published,"ARIMA(1,1,0) per area",all,2010,2025,89329,528,6.0814,4.3932,3.7855,0.8002
+"metro, rent",metro,rent,published,main model,2022-2025,2022,2025,19796,559,3.5848,2.8524,2.4976,0.9501
+"metro, rent",metro,rent,published,"ARIMA(1,1,0) per area",2022-2025,2022,2025,19796,559,4.238,3.1019,1.887,0.9371
+"metro, rent",metro,rent,published,main model,all,2018,2025,33810,559,4.3391,3.1487,3.2826,0.9637
+"metro, rent",metro,rent,published,"ARIMA(1,1,0) per area",all,2018,2025,33810,559,4.9648,3.5599,3.3226,0.9486
+"county, all homes",county,all,published,main model,2022-2025,2022,2025,140419,3085,5.9594,4.1999,3.9658,0.7594
+"county, all homes",county,all,published,"ARIMA(1,1,0) per area",2022-2025,2022,2025,140419,3085,6.4559,4.5759,3.9654,0.759
+"county, all homes",county,all,published,main model,all,2010,2025,506890,3085,5.3167,3.7963,3.2858,0.8302
+"county, all homes",county,all,published,"ARIMA(1,1,0) per area",all,2010,2025,506890,3085,5.9558,4.3356,3.4421,0.789
+"county, single-family",county,sfr,published,main model,2022-2025,2022,2025,140503,3086,5.9764,4.2107,3.9684,0.7584
+"county, single-family",county,sfr,published,"ARIMA(1,1,0) per area",2022-2025,2022,2025,140503,3086,6.4829,4.5924,3.9797,0.7579
+"county, single-family",county,sfr,published,main model,all,2010,2025,507037,3086,5.3261,3.802,3.2927,0.8299
+"county, single-family",county,sfr,published,"ARIMA(1,1,0) per area",all,2010,2025,507037,3086,5.973,4.3459,3.4509,0.7888
+"county, condos",county,condo,published,main model,2022-2025,2022,2025,45006,1029,5.272,3.7998,3.8142,0.7922
+"county, condos",county,condo,published,"ARIMA(1,1,0) per area",2022-2025,2022,2025,45006,1029,6.1697,4.4084,3.9733,0.7721
+"county, condos",county,condo,published,main model,all,2010,2025,166767,1029,5.6117,3.9604,3.7869,0.8405
+"county, condos",county,condo,published,"ARIMA(1,1,0) per area",all,2010,2025,166767,1029,6.1981,4.5119,3.8747,0.7978
+"county, rent",county,rent,published,main model,2022-2025,2022,2025,34486,946,3.4986,2.8552,2.6424,0.9378
+"county, rent",county,rent,published,"ARIMA(1,1,0) per area",2022-2025,2022,2025,34486,946,3.9669,2.9474,1.8663,0.9291
+"county, rent",county,rent,published,main model,all,2018,2025,59992,946,4.2624,3.1386,3.3786,0.957
+"county, rent",county,rent,published,"ARIMA(1,1,0) per area",all,2018,2025,59992,946,4.772,3.4505,3.3481,0.9469

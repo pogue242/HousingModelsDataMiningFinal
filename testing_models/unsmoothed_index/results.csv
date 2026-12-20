@@ -1,0 +1,21 @@
+dataset,level,home_type,index,model,window,year_from,year_to,rows,areas,rmse,mae,national_rmse,direction_right
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2022-2025,2022,2025,1281669,28008,6.4521,4.5879,4.0673,0.7346
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,2022-2025,2022,2025,1281669,28008,5.6298,4.3899,2.5609,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,2022-2025,2022,2025,1281669,28008,5.5668,3.986,2.4244,0.728
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,2022-2025,2022,2025,1281669,28008,8.5519,6.0553,5.5962,0.695
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,2022-2025,2022,2025,1281669,28008,8.0449,6.3239,6.0049,0.6887
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,2022-2025,2022,2025,1281669,28008,6.555,4.6437,4.0673,0.7277
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",2022-2025,2022,2025,1281669,28008,7.1647,5.3488,4.4233,0.7257
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"seasonal ARIMA(1,1,0)(1,0,0)12 per area",2022-2025,2022,2025,1281669,28008,7.4527,5.398,4.6723,0.728
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,SARIMAX per area,2022-2025,2022,2025,1281669,28008,8.5356,6.2231,4.0603,0.6584
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"main model, 61 columns",2022-2025,2022,2025,1281669,28008,6.43,4.583,4.0673,0.7257
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,all,2014,2025,3682867,28008,6.1272,4.4018,3.8997,0.8509
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,all,2014,2025,3682867,28008,8.375,6.5679,6.7629,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,all,2014,2025,3682867,28008,6.9033,5.0601,4.7868,0.859
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,all,2014,2025,3682867,28008,7.4738,5.2657,4.2564,0.8151
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,all,2014,2025,3682867,28008,6.7586,4.9714,4.5979,0.8417
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,all,2014,2025,3682867,28008,6.3357,4.5208,3.8997,0.8401
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",all,2014,2025,3682867,28008,7.3403,5.6139,4.7832,0.766
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"seasonal ARIMA(1,1,0)(1,0,0)12 per area",all,2014,2025,3682867,28008,6.882,4.9906,3.9679,0.8198
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,SARIMAX per area,all,2014,2025,3682867,28008,12.5027,6.8709,3.5166,0.7456
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"main model, 61 columns",all,2014,2025,3682867,28008,6.1308,4.4131,3.8997,0.848

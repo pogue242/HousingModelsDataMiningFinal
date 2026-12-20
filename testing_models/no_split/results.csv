@@ -1,0 +1,7 @@
+dataset,level,home_type,index,model,window,year_from,year_to,rows,areas,rmse,mae,national_rmse,direction_right
+"every zip, all homes",zip,all,published,main model,2022-2025,2022,2025,1182495,26887,5.9731,4.234,4.0053,0.7707
+"every zip, all homes",zip,all,published,"main model, 61 columns",2022-2025,2022,2025,1182495,26887,5.9515,4.2242,4.0053,0.7683
+"every zip, all homes",zip,all,published,"no split: ridge + LightGBM, 61 columns",2022-2025,2022,2025,1182495,26887,5.9716,4.3073,4.0564,0.7367
+"every zip, all homes",zip,all,published,main model,all,2014,2025,3389784,26887,5.5814,3.9605,3.5914,0.8742
+"every zip, all homes",zip,all,published,"main model, 61 columns",all,2014,2025,3389784,26887,5.5764,3.9597,3.5914,0.8726
+"every zip, all homes",zip,all,published,"no split: ridge + LightGBM, 61 columns",all,2014,2025,3389784,26887,5.3956,3.8508,3.2865,0.864

@@ -1,0 +1,205 @@
+dataset,level,home_type,index,model,window,year_from,year_to,rows,areas,rmse,mae,national_rmse,direction_right
+"every zip, all homes",zip,all,published,main model,2022-2025,2022,2025,1182495,26887,5.9731,4.234,4.0053,0.7707
+"every zip, all homes",zip,all,published,no change,2022-2025,2022,2025,1182495,26887,5.4727,4.3404,2.8523,0.0
+"every zip, all homes",zip,all,published,flat guess,2022-2025,2022,2025,1182495,26887,5.2402,3.7948,2.3699,0.7501
+"every zip, all homes",zip,all,published,momentum,2022-2025,2022,2025,1182495,26887,8.1709,5.787,5.6154,0.7214
+"every zip, all homes",zip,all,published,LightGBM alone,2022-2025,2022,2025,1182495,26887,7.768,6.1349,6.1447,0.7092
+"every zip, all homes",zip,all,published,national trend only,2022-2025,2022,2025,1182495,26887,6.1516,4.311,4.0053,0.7629
+"every zip, all homes",zip,all,published,main model,all,2014,2025,3389784,26887,5.5814,3.9605,3.5914,0.8742
+"every zip, all homes",zip,all,published,no change,all,2014,2025,3389784,26887,8.3396,6.5658,6.874,0.0
+"every zip, all homes",zip,all,published,flat guess,all,2014,2025,3389784,26887,6.7845,4.9817,4.8649,0.8743
+"every zip, all homes",zip,all,published,momentum,all,2014,2025,3389784,26887,7.0349,4.9476,4.1985,0.8359
+"every zip, all homes",zip,all,published,LightGBM alone,all,2014,2025,3389784,26887,6.4228,4.7043,4.5774,0.8561
+"every zip, all homes",zip,all,published,national trend only,all,2014,2025,3389784,26887,5.8575,4.1317,3.5914,0.8559
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2022-2025,2022,2025,1281669,28008,6.4521,4.5879,4.0673,0.7346
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,2022-2025,2022,2025,1281669,28008,5.6298,4.3899,2.5609,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,2022-2025,2022,2025,1281669,28008,5.5668,3.986,2.4244,0.728
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,2022-2025,2022,2025,1281669,28008,8.5519,6.0553,5.5962,0.695
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,2022-2025,2022,2025,1281669,28008,8.0449,6.3239,6.0049,0.6887
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,2022-2025,2022,2025,1281669,28008,6.555,4.6437,4.0673,0.7277
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,all,2014,2025,3682867,28008,6.1272,4.4018,3.8997,0.8509
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,all,2014,2025,3682867,28008,8.375,6.5679,6.7629,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,all,2014,2025,3682867,28008,6.9033,5.0601,4.7868,0.859
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,all,2014,2025,3682867,28008,7.4738,5.2657,4.2564,0.8151
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,all,2014,2025,3682867,28008,6.7586,4.9714,4.5979,0.8417
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,all,2014,2025,3682867,28008,6.3357,4.5208,3.8997,0.8401
+"every zip, single-family",zip,sfr,published,main model,2022-2025,2022,2025,1177347,26783,5.9805,4.2387,4.0158,0.7687
+"every zip, single-family",zip,sfr,published,no change,2022-2025,2022,2025,1177347,26783,5.4647,4.3345,2.8874,0.0
+"every zip, single-family",zip,sfr,published,flat guess,2022-2025,2022,2025,1177347,26783,5.2072,3.7693,2.3585,0.7536
+"every zip, single-family",zip,sfr,published,momentum,2022-2025,2022,2025,1177347,26783,8.1968,5.801,5.6429,0.7207
+"every zip, single-family",zip,sfr,published,LightGBM alone,2022-2025,2022,2025,1177347,26783,7.6306,5.9948,5.9622,0.7109
+"every zip, single-family",zip,sfr,published,national trend only,2022-2025,2022,2025,1177347,26783,6.1581,4.3097,4.0158,0.7642
+"every zip, single-family",zip,sfr,published,main model,all,2014,2025,3373245,26783,5.6009,3.971,3.6264,0.874
+"every zip, single-family",zip,sfr,published,no change,all,2014,2025,3373245,26783,8.3594,6.5755,6.9164,0.0
+"every zip, single-family",zip,sfr,published,flat guess,all,2014,2025,3373245,26783,6.7951,4.981,4.9067,0.8763
+"every zip, single-family",zip,sfr,published,momentum,all,2014,2025,3373245,26783,7.0646,4.964,4.2369,0.8359
+"every zip, single-family",zip,sfr,published,LightGBM alone,all,2014,2025,3373245,26783,6.383,4.669,4.5329,0.8571
+"every zip, single-family",zip,sfr,published,national trend only,all,2014,2025,3373245,26783,5.8772,4.1406,3.6264,0.8569
+"every zip, condos",zip,condo,published,main model,2022-2025,2022,2025,293405,6672,5.9989,4.4139,4.1634,0.7452
+"every zip, condos",zip,condo,published,no change,2022-2025,2022,2025,293405,6672,6.0747,4.7241,2.6465,0.0
+"every zip, condos",zip,condo,published,flat guess,2022-2025,2022,2025,293405,6672,6.5593,4.9558,3.5904,0.6394
+"every zip, condos",zip,condo,published,momentum,2022-2025,2022,2025,293405,6672,8.8246,6.1279,6.0911,0.7295
+"every zip, condos",zip,condo,published,LightGBM alone,2022-2025,2022,2025,293405,6672,6.6233,4.994,4.8447,0.6585
+"every zip, condos",zip,condo,published,national trend only,2022-2025,2022,2025,293405,6672,6.34,4.5539,4.1634,0.7364
+"every zip, condos",zip,condo,published,main model,all,2014,2025,843955,6672,5.7689,4.1869,3.6832,0.8521
+"every zip, condos",zip,condo,published,no change,all,2014,2025,843955,6672,8.9999,7.0108,7.1343,0.0
+"every zip, condos",zip,condo,published,flat guess,all,2014,2025,843955,6672,7.7179,5.773,5.3959,0.8314
+"every zip, condos",zip,condo,published,momentum,all,2014,2025,843955,6672,7.5303,5.2741,4.6318,0.8404
+"every zip, condos",zip,condo,published,LightGBM alone,all,2014,2025,843955,6672,5.9297,4.3648,3.6793,0.8339
+"every zip, condos",zip,condo,published,national trend only,all,2014,2025,843955,6672,6.1241,4.3835,3.6832,0.8402
+"every zip, rent",zip,rent,published,main model,2022-2025,2022,2025,193739,5561,4.6659,3.7994,3.0865,0.8203
+"every zip, rent",zip,rent,published,no change,2022-2025,2022,2025,193739,5561,4.2474,3.3629,2.9818,0.0
+"every zip, rent",zip,rent,published,flat guess,2022-2025,2022,2025,193739,5561,4.3838,3.6059,2.9982,0.8303
+"every zip, rent",zip,rent,published,momentum,2022-2025,2022,2025,193739,5561,5.4575,3.8488,4.0328,0.792
+"every zip, rent",zip,rent,published,LightGBM alone,2022-2025,2022,2025,193739,5561,3.741,2.8402,1.3358,0.8044
+"every zip, rent",zip,rent,published,national trend only,2022-2025,2022,2025,193739,5561,4.4871,3.6819,3.0865,0.8302
+"every zip, rent",zip,rent,published,main model,all,2018,2025,290907,5561,5.5402,4.1603,4.1701,0.8544
+"every zip, rent",zip,rent,published,no change,all,2018,2025,290907,5561,6.5188,4.817,6.0294,0.0
+"every zip, rent",zip,rent,published,flat guess,all,2018,2025,290907,5561,5.4441,4.11,4.12,0.8632
+"every zip, rent",zip,rent,published,momentum,all,2018,2025,290907,5561,6.4762,4.4581,4.6587,0.8138
+"every zip, rent",zip,rent,published,LightGBM alone,all,2018,2025,290907,5561,5.0774,3.5655,3.693,0.8433
+"every zip, rent",zip,rent,published,national trend only,all,2018,2025,290907,5561,5.5179,4.1356,4.1701,0.8585
+"metro, all homes",metro,all,published,main model,2022-2025,2022,2025,41118,894,5.1117,3.4926,3.7233,0.8077
+"metro, all homes",metro,all,published,no change,2022-2025,2022,2025,41118,894,4.6687,3.7706,2.658,0.0
+"metro, all homes",metro,all,published,flat guess,2022-2025,2022,2025,41118,894,4.2566,3.0189,1.8406,0.7883
+"metro, all homes",metro,all,published,momentum,2022-2025,2022,2025,41118,894,6.9847,4.7999,5.1449,0.7708
+"metro, all homes",metro,all,published,LightGBM alone,2022-2025,2022,2025,41118,894,5.868,4.5039,4.4805,0.7378
+"metro, all homes",metro,all,published,national trend only,2022-2025,2022,2025,41118,894,5.3014,3.6086,3.7233,0.8029
+"metro, all homes",metro,all,published,main model,all,2010,2025,162147,894,4.7339,3.3442,3.0918,0.8419
+"metro, all homes",metro,all,published,no change,all,2010,2025,162147,894,7.1912,5.5702,5.8247,0.0
+"metro, all homes",metro,all,published,flat guess,all,2010,2025,162147,894,6.2126,4.6167,4.6463,0.8223
+"metro, all homes",metro,all,published,momentum,all,2010,2025,162147,894,5.8461,4.0284,3.6352,0.8176
+"metro, all homes",metro,all,published,LightGBM alone,all,2010,2025,162147,894,5.3084,3.8369,3.6927,0.8102
+"metro, all homes",metro,all,published,national trend only,all,2010,2025,162147,894,5.0273,3.5405,3.0918,0.8298
+"metro, single-family",metro,sfr,published,main model,2022-2025,2022,2025,41119,894,5.1285,3.5041,3.7336,0.8069
+"metro, single-family",metro,sfr,published,no change,2022-2025,2022,2025,41119,894,4.6753,3.7765,2.6796,0.0
+"metro, single-family",metro,sfr,published,flat guess,2022-2025,2022,2025,41119,894,4.2462,3.0108,1.8312,0.7901
+"metro, single-family",metro,sfr,published,momentum,2022-2025,2022,2025,41119,894,6.9867,4.8033,5.141,0.7685
+"metro, single-family",metro,sfr,published,LightGBM alone,2022-2025,2022,2025,41119,894,5.9146,4.552,4.5382,0.7362
+"metro, single-family",metro,sfr,published,national trend only,2022-2025,2022,2025,41119,894,5.3162,3.6144,3.7336,0.8028
+"metro, single-family",metro,sfr,published,main model,all,2010,2025,162150,894,4.7457,3.3531,3.1018,0.8409
+"metro, single-family",metro,sfr,published,no change,all,2010,2025,162150,894,7.1936,5.5723,5.8317,0.0
+"metro, single-family",metro,sfr,published,flat guess,all,2010,2025,162150,894,6.2078,4.6123,4.6449,0.8228
+"metro, single-family",metro,sfr,published,momentum,all,2010,2025,162150,894,5.8519,4.0336,3.6415,0.8167
+"metro, single-family",metro,sfr,published,LightGBM alone,all,2010,2025,162150,894,5.322,3.8458,3.7041,0.8112
+"metro, single-family",metro,sfr,published,national trend only,all,2010,2025,162150,894,5.0362,3.5451,3.1018,0.8296
+"metro, condos",metro,condo,published,main model,2022-2025,2022,2025,23474,528,5.3122,3.7961,3.7461,0.7893
+"metro, condos",metro,condo,published,no change,2022-2025,2022,2025,23474,528,5.2672,4.1808,2.6958,0.0
+"metro, condos",metro,condo,published,flat guess,2022-2025,2022,2025,23474,528,5.136,3.8348,2.4093,0.7186
+"metro, condos",metro,condo,published,momentum,2022-2025,2022,2025,23474,528,8.2264,5.5263,6.0125,0.7727
+"metro, condos",metro,condo,published,LightGBM alone,2022-2025,2022,2025,23474,528,5.5929,4.2064,3.9105,0.6997
+"metro, condos",metro,condo,published,national trend only,2022-2025,2022,2025,23474,528,5.6809,3.9574,3.7461,0.7759
+"metro, condos",metro,condo,published,main model,all,2010,2025,89329,528,5.4788,3.8809,3.6888,0.8352
+"metro, condos",metro,condo,published,no change,all,2010,2025,89329,528,8.2485,6.2514,6.6127,0.0
+"metro, condos",metro,condo,published,flat guess,all,2010,2025,89329,528,7.5022,5.5594,5.731,0.716
+"metro, condos",metro,condo,published,momentum,all,2010,2025,89329,528,6.9465,4.7776,4.5265,0.822
+"metro, condos",metro,condo,published,LightGBM alone,all,2010,2025,89329,528,5.6891,4.0284,3.7152,0.8106
+"metro, condos",metro,condo,published,national trend only,all,2010,2025,89329,528,5.6967,4.034,3.6888,0.8245
+"metro, rent",metro,rent,published,main model,2022-2025,2022,2025,19796,559,3.5848,2.8524,2.4976,0.9501
+"metro, rent",metro,rent,published,no change,2022-2025,2022,2025,19796,559,4.6585,3.9335,4.0018,0.0
+"metro, rent",metro,rent,published,flat guess,2022-2025,2022,2025,19796,559,3.3949,2.7505,2.1316,0.9499
+"metro, rent",metro,rent,published,momentum,2022-2025,2022,2025,19796,559,4.311,2.9576,3.0168,0.9372
+"metro, rent",metro,rent,published,LightGBM alone,2022-2025,2022,2025,19796,559,3.1093,2.3422,1.3899,0.9305
+"metro, rent",metro,rent,published,national trend only,2022-2025,2022,2025,19796,559,3.6044,2.8746,2.4976,0.9498
+"metro, rent",metro,rent,published,main model,all,2018,2025,33810,559,4.3391,3.1487,3.2826,0.9637
+"metro, rent",metro,rent,published,no change,all,2018,2025,33810,559,6.5854,5.3205,6.1946,0.0
+"metro, rent",metro,rent,published,flat guess,all,2018,2025,33810,559,4.5047,3.2835,3.4756,0.9636
+"metro, rent",metro,rent,published,momentum,all,2018,2025,33810,559,4.8618,3.2952,3.3096,0.9499
+"metro, rent",metro,rent,published,LightGBM alone,all,2018,2025,33810,559,4.5008,3.1243,3.5141,0.9483
+"metro, rent",metro,rent,published,national trend only,all,2018,2025,33810,559,4.3767,3.1816,3.2826,0.9623
+"county, all homes",county,all,published,main model,2022-2025,2022,2025,140419,3085,5.9594,4.1999,3.9658,0.7594
+"county, all homes",county,all,published,no change,2022-2025,2022,2025,140419,3085,5.3375,4.1746,2.3976,0.0
+"county, all homes",county,all,published,flat guess,2022-2025,2022,2025,140419,3085,5.3709,3.7491,2.4725,0.7439
+"county, all homes",county,all,published,momentum,2022-2025,2022,2025,140419,3085,8.1757,5.7926,5.5627,0.7171
+"county, all homes",county,all,published,LightGBM alone,2022-2025,2022,2025,140419,3085,6.2382,4.7719,4.147,0.6872
+"county, all homes",county,all,published,national trend only,2022-2025,2022,2025,140419,3085,6.1507,4.3124,3.9658,0.7596
+"county, all homes",county,all,published,main model,all,2010,2025,506890,3085,5.3167,3.7963,3.2858,0.8302
+"county, all homes",county,all,published,no change,all,2010,2025,506890,3085,7.537,5.8336,5.8368,0.0
+"county, all homes",county,all,published,flat guess,all,2010,2025,506890,3085,6.5439,4.8643,4.6668,0.818
+"county, all homes",county,all,published,momentum,all,2010,2025,506890,3085,6.6375,4.659,3.7954,0.794
+"county, all homes",county,all,published,LightGBM alone,all,2010,2025,506890,3085,5.7124,4.1793,3.7249,0.7987
+"county, all homes",county,all,published,national trend only,all,2010,2025,506890,3085,5.5944,3.9919,3.2858,0.8148
+"county, single-family",county,sfr,published,main model,2022-2025,2022,2025,140503,3086,5.9764,4.2107,3.9684,0.7584
+"county, single-family",county,sfr,published,no change,2022-2025,2022,2025,140503,3086,5.3526,4.1821,2.4043,0.0
+"county, single-family",county,sfr,published,flat guess,2022-2025,2022,2025,140503,3086,5.3861,3.754,2.4795,0.744
+"county, single-family",county,sfr,published,momentum,2022-2025,2022,2025,140503,3086,8.1927,5.805,5.5669,0.716
+"county, single-family",county,sfr,published,LightGBM alone,2022-2025,2022,2025,140503,3086,6.2934,4.8004,4.2101,0.6907
+"county, single-family",county,sfr,published,national trend only,2022-2025,2022,2025,140503,3086,6.1621,4.319,3.9684,0.7591
+"county, single-family",county,sfr,published,main model,all,2010,2025,507037,3086,5.3261,3.802,3.2927,0.8299
+"county, single-family",county,sfr,published,no change,all,2010,2025,507037,3086,7.5446,5.8385,5.8435,0.0
+"county, single-family",county,sfr,published,flat guess,all,2010,2025,507037,3086,6.5467,4.8637,4.6666,0.8182
+"county, single-family",county,sfr,published,momentum,all,2010,2025,507037,3086,6.6521,4.6692,3.8032,0.7936
+"county, single-family",county,sfr,published,LightGBM alone,all,2010,2025,507037,3086,5.7354,4.1872,3.7521,0.8004
+"county, single-family",county,sfr,published,national trend only,all,2010,2025,507037,3086,5.6039,3.9974,3.2927,0.8148
+"county, condos",county,condo,published,main model,2022-2025,2022,2025,45006,1029,5.272,3.7998,3.8142,0.7922
+"county, condos",county,condo,published,no change,2022-2025,2022,2025,45006,1029,5.3007,4.2037,2.8188,0.0
+"county, condos",county,condo,published,flat guess,2022-2025,2022,2025,45006,1029,5.1186,3.8369,2.4208,0.7256
+"county, condos",county,condo,published,momentum,2022-2025,2022,2025,45006,1029,8.2305,5.5148,6.0418,0.7741
+"county, condos",county,condo,published,LightGBM alone,2022-2025,2022,2025,45006,1029,5.6605,4.2806,4.1268,0.6958
+"county, condos",county,condo,published,national trend only,2022-2025,2022,2025,45006,1029,5.7038,3.985,3.8142,0.7791
+"county, condos",county,condo,published,main model,all,2010,2025,166767,1029,5.6117,3.9604,3.7869,0.8405
+"county, condos",county,condo,published,no change,all,2010,2025,166767,1029,8.3682,6.3681,6.7161,0.0
+"county, condos",county,condo,published,flat guess,all,2010,2025,166767,1029,7.6174,5.6653,5.847,0.7217
+"county, condos",county,condo,published,momentum,all,2010,2025,166767,1029,7.0843,4.8741,4.602,0.8243
+"county, condos",county,condo,published,LightGBM alone,all,2010,2025,166767,1029,5.8971,4.1683,3.9759,0.8079
+"county, condos",county,condo,published,national trend only,all,2010,2025,166767,1029,5.8217,4.121,3.7869,0.8286
+"county, rent",county,rent,published,main model,2022-2025,2022,2025,34486,946,3.4986,2.8552,2.6424,0.9378
+"county, rent",county,rent,published,no change,2022-2025,2022,2025,34486,946,4.5101,3.8066,3.8408,0.0
+"county, rent",county,rent,published,flat guess,2022-2025,2022,2025,34486,946,3.3941,2.7582,2.1892,0.9393
+"county, rent",county,rent,published,momentum,2022-2025,2022,2025,34486,946,4.2891,2.9772,3.0772,0.9261
+"county, rent",county,rent,published,LightGBM alone,2022-2025,2022,2025,34486,946,2.8189,2.1178,1.2767,0.9269
+"county, rent",county,rent,published,national trend only,2022-2025,2022,2025,34486,946,3.6647,2.9375,2.6424,0.9393
+"county, rent",county,rent,published,main model,all,2018,2025,59992,946,4.2624,3.1386,3.3786,0.957
+"county, rent",county,rent,published,no change,all,2018,2025,59992,946,6.5009,5.2436,6.1115,0.0
+"county, rent",county,rent,published,flat guess,all,2018,2025,59992,946,4.4866,3.289,3.5196,0.9579
+"county, rent",county,rent,published,momentum,all,2018,2025,59992,946,4.8398,3.3146,3.3786,0.9434
+"county, rent",county,rent,published,LightGBM alone,all,2018,2025,59992,946,4.3863,3.0172,3.5569,0.9487
+"county, rent",county,rent,published,national trend only,all,2018,2025,59992,946,4.4025,3.2243,3.3786,0.9564
+"city, all homes",city,all,published,main model,2022-2025,2022,2025,945736,22521,5.8757,4.1704,3.8014,0.7797
+"city, all homes",city,all,published,no change,2022-2025,2022,2025,945736,22521,5.553,4.4153,2.9814,0.0
+"city, all homes",city,all,published,flat guess,2022-2025,2022,2025,945736,22521,5.1727,3.7024,2.1844,0.77
+"city, all homes",city,all,published,momentum,2022-2025,2022,2025,945736,22521,8.0736,5.723,5.4354,0.7333
+"city, all homes",city,all,published,LightGBM alone,2022-2025,2022,2025,945736,22521,6.7569,5.2541,4.8351,0.6851
+"city, all homes",city,all,published,national trend only,2022-2025,2022,2025,945736,22521,6.0283,4.237,3.8014,0.7767
+"city, all homes",city,all,published,main model,all,2014,2025,2649964,22521,5.5874,3.978,3.5727,0.8778
+"city, all homes",city,all,published,no change,all,2014,2025,2649964,22521,8.3079,6.5662,6.8859,0.0
+"city, all homes",city,all,published,flat guess,all,2014,2025,2649964,22521,6.7602,4.9724,4.9034,0.8799
+"city, all homes",city,all,published,momentum,all,2014,2025,2649964,22521,7.0368,4.9669,4.1169,0.8371
+"city, all homes",city,all,published,LightGBM alone,all,2014,2025,2649964,22521,5.9751,4.3917,3.9719,0.8465
+"city, all homes",city,all,published,national trend only,all,2014,2025,2649964,22521,5.8269,4.1294,3.5727,0.8612
+"city, single-family",city,sfr,published,main model,2022-2025,2022,2025,944646,22500,5.8796,4.168,3.8127,0.7796
+"city, single-family",city,sfr,published,no change,2022-2025,2022,2025,944646,22500,5.5458,4.4098,2.9897,0.0
+"city, single-family",city,sfr,published,flat guess,2022-2025,2022,2025,944646,22500,5.1608,3.6934,2.1869,0.7708
+"city, single-family",city,sfr,published,momentum,2022-2025,2022,2025,944646,22500,8.0928,5.7333,5.4585,0.7323
+"city, single-family",city,sfr,published,LightGBM alone,2022-2025,2022,2025,944646,22500,6.8539,5.3594,4.9592,0.677
+"city, single-family",city,sfr,published,national trend only,2022-2025,2022,2025,944646,22500,6.0337,4.2374,3.8127,0.7766
+"city, single-family",city,sfr,published,main model,all,2014,2025,2645309,22500,5.6033,3.9853,3.595,0.8776
+"city, single-family",city,sfr,published,no change,all,2014,2025,2645309,22500,8.3164,6.5671,6.8972,0.0
+"city, single-family",city,sfr,published,flat guess,all,2014,2025,2645309,22500,6.7679,4.9729,4.9167,0.88
+"city, single-family",city,sfr,published,momentum,all,2014,2025,2645309,22500,7.0577,4.9799,4.1445,0.8365
+"city, single-family",city,sfr,published,LightGBM alone,all,2014,2025,2645309,22500,6.0367,4.441,4.0452,0.8434
+"city, single-family",city,sfr,published,national trend only,all,2014,2025,2645309,22500,5.8405,4.1366,3.595,0.8611
+"city, condos",city,condo,published,main model,2022-2025,2022,2025,164863,3905,5.6993,4.1359,3.999,0.7772
+"city, condos",city,condo,published,no change,2022-2025,2022,2025,164863,3905,5.9776,4.7069,3.1259,0.0
+"city, condos",city,condo,published,flat guess,2022-2025,2022,2025,164863,3905,5.9303,4.417,2.9709,0.705
+"city, condos",city,condo,published,momentum,2022-2025,2022,2025,164863,3905,8.5496,5.8681,5.985,0.7612
+"city, condos",city,condo,published,LightGBM alone,2022-2025,2022,2025,164863,3905,6.4716,4.8116,4.9634,0.6674
+"city, condos",city,condo,published,national trend only,2022-2025,2022,2025,164863,3905,6.1179,4.3391,3.999,0.7708
+"city, condos",city,condo,published,main model,all,2014,2025,463769,3905,5.5673,3.9842,3.6969,0.8707
+"city, condos",city,condo,published,no change,all,2014,2025,463769,3905,8.8681,6.9255,7.2597,0.0
+"city, condos",city,condo,published,flat guess,all,2014,2025,463769,3905,7.523,5.584,5.524,0.8597
+"city, condos",city,condo,published,momentum,all,2014,2025,463769,3905,7.2926,5.0711,4.6169,0.8575
+"city, condos",city,condo,published,LightGBM alone,all,2014,2025,463769,3905,5.6443,4.1042,3.6434,0.8411
+"city, condos",city,condo,published,national trend only,all,2014,2025,463769,3905,5.9432,4.2191,3.6969,0.8564
+"city, rent",city,rent,published,main model,2022-2025,2022,2025,85069,2478,3.9913,3.2915,3.0028,0.8769
+"city, rent",city,rent,published,no change,2022-2025,2022,2025,85069,2478,4.2282,3.4159,3.2752,0.0
+"city, rent",city,rent,published,flat guess,2022-2025,2022,2025,85069,2478,4.0301,3.3391,2.7879,0.8775
+"city, rent",city,rent,published,momentum,2022-2025,2022,2025,85069,2478,4.9825,3.5026,3.6743,0.8446
+"city, rent",city,rent,published,LightGBM alone,2022-2025,2022,2025,85069,2478,3.0276,2.3159,1.12,0.8708
+"city, rent",city,rent,published,national trend only,2022-2025,2022,2025,85069,2478,4.1631,3.4083,3.0028,0.8775
+"city, rent",city,rent,published,main model,all,2018,2025,133831,2478,4.8217,3.6027,3.8378,0.9085
+"city, rent",city,rent,published,no change,all,2018,2025,133831,2478,6.4187,4.8714,6.1072,0.0
+"city, rent",city,rent,published,flat guess,all,2018,2025,133831,2478,4.9815,3.7602,3.9004,0.9089
+"city, rent",city,rent,published,momentum,all,2018,2025,133831,2478,5.6124,3.9063,4.0329,0.8743
+"city, rent",city,rent,published,LightGBM alone,all,2018,2025,133831,2478,4.5699,3.1331,3.6196,0.9032
+"city, rent",city,rent,published,national trend only,all,2018,2025,133831,2478,4.9574,3.7201,3.8378,0.907

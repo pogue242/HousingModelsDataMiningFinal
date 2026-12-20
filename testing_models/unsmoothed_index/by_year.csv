@@ -1,0 +1,121 @@
+dataset,level,home_type,index,model,year,rows,rmse,mae,national_rmse,direction_right
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2014,283553,4.9047,3.6498,2.0871,0.8509
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,2014,283553,6.993,5.6075,5.1256,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,2014,283553,5.7767,4.3224,3.2776,0.8979
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,2014,283553,5.878,4.1756,1.2976,0.8272
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,2014,283553,5.0583,3.6891,1.6776,0.8975
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,2014,283553,4.9851,3.6178,2.0871,0.8388
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",2014,283553,6.3614,4.8457,3.4822,0.703
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"seasonal ARIMA(1,1,0)(1,0,0)12 per area",2014,283553,5.738,4.0507,2.0032,0.801
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,SARIMAX per area,2014,283553,6.6612,4.6156,1.1749,0.775
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"main model, 61 columns",2014,283553,5.0021,3.7313,2.0871,0.8436
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2015,287286,4.4619,3.3097,1.987,0.8749
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,2015,287286,6.9917,5.7371,5.2696,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,2015,287286,5.5631,4.2294,3.1346,0.904
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,2015,287286,5.5187,3.8744,1.4213,0.8386
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,2015,287286,4.1918,3.0353,0.8426,0.9021
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,2015,287286,4.8586,3.5623,1.987,0.8575
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",2015,287286,6.4608,5.0204,3.654,0.6955
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"seasonal ARIMA(1,1,0)(1,0,0)12 per area",2015,287286,5.6599,4.2246,2.345,0.7972
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,SARIMAX per area,2015,287286,5.9712,4.2696,1.4647,0.793
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"main model, 61 columns",2015,287286,4.4839,3.3245,1.987,0.8736
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2016,294812,4.4116,3.1921,1.4905,0.8647
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,2016,294812,6.7037,5.5118,4.7823,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,2016,294812,5.264,3.9844,2.3766,0.8802
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,2016,294812,5.3318,3.684,1.3778,0.8332
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,2016,294812,4.2296,2.9956,1.0182,0.8718
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,2016,294812,4.6236,3.3043,1.4905,0.854
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",2016,294812,6.8442,5.2833,3.2383,0.6436
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"seasonal ARIMA(1,1,0)(1,0,0)12 per area",2016,294812,5.9833,4.3653,1.6401,0.7757
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,SARIMAX per area,2016,294812,6.5506,4.6241,1.3733,0.7641
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"main model, 61 columns",2016,294812,4.4375,3.2236,1.4905,0.8663
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2017,296551,4.2934,3.0441,1.9448,0.9223
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,2017,296551,7.2901,6.0867,5.7485,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,2017,296551,5.4562,4.075,3.1097,0.9355
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,2017,296551,5.2661,3.5408,1.232,0.8603
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,2017,296551,4.1416,2.9147,1.5687,0.9303
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,2017,296551,4.6406,3.2384,1.9448,0.8957
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",2017,296551,6.507,5.0398,3.96,0.7134
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"seasonal ARIMA(1,1,0)(1,0,0)12 per area",2017,296551,5.3759,3.8424,2.3449,0.8508
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,SARIMAX per area,2017,296551,6.6054,4.6434,2.603,0.7838
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"main model, 61 columns",2017,296551,4.3283,3.0671,1.9448,0.9264
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2018,299876,4.288,3.1332,1.2351,0.8925
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,2018,299876,6.3092,5.2546,4.6872,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,2018,299876,4.6276,3.4326,1.8913,0.9033
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,2018,299876,5.8033,3.9689,1.2262,0.867
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,2018,299876,4.1056,2.9697,0.5092,0.8971
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,2018,299876,4.6967,3.2889,1.2351,0.8825
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",2018,299876,5.611,4.3049,2.7996,0.7372
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"seasonal ARIMA(1,1,0)(1,0,0)12 per area",2018,299876,5.0876,3.5977,0.9431,0.8596
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,SARIMAX per area,2018,299876,6.1358,4.2507,0.7021,0.8203
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"main model, 61 columns",2018,299876,4.2559,3.0794,1.2351,0.8965
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2019,308227,5.541,4.1186,4.0823,0.955
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,2019,308227,8.5423,7.3984,7.5468,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,2019,308227,6.2049,4.8346,4.7448,0.9653
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,2019,308227,6.2044,4.4047,3.2855,0.8921
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,2019,308227,5.0823,3.6832,3.2608,0.9632
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,2019,308227,5.839,4.2869,4.0823,0.9357
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",2019,308227,6.6849,5.1526,4.9408,0.8788
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"seasonal ARIMA(1,1,0)(1,0,0)12 per area",2019,308227,5.7865,4.2118,3.5788,0.9302
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,SARIMAX per area,2019,308227,7.2346,4.9897,3.6939,0.8597
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"main model, 61 columns",2019,308227,5.5359,4.131,4.0823,0.9544
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2020,310296,10.3712,8.8771,8.6743,0.9762
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,2020,310296,15.4578,14.2195,14.1543,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,2020,310296,12.6884,11.2679,11.0624,0.9808
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,2020,310296,10.3193,8.5229,7.6752,0.9523
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,2020,310296,10.5118,8.8992,8.8589,0.9675
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,2020,310296,10.7015,9.1417,8.6743,0.9706
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",2020,310296,11.357,9.8669,9.4394,0.9521
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"seasonal ARIMA(1,1,0)(1,0,0)12 per area",2020,310296,10.3114,8.6439,8.1503,0.9649
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,SARIMAX per area,2020,310296,30.8848,17.3031,4.7769,0.8049
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"main model, 61 columns",2020,310296,10.3805,8.8918,8.6743,0.9772
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2021,320597,6.3212,4.7974,2.9659,0.9557
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,2021,320597,12.7608,11.3093,11.2628,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,2021,320597,10.0213,8.3828,8.0161,0.9558
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,2021,320597,8.2503,6.2583,4.0005,0.9496
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,2021,320597,6.9108,5.4624,3.9428,0.9498
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,2021,320597,6.51,4.8962,2.9659,0.9531
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",2021,320597,7.8133,6.2719,4.7676,0.9459
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"seasonal ARIMA(1,1,0)(1,0,0)12 per area",2021,320597,6.7254,5.0324,2.1914,0.9522
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,SARIMAX per area,2021,320597,18.5651,12.0749,5.8305,0.7361
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"main model, 61 columns",2021,320597,6.3413,4.8354,2.9659,0.9558
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2022,330172,9.1774,7.2972,7.2423,0.6649
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,2022,330172,5.656,4.3892,1.7962,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,2022,330172,6.1061,4.3724,2.9215,0.6705
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,2022,330172,12.6689,10.2293,10.1272,0.6826
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,2022,330172,9.7936,8.0169,7.7869,0.6316
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,2022,330172,9.3115,7.2802,7.2423,0.6807
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",2022,330172,9.283,6.9883,6.3786,0.6669
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"seasonal ARIMA(1,1,0)(1,0,0)12 per area",2022,330172,10.4591,8.2454,8.1022,0.6764
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,SARIMAX per area,2022,330172,10.8366,8.0558,3.7654,0.5986
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"main model, 61 columns",2022,330172,9.1049,7.2014,7.2423,0.6712
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2023,335425,4.9558,3.553,1.0039,0.7992
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,2023,335425,5.9293,4.8815,3.7045,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,2023,335425,4.7194,3.3742,0.9165,0.8379
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,2023,335425,6.7785,4.871,2.7893,0.6899
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,2023,335425,8.801,7.4045,6.9273,0.7313
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,2023,335425,4.9044,3.4662,1.0039,0.8049
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",2023,335425,5.7717,4.369,2.6758,0.8181
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"seasonal ARIMA(1,1,0)(1,0,0)12 per area",2023,335425,6.1392,4.3479,1.5943,0.8095
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,SARIMAX per area,2023,335425,8.0253,5.7991,3.9293,0.6335
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"main model, 61 columns",2023,335425,5.0172,3.6431,1.0039,0.7758
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2024,336011,5.5847,4.0102,2.9919,0.7182
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,2024,336011,5.3232,4.0619,2.0188,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,2024,336011,5.7915,4.189,3.0463,0.6818
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,2024,336011,6.49,4.6574,2.5593,0.7006
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,2024,336011,6.8591,5.2366,4.7519,0.7194
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,2024,336011,5.7722,4.2229,2.9919,0.6887
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",2024,336011,6.9158,5.3899,4.4526,0.6863
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"seasonal ARIMA(1,1,0)(1,0,0)12 per area",2024,336011,6.4563,4.9074,3.6162,0.6909
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,SARIMAX per area,2024,336011,7.9779,6.2261,5.2449,0.6806
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"main model, 61 columns",2024,336011,5.5618,4.0133,2.9919,0.7079
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,main model,2025,280061,4.9379,3.3264,1.0988,0.7589
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,no change,2025,280061,5.5885,4.1955,2.2218,0.0
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,flat guess,2025,280061,5.5629,4.0195,2.1567,0.7197
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,momentum,2025,280061,6.3173,4.2301,1.9476,0.7089
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,LightGBM alone,2025,280061,5.8221,4.3383,2.903,0.6684
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,national trend only,2025,280061,5.0635,3.4509,1.0988,0.7374
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"ARIMA(1,1,0) per area",2025,280061,6.004,4.54,2.966,0.7315
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"seasonal ARIMA(1,1,0)(1,0,0)12 per area",2025,280061,5.4834,3.8876,1.7034,0.7356
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,SARIMAX per area,2025,280061,6.4403,4.5669,2.6991,0.7321
+"every zip, unsmoothed index, all homes",zip,all,unsmoothed,"main model, 61 columns",2025,280061,4.9213,3.3052,1.0988,0.7516
