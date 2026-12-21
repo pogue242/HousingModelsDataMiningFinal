@@ -51,7 +51,8 @@ function liveVal(lv, i, model, dk=design(lv)){
 }
 const liveHas = (lv, model, dk=design(lv)) => { const ld = liveDesign(lv, dk); return ld ? ld.models.includes(model) : dk === "main" && model in LIVEKEY; };
 const liveNat = (lv, model=S.model) => { const ld = liveDesign(lv); return ld && ld.nat[model] != null ? ld.nat[model] : (liveOf(lv) || {}).nat; };
-const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const CSSC = new Map();
+const css = n => { let v = CSSC.get(n); if (v === undefined) { v = getComputedStyle(document.documentElement).getPropertyValue(n).trim(); CSSC.set(n, v); } return v; };
 
 const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const mlabel = m => { const t = 2 + m; return MON[((t%12)+12)%12] + " " + (2000 + Math.floor(t/12)); };
@@ -64,27 +65,48 @@ const missPts = (x, d=2) => x==null||!isFinite(x) ? "—" : (x*100).toFixed(d) +
 const el = (tag, attrs={}, html) => { const e = document.createElement(tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (html!=null) e.innerHTML = html; return e; };
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
-async function getJSON(p){ const r = await fetch(p); if(!r.ok) throw new Error(p + " " + r.status); return r.json(); }
-async function getBin(p){ const r = await fetch(p); if(!r.ok) throw new Error(p + " " + r.status); return r.arrayBuffer(); }
-async function ensureLevel(lv){
-  if (!D.regions[lv]) {
-    const R = await getJSON(`data/regions_${lv}.json`);
+const PREF = new Map();
+function grab(p){
+  let pr = PREF.get(p);
+  if (!pr) { pr = fetch(p).then(r => { if (!r.ok) throw new Error(p + " " + r.status); return r.arrayBuffer(); }); PREF.set(p, pr); pr.catch(() => PREF.delete(p)); }
+  return pr;
+}
+async function getBin(p){ const b = await grab(p); PREF.delete(p); return b; }
+async function getJSON(p){ return JSON.parse(new TextDecoder().decode(await getBin(p))); }
+function prefetchLevels(){
+  const go = () => LEVELS.filter(lv => lv !== S.level && !D.maps[lv]).forEach(lv => {
+    const files = [`data/regions_${lv}.json`, `data/map_${lv}.bin`, `data/scores_${lv}.json`, `data/agg_${lv}.json`];
+    if (D.meta.live && D.meta.live[lv]) files.push(`data/live_${lv}.json`);
+    if (D.meta.shapes && D.meta.shapes[lv]) files.push(`data/${D.meta.shapes[lv].lods[0].file}`);
+    files.forEach(f => grab(f).catch(() => {}));
+  });
+  (window.requestIdleCallback || (f => setTimeout(f, 1500)))(go, {timeout:3000});
+}
+function ensureLevel(lv){
+  if (!D.lvP) D.lvP = {};
+  if (!D.lvP[lv]) D.lvP[lv] = loadLevel(lv).catch(e => { delete D.lvP[lv]; throw e; });
+  return D.lvP[lv];
+}
+async function loadLevel(lv){
+  const jobs = [];
+  if (!D.regions[lv]) jobs.push(getJSON(`data/regions_${lv}.json`).then(R => {
     const n = R.id.length; R.n = n;
     R.label = Array.from({length:n}, (_, i) => lv==="zip" ? `${R.name[i]} ${R.city[i]||""}, ${R.state[i]}` : lv==="metro" ? R.name[i] : `${R.name[i]}, ${R.state[i]}`);
+    if (D.regions[lv]) return;
     D.regions[lv] = R;
     if (lv==="county") { D.idx.fips = new Map(); R.fips.forEach((f,i)=>{ if(f) D.idx.fips.set(f,i); }); }
-  }
-  if (!D.maps[lv]) {
+  }));
+  if (!D.maps[lv]) jobs.push(getBin(`data/map_${lv}.bin`).then(buf => {
     const L = D.meta.levels[lv], N = L.N, F = D.meta.quarterFrames.length, Q = L.mapPredMonths.length;
-    const buf = await getBin(`data/map_${lv}.bin`);
     D.maps[lv] = {v:new Int16Array(buf, 0, F*N), p:new Int8Array(buf, F*N*2, (L.mapK||3)*Q*N), N, F, Q,
       qpos:new Map(L.mapPredMonths.map((m,i)=>[m,i])), ppos:new Map(L.predMonths.map((m,i)=>[m,i]))};
-  }
-  if (!D.live[lv] && D.meta.live && D.meta.live[lv]) { try { D.live[lv] = await getJSON(`data/live_${lv}.json`); } catch(e) { D.live[lv] = null; } }
+  }));
+  if (!D.live[lv] && D.meta.live && D.meta.live[lv]) jobs.push(getJSON(`data/live_${lv}.json`).then(x => { D.live[lv] = x; }, () => { D.live[lv] = null; }));
   if (D.meta.shapes && D.meta.shapes[lv] && !D.shapes[lv]) {
     D.shapes[lv] = D.meta.shapes[lv].lods.map(l => ({grid:l.grid, file:l.file, data:null, loading:null}));
-    await loadLod(lv, 0);
+    jobs.push(loadLod(lv, 0));
   }
+  await Promise.all(jobs);
 }
 
 function loadLod(lv, k){
@@ -368,12 +390,7 @@ function drawBasePanel(){
   const A = v && D.baseArr && D.baseArr[lv + "/" + v.key];
   if (!v || !A) { note.textContent = ""; box.innerHTML = `<div class="empty">This dataset is not available for ${PL[lv].toLowerCase()}.</div>`; return; }
   const N = D.meta.levels[lv].N, log = v.enc[0] === "log";
-  const rows = [];
-  for (let t = 0; t < v.nt; t++) {
-    const xs = []; for (let i = 0; i < N; i++) { const c = A[t*N + i]; if (c !== NA16) xs.push(bdec(v, c)); }
-    if (xs.length < 5) continue; xs.sort((a,b)=>a-b);
-    rows.push({d:baseDate(v, t), t, med:d3.quantileSorted(xs, 0.5), lo:d3.quantileSorted(xs, 0.1), hi:d3.quantileSorted(xs, 0.9), n:xs.length});
-  }
+  const rows = baseSpread(lv, v, A, N);
   const cur = baseT(v, QF()[S.f]);
   const sel = S.sel && S.sel.lv === lv ? S.sel.i : null;
   const W = Math.max(300, box.clientWidth || 400), H = 230, m = {l:56, r:10, t:10, b:22};
@@ -411,6 +428,19 @@ function drawBasePanel(){
       .attr("fill", b => sc((b.x0+b.x1)/2)).append("title").text(b => `${bfmt(v,b.x0)} – ${bfmt(v,b.x1)}: ${b.length.toLocaleString()} ${PL[lv].toLowerCase()}`);
     if (sel != null) { const sv = baseVal(lv, sel, QF()[S.f]); if (sv!=null && sv >= xb.domain()[0] && sv <= xb.domain()[1]) s2.append("line").attr("x1",xb(sv)).attr("x2",xb(sv)).attr("y1",m2.t).attr("y2",H2-m2.b).attr("stroke",css("--ink")).attr("stroke-width",2); }
   } else note.innerHTML = `No ${v.name.toLowerCase()} at ${mlabel(QF()[S.f])}: it runs ${baseLabel(v, 0)} – ${baseLabel(v, v.nt-1)}. Move the timeline.`;
+}
+const SPREAD = new Map();
+function baseSpread(lv, v, A, N){
+  const id = lv + "/" + v.key; if (SPREAD.has(id)) return SPREAD.get(id);
+  const rows = [], xs = new Float64Array(N);
+  for (let t = 0; t < v.nt; t++) {
+    let n = 0; for (let i = 0; i < N; i++) { const c = A[t*N + i]; if (c !== NA16) xs[n++] = c; }
+    if (n < 5) continue;
+    const s = xs.subarray(0, n).sort();
+    const q = p => { const h = (n - 1) * p, j = Math.floor(h), a = bdec(v, s[j]), b = bdec(v, s[Math.min(n - 1, j + 1)]); return a + (b - a) * (h - j); };
+    rows.push({d:baseDate(v, t), t, med:q(0.5), lo:q(0.1), hi:q(0.9), n});
+  }
+  SPREAD.set(id, rows); return rows;
 }
 function drawNational(){
   const card = document.getElementById("natCard"); if (!card) return;
@@ -547,7 +577,7 @@ function setupMap(){
   document.getElementById("zreset").onclick = () => svg.transition().duration(300).call(MAP.zoom.transform, d3.zoomIdentity);
   svg.on("mousemove", onHover).on("mouseleave", () => { document.getElementById("tip").hidden = true; MAP.hover = null; drawSel(); });
   svg.on("click", ev => { const i = pick(ev); if (i!=null) selectArea(S.level, i, false); });
-  new ResizeObserver(() => { sizeCanvas(); drawPoints(); }).observe(box);
+  new ResizeObserver(() => { if (!MAPVIEW(S.view) || !box.clientWidth) return; sizeCanvas(); drawPoints(); }).observe(box);
   sizeCanvas();
 }
 function sizeCanvas(){
@@ -569,8 +599,10 @@ function radius(lv, i){
   if (lv==="city") return Math.max(1.6, 6 - 0.9*Math.log2((R.rank[i]||1)+1)) / Math.pow(k, 0.6);
   return 1.7 / Math.pow(k, 0.55);
 }
-function render(){
-  if (!D.maps[S.level]) return;
+let RF = 0;
+function render(){ if (!RF) RF = requestAnimationFrame(() => { RF = 0; renderNow(); }); }
+function renderNow(){
+  if (!D.maps[S.level] || !MAPVIEW(S.view)) return;
   const {f} = colorScale(), lv = S.level;
   const nod = css("--nodata"), land = css("--land");
   MAP.g.select(".stmesh").attr("stroke", css("--stateline")).attr("stroke-width", 0.9);
@@ -855,7 +887,7 @@ function findByName(lv, name, state){
 async function jump(lv, name, state){ await setLevel(lv); const i = findByName(lv, name, state); if (i!=null) selectArea(lv, i, true); }
 
 async function drawDetailData(){
-  const box = document.getElementById("detail"), {lv, i} = S.sel, R = D.regions[lv], v = baseVar(lv);
+  const box = document.getElementById("detail"), {lv, i} = S.sel, R = D.regions[lv], v = baseVar(lv), tok = (S.detTok = (S.detTok || 0) + 1);
   box.innerHTML = "";
   box.appendChild(el("div",{class:"eyebrow"}, `${LNAME[lv]}, base data`));
   box.appendChild(el("h2",{}, esc(R.label[i])));
@@ -866,7 +898,7 @@ async function drawDetailData(){
   if (crumbs.length) { const c = el("div",{class:"row",style:"gap:6px"}); crumbs.forEach(([l,n,st]) => { const b = el("span",{class:"chip link",role:"button",tabindex:"0"}, `${LNAME[l]}: ${esc(n)}`); b.onclick = () => jump(l,n,st); c.appendChild(b); }); box.appendChild(c); }
   if (!v) { box.appendChild(el("p",{class:"note"}, "This dataset is not available at this level.")); return; }
   await ensureBase(lv, v.key);
-  if (!S.sel || S.sel.i!==i || S.sel.lv!==lv) return;
+  if (tok !== S.detTok || !S.sel || S.sel.i!==i || S.sel.lv!==lv) return;
   const A = D.baseArr[lv + "/" + v.key], N = D.meta.levels[lv].N, T = baseT(v, QF()[S.f]);
   const st = (k,val,sub) => `<div class="stat"><div class="k">${k}</div><div class="v">${val}</div>${sub?`<div class="s">${sub}</div>`:""}</div>`;
   const stats = el("div",{class:"stats"});
@@ -1593,7 +1625,9 @@ function drawView(){
   await setLevel("metro");
   const i = findByName("metro", "Phoenix, AZ"); if (i!=null) { S.sel = {lv:"metro", i}; }
   route();
+  prefetchLevels();
   let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(drawView, 200); });
-  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", drawView);
-  new MutationObserver(drawView).observe(document.documentElement, {attributes:true, attributeFilter:["data-theme"]});
+  const retheme = () => { CSSC.clear(); drawView(); };
+  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", retheme);
+  new MutationObserver(retheme).observe(document.documentElement, {attributes:true, attributeFilter:["data-theme"]});
 })();
