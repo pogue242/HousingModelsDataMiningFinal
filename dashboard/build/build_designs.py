@@ -122,6 +122,7 @@ def design_grids(files, pos, mi, M, pending):
         have = pq.read_schema(path).names
         use = [c for c in (cols or have) if c in have and c != "p_momentum" and names.model_name(c)]
         d = pd.read_parquet(path, columns=["date", "RegionID"] + use)
+        d = d[d["date"] >= S.TEST_START]
         if fi == 0 and pending is not None:
             pn = pending[pending["date"] > d["date"].max()]
             d = pd.concat([d, pn[[c for c in d.columns if c in pn.columns]]], ignore_index=True)

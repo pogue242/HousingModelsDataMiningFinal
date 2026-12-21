@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="pres.css">
 <link rel="stylesheet" href="modela.css">
+<link rel="stylesheet" href="design.css">
 <script src="edition.js"></script>
 <script src="vendor/d3.v7.8.5.min.js"></script>
 <script src="vendor/topojson-client.v3.1.0.min.js"></script>
@@ -77,6 +78,7 @@
   <div class="panelstack">
     <h1>Forecast</h1>
   </div>
+  <div class="sheet" id="exploreSheet">
   <div class="card controls" id="controls">
     <div class="ctl"><label>Show</label><div class="seg" id="modeSeg"></div></div>
     <div class="ctl"><label>Level</label><div class="seg" id="levelSeg"></div></div>
@@ -159,6 +161,7 @@
           <div><h3>Forecast lag</h3><p class="note">Correlation of the national forecast made k months later with what happened; the big dot is each model's best match.</p><div class="chart" id="scLag"></div></div>
         </div>
       </div>
+  </div>
 </section>
 
 <section class="view" id="v-how" hidden>

@@ -17,6 +17,7 @@ LIVE = MODEL_B / "best_models/output/live"
 TABLES = MODEL_B / "best_models/data"
 PANELS = TABLES / "monthly"
 CODE = [MODEL_B / "best_models/code"]
+TEST_START = "2014-01-01"
 FOLDER = {"bps": "census_permits_population", "census_pop": "census_permits_population"}
 if not MONTHLY.exists():
     sys.exit(f"Model B not found at {MODEL_B} (set MODEL_B to its folder)")

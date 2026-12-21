@@ -269,7 +269,7 @@ def main(levels):
         reg = json.load(open(os.path.join(OUT, f"regions_{lv}.json")))
         views, arrays = [], []
         for vkey, vname, specs, ybase, ref, *yc in models_for(lv):
-            for win, ms in (("", months), ("_t22", [m for m in months if m >= "2022"])):
+            for win, ms in (("", [m for m in months if m >= "2014"]), ("_t22", [m for m in months if m >= "2022"])):
                 r, A = run_view(lv, vkey + win, vname, specs, ybase, ref, reg, ms, *yc)
                 r["base"], r["window"] = vkey, ("2022-2025" if win else "all")
                 views.append(r); arrays.append(A)

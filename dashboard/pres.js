@@ -319,7 +319,7 @@ function drawEvery(){
   const M = P(), w = PS.everyWin, name = pickName();
   seg("everyWin", [["22", "2022–2025"], ["14", "2014–2025"]], w, k => { PS.everyWin = k; drawEvery(); });
   document.getElementById("everyEyebrow").textContent = w === "22" ? "Every dataset, scored once on 2022–2025"
-    : "Every dataset, 2014–2025 (rent 2019–2025, metros and counties from 2010)";
+    : "Every dataset, 2014–2025 (rent 2019–2025)";
   legend("everyLegend", [["Main model", "--s1"]]);
   dotRows(document.getElementById("everyChart"), M.every22.map(r => ({name: nice(r.dataset), strong: r.dataset === name, vals: {main: w === "22" ? r.main : r.main14}})),
     [{key: "main", name: "Main model", color: "--s1"}], {domain: [2, 7], lw: 200, mark: r => r.vals.main != null ? r.vals.main.toFixed(2) : "", markHead: "miss"});

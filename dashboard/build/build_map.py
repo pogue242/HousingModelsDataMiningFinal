@@ -16,8 +16,8 @@ NA16, NA8 = -32768, -128
 STEM = "zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month"
 
 PRED = {
-    "metro": ("metro_all_12m_train_all_fixed", "metro_all_train_all_fixed", "Metro model, trained on every month", "2010–2025, every month"),
-    "county": ("county_all_12m_train_all_fixed", "county_all_train_all_fixed", "County model, trained on every month", "2010–2025, every month"),
+    "metro": ("metro_all_12m_train_all_fixed", "metro_all_train_all_fixed", "Metro model, trained on every month", "2014–2025, every month"),
+    "county": ("county_all_12m_train_all_fixed", "county_all_train_all_fixed", "County model, trained on every month", "2014–2025, every month"),
     "city": ("city_all_all_12m_train_all_long", "city_all_all_train_all_long", "City model, trained on every month", "2014–2025, every month"),
     "zip": ("zip_all_all_12m_train_all_long", "zip_all_all_train_all_long", "Main model: every zip, with census & school data", "2014–2025, every month"),
 }
@@ -108,6 +108,7 @@ class Builder:
         f, live, name, tests = PRED[level]
         cols = ["date", "RegionID", "y_all_12m", "p_ar", "p_lgbm", "p_ar+lgbm_rel", "p_ar+ridge_xs", "p_ar+ens_xs", "p_momentum"]
         d = pd.read_parquet(S.MONTHLY / f"preds_{f}.parquet", columns=cols)
+        d = d[d["date"] >= S.TEST_START]
         pf = S.LIVE / f"pending_{live}.parquet"
         pending = []
         if pf.exists():

@@ -1,0 +1,52 @@
+:root{--rule:var(--line)}
+body{background:var(--panel)}
+section.view{gap:30px;padding-block:26px 64px}
+
+.card{background:transparent;border:0;border-radius:0;padding:20px 0 0;border-top:1px solid var(--rule);box-shadow:none}
+.card .card,.sheet .card{border-top:0;padding-top:0}
+.grid2,.grid3,.dsgrid,.evo{gap:22px 40px}
+
+.eyebrow,.ctl label{text-transform:none;letter-spacing:0;font-size:12.5px;font-weight:500;color:var(--ink3)}
+th{letter-spacing:.02em;font-size:11.5px}
+.pchart .stage{letter-spacing:.02em}
+
+.sheet{border:0;border-radius:0;overflow:visible;background:transparent}
+.sheet>*+*:not([hidden]){border-top:1px solid var(--rule)}
+.sheet .controls{background:var(--line2);border-radius:8px;padding:12px 16px;border-top:0}
+.sheet .controls+.explore{border-top:0;margin-top:14px}
+.sheet .card{padding:20px 0}
+.sheet .explore>div.panelstack>.card{padding-right:24px}
+.sheet .explore>aside.card{padding-left:24px;padding-right:0}
+@media (max-width:1020px){.sheet .explore>div.panelstack>.card{padding-right:0}.sheet .explore>aside.card{padding-left:0}}
+.mapbox{border-radius:0}
+
+.tiles{gap:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.tile{background:transparent;border:0;border-left:1px solid var(--line2);border-radius:0;padding:12px 18px}
+.tile:first-child{border-left:0;padding-left:0}
+.stat{border:0;border-radius:0;padding:2px 0}
+.stat.live{border-left:3px solid var(--s2);padding-left:10px;border-width:0 0 0 3px}
+.shape{gap:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.shapestep{border:0;border-radius:0;padding:12px 18px}
+.shapestep:first-child{padding-left:0}
+.shapearrow{padding:0 4px}
+.flow{gap:0}
+.flow .st{border:0;border-left:1px solid var(--line2);border-radius:0;background:transparent;padding:4px 16px}
+.flow .st:first-child{border-left:0;padding-left:0}
+
+.evonum{background:transparent;color:var(--ink3);width:auto;height:auto;justify-content:flex-start;font-size:13px}
+.evostep{grid-template-columns:24px minmax(0,1fr) auto}
+.evoverdict{border:0;padding:0;border-radius:0;letter-spacing:.02em;font-size:11.5px}
+
+.grid3 .card{border-top:2px solid var(--line2)}
+.grid3 .card.picked{border-color:var(--accent);box-shadow:none}
+
+.chip{border-color:transparent;background:var(--line2)}
+.chip.tog{background:transparent;border-color:var(--line)}
+
+.amap{border-radius:0}
+#aDetail.card{border-top:1px solid var(--rule)}
+.datapick{margin-top:22px}
+
+.tiles,.shape{border-bottom:0}
+.sechead{border-top:0;padding-top:6px}
+.acontrols{background:var(--line2);border-radius:8px;padding:12px 16px}

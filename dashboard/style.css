@@ -155,3 +155,19 @@ tr.pick:hover td{background:var(--accent-soft)}
 .datapick .seg button{font-size:15px;padding:8px 16px}
 html[data-edition="public"][data-view="explore"] #scatterCard,html[data-edition="public"][data-view="explore"] #cmpCard,html[data-edition="public"] #scCard .chips,html[data-edition="public"] #scCard h3,html[data-edition="public"] #scCard .grid2,html[data-edition="public"] #scYears{display:none!important}
 html[data-edition="public"][data-view="explore"] .explore .grid2{grid-template-columns:1fr}
+
+.sheet{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.sheet .card{border:0;border-radius:0;background:transparent;padding:18px 22px;margin-top:0!important}
+.sheet>*+*:not([hidden]){border-top:1px solid var(--line)}
+.sheet .controls{background:var(--line2);padding:14px 22px}
+.sheet .explore{gap:0}
+.sheet .explore>aside{border-left:1px solid var(--line);align-self:stretch}
+.sheet .explore>div.panelstack{gap:0}
+.sheet .explore>div.panelstack>*+*:not([hidden]){border-top:1px solid var(--line)}
+.sheet .explore .grid2{gap:0}
+.sheet .explore .grid2>*+*{border-left:1px solid var(--line)}
+html[data-edition="public"][data-view="explore"] .sheet .explore .grid2>*+*{border-left:0}
+@media (max-width:1020px){.sheet .explore>aside{border-left:0;border-top:1px solid var(--line)}}
+.sheet .stats{gap:4px 18px}
+.sheet .stat{border:0;border-radius:0;padding:2px 0}
+.sheet .stat.live{grid-column:1/-1;border-left:3px solid var(--s2);padding:2px 0 2px 10px;border-radius:0}

@@ -391,10 +391,11 @@ for lv in LEVELS:
     r1s, r1u = ls.diff(axis=1), lu.diff(axis=1)
     cal = []
     for r1 in (r1s, r1u):
-        x = r1.loc[:, (r1.columns.year >= 2012) & (r1.columns.year <= 2019)].mean()
+        x = r1.mean().dropna()
+        span = f"{x.index.min().strftime('%b %Y')} - {x.index.max().strftime('%b %Y')}"
         cal.append(x.groupby(x.index.month).mean() * 100)
     put("sources", "seasonality", lv, "all", {
-        "title": f"Seasonality: average monthly change, 2012-2019 ({L}s, %)", "kind": "groupbars",
+        "title": f"Seasonality: average monthly change, {span} ({L}s, %)", "kind": "groupbars",
         "data": {"labels": list("JFMAMJJASOND"), "series": [{"name": "published (seasonally adjusted)", "v": r4(cal[0].values)},
                                                          {"name": "unsmoothed (not adjusted)", "v": r4(cal[1].values)}]},
         "y": "% per month", "stats": stats(cal[1].values, "% per month, unsmoothed"),
